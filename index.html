@@ -21,7 +21,63 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* watch demo = wear/lib/main.dart v0.1.6: space #04060C, frost #EAF3FF,
+     ice #A8D0FF, glow #7FD4FF, muted #8FA3C4, faint #5C6B8A, ember #F5B85C, ok #4ADE80 */
+  .demo-watch-col{flex:none;width:212px;margin:0 auto;padding-top:150px;text-align:center}
+  .watch{position:relative;width:204px;height:204px;margin:0 auto;color:#EAF3FF;
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+  .watch-strap{position:absolute;left:50%;transform:translateX(-50%);width:92px;height:64px;
+    background:linear-gradient(180deg,#131c30,#0B111F);border:1px solid #1B2740;z-index:0}
+  .watch-strap.top{top:-46px;border-radius:18px 18px 0 0;border-bottom:none}
+  .watch-strap.bottom{bottom:-46px;border-radius:0 0 18px 18px;border-top:none;
+    background:linear-gradient(0deg,#131c30,#0B111F)}
+  .watch-case{position:relative;z-index:1;width:204px;height:204px;border-radius:50%;
+    background:#04060C;border:2px solid #26355a;overflow:hidden;
+    box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 5px rgba(11,17,31,.85),inset 0 0 0 1px #1B2740}
+  .watch-case::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 50% 50%,transparent 41px,rgba(168,208,255,.10) 42px,transparent 43px),
+      radial-gradient(circle at 50% 50%,transparent 61px,rgba(168,208,255,.10) 62px,transparent 63px),
+      radial-gradient(circle at 50% 50%,transparent 81px,rgba(168,208,255,.10) 82px,transparent 83px),
+      radial-gradient(circle at 50% 50%,transparent 96px,rgba(168,208,255,.10) 97px,transparent 98px)}
+  .watch-crown{position:absolute;z-index:2;right:-5px;top:64px;width:7px;height:30px;border-radius:4px;
+    background:#26355a;border:1px solid #1B2740}
+  .watch-page{display:none;position:relative;height:100%;box-sizing:border-box;
+    padding:16px 22px 22px;flex-direction:column;align-items:center;justify-content:center}
+  .watch-page.active{display:flex}
+  .watch-board{display:flex;align-items:center;gap:5px;color:#EDF3FF;font-size:.72rem;font-weight:300;
+    letter-spacing:.22em;white-space:nowrap}
+  .watch-dot{width:6px;height:6px;border-radius:50%;background:#4ADE80;flex:none;
+    box-shadow:0 0 6px rgba(74,222,128,.8)}
+  .watch-rec{display:none;align-items:center;gap:3px;color:#F5B85C;letter-spacing:.14em}
+  .watch-rec i{width:6px;height:6px;border-radius:50%;background:#F5B85C}
+  .watch-rec.on{display:inline-flex}
+  .watch-speed{font-size:4.35rem;font-weight:200;line-height:1.02;letter-spacing:.01em;color:#EAF3FF;margin-top:2px}
+  .watch-unit{color:#8FA3C4;font-size:.78rem;letter-spacing:.3em;text-indent:.3em}
+  .watch-batt-row{display:flex;align-items:baseline;gap:7px;margin-top:7px;white-space:nowrap}
+  .watch-batt{color:#A8D0FF;font-size:1.65rem;font-weight:300;line-height:1}
+  .watch-volt{color:#EDF3FF;font-size:1.05rem;font-weight:300}
+  .watch-cell{color:#8FA3C4;font-size:.68rem}
+  .watch-dutybar{width:100%;height:5px;border-radius:3px;background:#1B2740;margin-top:8px;overflow:hidden}
+  .watch-dutybar i{display:block;height:100%;width:0;border-radius:3px;background:#7FD4FF;
+    box-shadow:0 0 6px rgba(127,212,255,.6);transition:width .18s linear}
+  .watch-duty{color:#8FA3C4;font-size:.68rem;letter-spacing:.16em;margin-top:4px;white-space:nowrap}
+  .watch-clock{font-size:1.7rem;font-weight:200;letter-spacing:.08em;color:#EAF3FF;margin-bottom:6px}
+  .watch-row{display:flex;justify-content:space-between;width:100%;padding:2.5px 0;font-size:.72rem}
+  .watch-row .k{color:#8FA3C4;letter-spacing:.14em}
+  .watch-row .v{color:#EDF3FF;font-weight:300;white-space:nowrap}
+  .watch-status{color:#5C6B8A;font-size:.64rem;letter-spacing:.16em;margin-top:6px}
+  .watch-dots{position:absolute;left:0;right:0;bottom:7px;z-index:2;display:flex;justify-content:center;gap:4px}
+  .watch-dots button{border:none;padding:0;cursor:pointer;height:5px;width:5px;border-radius:3px;background:#5C6B8A}
+  .watch-dots button[aria-selected="true"]{width:10px;background:#A8D0FF}
+  .watch-caption{color:var(--muted);font-size:.9rem;margin:58px 0 0;line-height:1.65}
+  .watch-caption b{color:var(--text)}
+  @media (max-width:760px){
+    .demo-watch-col{width:min(300px,100%);padding-top:56px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .watch-dutybar i{transition:none}html{scroll-behavior:auto}}
   body{
     margin:0; color:var(--text);
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
@@ -196,7 +252,7 @@
 
   /* ---------- interactive demo (mirrors app v0.1.33/34) ---------- */
   .demo-wrap{display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap}
-  .demo-copy{flex:1 1 260px;min-width:240px}
+  .demo-copy{flex:1 1 220px;min-width:200px}
   .demo-copy p{color:var(--muted);margin:0 0 14px}
   .demo-copy ul{color:var(--muted);margin:0;padding-left:1.2em}
   .demo-copy li{margin-bottom:8px}
@@ -275,6 +331,7 @@
   .pill{display:inline-flex;align-items:center;gap:6px;background:#12203A;border:1px solid #6E93C4;
     color:#EAF3FF;border-radius:999px;padding:7px 14px;font-size:.92rem}
   .pill svg{color:#A8D0FF}
+  .pill[hidden]{display:none}
   .speed-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
   .ready{display:flex;align-items:center;gap:6px}
   .ready .dot{width:10px;height:10px;border-radius:50%;background:#7FD4FF;flex:none}
@@ -482,6 +539,7 @@
           <li>所有數字都是假的，不連藍牙、不需登入</li>
           <li>動力輸出接近極限時會變紅提醒，跟 App 裡一樣</li>
           <li>保養提醒依里程出現，小保 100 km、大保 500 km</li>
+          <li>旁邊手錶跟手機同步，騎乘記錄中保持顯示不黑屏</li>
         </ul>
       </div>
 
@@ -630,6 +688,37 @@
           <button type="button" role="tab" data-panel="panel-garage" aria-selected="false"><span aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span>板倉</button>
         </div>
       </div>
+      </div>
+
+      <div class="demo-watch-col">
+        <div class="watch" role="group" aria-label="ONEFLOAT 手錶版演示（假資料）">
+          <div class="watch-strap top" aria-hidden="true"></div>
+          <div class="watch-strap bottom" aria-hidden="true"></div>
+          <div class="watch-crown" aria-hidden="true"></div>
+          <div class="watch-case">
+            <div class="watch-page active" id="watchPage1">
+              <div class="watch-board"><span class="watch-dot" aria-hidden="true"></span><span id="watchBoard">ADV2</span><span class="watch-rec" id="watchRec"><i aria-hidden="true"></i><span>記錄中</span></span></div>
+              <div class="watch-speed" id="watchSpeed">0.0</div>
+              <div class="watch-unit">km/h</div>
+              <div class="watch-batt-row"><span class="watch-batt"><span id="watchBatt">86</span>%</span><span class="watch-volt" id="watchVolt">79.8V</span><span class="watch-cell" id="watchCell">3.99V/芯</span></div>
+              <div class="watch-dutybar" aria-hidden="true"><i id="watchDutyBar"></i></div>
+              <div class="watch-duty" id="watchDuty">動力輸出 0%</div>
+            </div>
+            <div class="watch-page" id="watchPage2">
+              <div class="watch-clock" id="watchClock">--:--</div>
+              <div class="watch-row"><span class="k">本趟里程</span><span class="v" id="watchTrip">0.00 km</span></div>
+              <div class="watch-row"><span class="k">總里程</span><span class="v" id="watchOdo">3625.9 km</span></div>
+              <div class="watch-row"><span class="k">俯仰 / 橫滾</span><span class="v" id="watchPitch">0.2° / -0.1°</span></div>
+              <div class="watch-row"><span class="k">馬達 / 控制器</span><span class="v" id="watchTemps">34°C / 31°C</span></div>
+              <div class="watch-status">已連線</div>
+            </div>
+            <div class="watch-dots" role="tablist" aria-label="手錶演示分頁">
+              <button type="button" role="tab" data-watch-page="watchPage1" aria-selected="true" aria-label="手錶第一頁"></button>
+              <button type="button" role="tab" data-watch-page="watchPage2" aria-selected="false" aria-label="手錶第二頁"></button>
+            </div>
+          </div>
+        </div>
+        <p class="watch-caption"><b>手錶版（Wear OS）</b><br><span>演示・假資料</span><br>跟手機同一個模擬：切板子、開始記錄，手錶即時跟著變。點下方小點看第二頁。</p>
       </div>
     </div>
     </div>
@@ -826,6 +915,7 @@
   "所有數字都是假的，不連藍牙、不需登入": "All numbers are fake — no Bluetooth, no sign-in",
   "動力輸出接近極限時會變紅提醒，跟 App 裡一樣": "Duty turns red near the limit, just like in the app",
   "保養提醒依里程出現，小保 100 km、大保 500 km": "Maintenance reminders by mileage: minor service every 100 km, major service every 500 km",
+  "旁邊手錶跟手機同步，騎乘記錄中保持顯示不黑屏": "The watch beside it stays in sync with the phone and keeps its display on while recording",
   "演示・假資料": "Demo · Sample data",
   "電量": "Battery",
   "動力輸出": "Duty",
@@ -959,6 +1049,12 @@
   "保養週期：小保 100 km／大保 500 km，依每台板子的總里程計算（演示）。": "Service cycle: minor every 100 km, major every 500 km, tracked per board by total mileage (demo).",
   "中英對照表": "Glossary",
   "查看對照表": "View glossary",
+  "手錶版（Wear OS）": "Watch app (Wear OS)",
+  "跟手機同一個模擬：切板子、開始記錄，手錶即時跟著變。點下方小點看第二頁。": "Same simulation as the phone: switch boards or start recording and the watch follows live. Tap the dots for page two.",
+  "俯仰 / 橫滾": "Pitch / Roll",
+  "馬達 / 控制器": "Motor / Controller",
+  "已連線": "Connected",
+  "/芯": "/cell",
   "（我）": " (me)",
   " 趟": " rides",
   "約": "≈",
@@ -974,6 +1070,10 @@
   "排行榜演示": "Leaderboard demo",
   "板倉演示": "Garage demo",
   "演示分頁": "Demo tabs",
+  "ONEFLOAT 手錶版演示（假資料）": "ONEFLOAT watch demo (sample data)",
+  "手錶演示分頁": "Watch demo pages",
+  "手錶第一頁": "Watch page one",
+  "手錶第二頁": "Watch page two",
   "排行榜期間": "Leaderboard period",
   "自動記錄": "Auto record",
   "頁尾導覽": "Footer navigation"
@@ -1097,6 +1197,7 @@
     total: [["慢慢騎比較快",6842.0,412],["你",5966.2,388],["八卦山飛毛腿",5120.5,301],["夜騎小隊長",4305.9,265],["海線追風",3218.4,198]]
   };
   var cur="adv2", riding=false, timer=null, t=0, dist=0, maxSpeed=0, elapsed=0, period="week", tab="panel-dash";
+  var lastSpeed=0,lastDuty=0,lastVolt=0,lastTempM=34,lastTempF=31,lastPitch=0.2,lastRoll=-0.1;
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $=function(id){return document.getElementById(id);};
   var T=function(zh){return window.__ofT?window.__ofT(zh):zh;};
@@ -1109,6 +1210,7 @@
     var w=en?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][d.getDay()]:"（"+wd+"）";
     function p(n){return (n<10?"0":"")+n;}
     $("clockVal").textContent=(d.getMonth()+1)+"/"+d.getDate()+(en?" ":"")+w+" "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds());
+    $("watchClock").textContent=p(d.getHours())+":"+p(d.getMinutes());
   }
   function title(){
     var el=$("phoneTitle");
@@ -1139,14 +1241,28 @@
     $("maxSpeedVal").textContent=maxSpeed>0?maxSpeed.toFixed(1)+" km/h":"—";
     $("odoLine").textContent=T(b.odoLine);
     if(riding)$("recStatus").textContent=T("記錄中")+"・"+dist.toFixed(2)+" km";
+    lastSpeed=speed; lastDuty=duty;
+    $("watchSpeed").textContent=speed.toFixed(1);
+    $("watchBatt").textContent=Math.round(batt);
+    $("watchDutyBar").style.width=Math.min(duty,100)+"%";
+    $("watchDuty").textContent=T("動力輸出")+" "+Math.round(duty)+"%";
+    $("watchTrip").textContent=dist.toFixed(2)+" km";
+    $("watchOdo").textContent=(b.odo+dist).toFixed(1)+" km";
+    $("watchPitch").textContent=lastPitch.toFixed(1)+"° / "+lastRoll.toFixed(1)+"°";
+    $("watchTemps").textContent=Math.round(lastTempM)+"°C / "+Math.round(lastTempF)+"°C";
   }
   function boardUI(){
     var b=boards[cur];
     $("connName").textContent=b.name;
     $("voltPill").hidden=b.fm; $("cellPill").hidden=b.fm; $("modePill").hidden=!b.fm;
-    if(b.fm)$("modeVal").textContent=b.mode;
+    if(b.fm){$("modeVal").textContent=b.mode;$("voltVal").textContent="";$("cellVal").textContent="";}
     else{$("voltVal").textContent=b.volt.toFixed(1)+" V";$("cellVal").textContent=(b.volt/b.cells).toFixed(2)+"V";}
     $("tempVal").textContent=b.temp+"°C"; $("fetVal").textContent=b.fet+"°C"; $("ampVal").textContent="0.0 A";
+    $("watchBoard").textContent=b.name;
+    lastTempM=b.temp; lastTempF=b.fet; lastPitch=0.2; lastRoll=-0.1;
+    if(b.fm){$("watchVolt").textContent="—V";$("watchCell").textContent="";lastVolt=0;}
+    else{lastVolt=b.volt;$("watchVolt").textContent=b.volt.toFixed(1)+"V";
+      $("watchCell").textContent=(b.volt/b.cells).toFixed(2)+"V"+T("/芯");}
     title(); render(0,b.batt,0);
   }
   function tick(){
@@ -1156,7 +1272,10 @@
     var duty=Math.min(97,Math.pow(speed/b.peak,1.6)*92+Math.random()*4);
     b.batt=Math.max(5,b.batt-0.004); dist+=speed*0.14/3600;
     if(speed>maxSpeed)maxSpeed=speed;
-    if(!b.fm){var v=b.volt-duty*0.012;$("voltVal").textContent=v.toFixed(1)+" V";$("cellVal").textContent=(v/b.cells).toFixed(2)+"V";}
+    if(!b.fm){var v=b.volt-duty*0.012;lastVolt=v;$("voltVal").textContent=v.toFixed(1)+" V";$("cellVal").textContent=(v/b.cells).toFixed(2)+"V";
+      $("watchVolt").textContent=v.toFixed(1)+"V";$("watchCell").textContent=(v/b.cells).toFixed(2)+"V"+T("/芯");}
+    lastTempM=b.temp+duty*0.09; lastTempF=b.fet+duty*0.06;
+    lastPitch=wave*4.5; lastRoll=Math.sin(t*0.53)*6;
     $("tempVal").textContent=Math.round(b.temp+duty*0.09)+"°C";
     $("fetVal").textContent=Math.round(b.fet+duty*0.06)+"°C";
     $("ampVal").textContent=(duty*0.42).toFixed(1)+" A";
@@ -1165,6 +1284,7 @@
   function setRiding(on){
     riding=on;
     $("recCard").classList.toggle("recording",on);
+    $("watchRec").classList.toggle("on",on);
     $("rideBtn").disabled=on; $("endBtn").disabled=!on;
     if(on){if(!timer)timer=setInterval(tick,140);}
     else{
@@ -1232,7 +1352,18 @@
       x.textContent=(on?"✓ ":"")+T(x.getAttribute("data-period")==="week"?"本週":x.getAttribute("data-period")==="month"?"本月":"總里程");
     });
     if(!riding)$("recStatus").textContent=T("目前沒有記錄中的行程");
-    render(riding?parseFloat($("speedVal").textContent)||0:0,boards[cur].batt,0);
+    if(!boards[cur].fm)$("watchCell").textContent=(lastVolt/boards[cur].cells).toFixed(2)+"V"+T("/芯");
+    render(lastSpeed,boards[cur].batt,lastDuty);
+  });
+  document.querySelectorAll(".watch-dots button").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      document.querySelectorAll(".watch-dots button").forEach(function(x){
+        x.setAttribute("aria-selected",x===btn?"true":"false");
+      });
+      document.querySelectorAll(".watch-page").forEach(function(pg){
+        pg.classList.toggle("active",pg.id===btn.getAttribute("data-watch-page"));
+      });
+    });
   });
   boardUI(); renderRanks(); clock();
   if(!reduced)setInterval(clock,1000);
