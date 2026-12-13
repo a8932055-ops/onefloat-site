@@ -183,6 +183,19 @@
     border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:rgba(125,215,242,.06);
   }
 
+
+  /* maintenance */
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+  @media (max-width:820px){.price-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.price-grid{grid-template-columns:1fr}}
+  .price-card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px 18px;min-width:0}
+  .price-card h3{margin:0 0 4px;font-size:1.12rem;font-weight:900}
+  .price-card .price{font-size:1.55rem;font-weight:900;color:var(--ice-bright);margin:0 0 6px;overflow-wrap:anywhere}
+  .price-card p{margin:0;color:var(--muted);font-size:.95rem}
+  .maint-list{color:#d7e8f2;margin:0 0 22px;padding-left:1.25em}
+  .maint-list li{margin-bottom:9px}
+  .maint-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+
   /* support */
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:34px}
   @media (max-width:640px){.contact-grid{grid-template-columns:1fr}}
@@ -502,6 +515,7 @@
     <div class="links">
       <a href="#features">功能</a>
       <a href="#demo">演示</a>
+      <a href="#maintenance">保養</a>
       <a href="#support">支援</a>
       <a href="#privacy">隱私政策</a>
       <a href="#terms">使用條款</a>
@@ -777,6 +791,40 @@
     </div>
   </section>
 
+
+  <!-- ================= 保養服務 ================= -->
+  <section class="section" id="maintenance">
+    <div class="section-head"><h2>保養服務</h2><span class="en">Maintenance</span></div>
+    <p class="lede">台灣在地保養服務。我們鼓勵先自己動手：App 會依里程提醒時機並說明做法，想省事或不確定時，再交給我們。</p>
+    <div class="rule"></div>
+
+    <div class="price-grid">
+      <article class="price-card"><h3>小保養</h3><p class="price">NT$800</p><p>建議每 100 km 一次：清潔、檢查與基本調整。</p></article>
+      <article class="price-card"><h3>大保養</h3><p class="price">NT$2,000</p><p>建議每 500 km 一次：深度清潔、軸承清潔潤滑與全面檢查。</p></article>
+      <article class="price-card"><h3>大保養＋換胎</h3><p class="price">NT$2,800</p><p>大保養同時換胎，輪胎另計，含補胎液。</p></article>
+      <article class="price-card"><h3>單換胎</h3><p class="price">NT$1,200</p><p>只換輪胎，輪胎另計，含補胎液。</p></article>
+      <article class="price-card"><h3>檢測</h3><p class="price">NT$500</p><p>找出問題在哪；後續施工可折抵檢測費。</p></article>
+      <article class="price-card"><h3>首保優惠</h3><p class="price">大保養折 NT$300</p><p>第一次大保養專屬優惠，在 App 內領取，每人一次，預約時出示。</p></article>
+    </div>
+
+    <p class="note">里程只是參考：騎感變怪、出現異音或續航明顯變少時，不用等里程到，先檢查再說。保養提醒是建議，不是安全檢驗。</p>
+
+    <h3 class="sub">預約與流程</h3>
+    <div class="maint-cta">
+      <a class="btn primary" href="https://line.me/R/ti/p/@tsw7798n" target="_blank" rel="noopener">LINE 預約保養</a>
+      <span>ONEFLOAT 保養 @tsw7798n</span>
+    </div>
+    <ul class="maint-list">
+      <li>預約走 LINE 官方帳號：填寫板子型號、里程與服務項目，我們確認後再約時間。本站不提供線上預約表單與線上付款。</li>
+      <li>面交與寄送都可以。寄送前請先在 LINE 確認我們能受理你的板子與寄送方式，不要直接寄出；運費另計。</li>
+      <li>寄送包裝：原廠箱優先，否則厚紙箱加氣泡布固定、輪胎固定不晃動；關機寄送，電量保持 30–50%，寄出前拍照存證。</li>
+      <li>收到板子後三個工作天內完工寄出；急件加 NT$800，一個工作天完工。</li>
+      <li>工資保固 30 天：施工問題免費處理；零件瑕疵、耗材、摔車進水與未施工項目不在保固範圍。</li>
+      <li>零件代購：代購費 10%（最低 NT$300／筆），代購加安裝 5%；先付款後下單，國際運費與關稅實報實銷，不退換，保固依原廠。</li>
+      <li>保養服務僅限台灣。海外騎士請先參考 App 的 DIY 保養提醒，或洽詢當地店家。</li>
+    </ul>
+  </section>
+
   <!-- ================= 支援 ================= -->
   <section class="section" id="support">
     <div class="target-flash">
@@ -1013,6 +1061,31 @@
   "ONEFLOAT — 支援、隱私政策與使用條款": "ONEFLOAT — Support, Privacy Policy & Terms of Service",
   "功能": "Features",
   "演示": "Demo",
+  "保養": "Maintenance",
+  "保養服務": "Maintenance Service",
+  "台灣在地保養服務。我們鼓勵先自己動手：App 會依里程提醒時機並說明做法，想省事或不確定時，再交給我們。": "Maintenance service in Taiwan. We encourage DIY first: the app reminds you by mileage and explains how; hand it to us when you want convenience or are unsure.",
+  "小保養": "Minor Service",
+  "建議每 100 km 一次：清潔、檢查與基本調整。": "Recommended every 100 km: cleaning, inspection and basic adjustments.",
+  "大保養": "Major Service",
+  "建議每 500 km 一次：深度清潔、軸承清潔潤滑與全面檢查。": "Recommended every 500 km: deep cleaning, bearing cleaning and lubrication, and a full inspection.",
+  "大保養＋換胎": "Major Service + Tire Change",
+  "大保養同時換胎，輪胎另計，含補胎液。": "Major service with a tire change. Tire priced separately; sealant included.",
+  "單換胎": "Tire Change Only",
+  "只換輪胎，輪胎另計，含補胎液。": "Tire change only. Tire priced separately; sealant included.",
+  "檢測": "Inspection",
+  "找出問題在哪；後續施工可折抵檢測費。": "Find out what is wrong; the inspection fee is credited toward follow-up work.",
+  "首保優惠": "First-Service Offer",
+  "大保養折 NT$300": "NT$300 off major service",
+  "第一次大保養專屬優惠，在 App 內領取，每人一次，預約時出示。": "A first major-service discount claimed in the app, once per person; show it when booking.",
+  "里程只是參考：騎感變怪、出現異音或續航明顯變少時，不用等里程到，先檢查再說。保養提醒是建議，不是安全檢驗。": "Mileage is only a guide: if the ride feel changes, you hear new noises, or range drops noticeably, get it checked without waiting for the mileage. Maintenance reminders are suggestions, not a safety inspection.",
+  "預約與流程": "Booking & Process",
+  "預約走 LINE 官方帳號：填寫板子型號、里程與服務項目，我們確認後再約時間。本站不提供線上預約表單與線上付款。": "Book through our LINE official account: send your board model, mileage and service item, and we will confirm a time. This website has no online booking form or online payment.",
+  "面交與寄送都可以。寄送前請先在 LINE 確認我們能受理你的板子與寄送方式，不要直接寄出；運費另計。": "Meetup and shipping are both available. Before shipping, confirm on LINE that we can accept your board and shipping method — do not just send it. Shipping is charged separately.",
+  "寄送包裝：原廠箱優先，否則厚紙箱加氣泡布固定、輪胎固定不晃動；關機寄送，電量保持 30–50%，寄出前拍照存證。": "Packing: original box preferred, otherwise a thick carton with bubble wrap and the wheel secured; ship powered off with battery at 30–50%, and photograph it before sending.",
+  "收到板子後三個工作天內完工寄出；急件加 NT$800，一個工作天完工。": "We finish and ship back within three business days of receiving your board; rush service adds NT$800 for one business day.",
+  "工資保固 30 天：施工問題免費處理；零件瑕疵、耗材、摔車進水與未施工項目不在保固範圍。": "30-day workmanship warranty: workmanship issues are fixed free; part defects, wear items, crash or water damage, and items we did not service are not covered.",
+  "零件代購：代購費 10%（最低 NT$300／筆），代購加安裝 5%；先付款後下單，國際運費與關稅實報實銷，不退換，保固依原廠。": "Parts proxy purchasing: 10% fee (minimum NT$300 per order), 5% with installation; payment before ordering, international shipping and duties at cost, no returns, warranty per the manufacturer.",
+  "保養服務僅限台灣。海外騎士請先參考 App 的 DIY 保養提醒，或洽詢當地店家。": "Maintenance service is Taiwan only. Riders elsewhere: start with the app's DIY maintenance reminders, or ask a local shop.",
   "支援": "Support",
   "隱私政策": "Privacy Policy",
   "刪除帳號": "Delete Account",
