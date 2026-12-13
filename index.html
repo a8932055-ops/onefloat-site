@@ -114,8 +114,8 @@
   }
   nav .links a:hover,nav .links a:focus-visible{color:var(--ice-bright);background:rgba(125,215,242,.1)}
   @media (max-width:560px){
-    nav .links{flex-wrap:nowrap;gap:0}
-    nav .links a{padding:10px 6px;font-size:.85rem;white-space:nowrap}
+    nav .links{flex-wrap:wrap;gap:0}
+    nav .links a{padding:8px 7px;font-size:.85rem;white-space:normal}
     .brand{letter-spacing:.08em;margin-right:4px}
     .brand .brand-name{display:none}
   }
@@ -439,6 +439,58 @@
     nav .wrap{flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
     nav .links{margin-left:auto}
     section{scroll-margin-top:118px}
+  }
+
+  /* ---------- mobile overflow fixes (EN labels are longer) ---------- */
+  html,body{overflow-x:clip}
+  body{overflow-wrap:break-word}
+  img,svg{max-width:100%}
+  a{overflow-wrap:anywhere}
+  .wrap{width:100%}
+  .demo-wrap>*{min-width:0}
+  .phone{max-width:100%}
+  .watch{width:min(204px,100%);height:auto;aspect-ratio:1}
+  .watch-case{width:100%;height:100%}
+  @media (max-width:760px){
+    /* nav: brand row, then links wrap onto their own full-width row(s) */
+    nav .wrap{gap:2px 8px}
+    .brand{margin-right:auto}
+    nav .links{flex:1 1 100%;order:2;margin-left:0;justify-content:flex-start;flex-wrap:wrap;min-width:0}
+    nav .links a{min-height:40px}
+    .lang-toggle{margin-left:auto}
+    .lang-toggle button{padding:8px 11px;min-height:40px}
+    section{scroll-margin-top:150px}
+    /* demo order: short intro -> phone -> watch (centered, labelled) -> detail list */
+    .demo-wrap{flex-direction:column;flex-wrap:nowrap;gap:20px}
+    .demo-copy{display:contents}
+    .demo-badge{order:1;align-self:flex-start;margin-bottom:0}
+    .demo-copy p{order:2;align-self:stretch;margin:0}
+    .demo-phone-col{order:3;width:min(380px,100%);margin:0 auto}
+    .demo-watch-col{order:4;width:100%;margin:0 auto;padding-top:52px;text-align:center}
+    .demo-copy ul{order:5;align-self:stretch}
+    .watch-caption{max-width:320px;margin-left:auto;margin-right:auto}
+  }
+  @media (max-width:420px){
+    .wrap{padding:0 14px}
+    h1{font-size:clamp(2.2rem,11vw,2.6rem);letter-spacing:.06em}
+    .btn{max-width:100%;justify-content:center;text-align:center}
+    .disclaimer{border-radius:16px}
+    .board-switch{gap:6px}
+    .board-switch button{min-width:0;padding:0 4px;font-size:.82rem;overflow-wrap:break-word}
+    .demo-panel{padding:4px 10px 14px}
+    .dual-ring{width:min(232px,100%);height:auto;aspect-ratio:1}
+    .dual-ring svg{width:100%;height:100%}
+    .seg{margin:8px 0 10px}
+    .seg button{padding:0 4px;font-size:.88rem}
+    .stat .k{font-size:.76rem;letter-spacing:0;overflow-wrap:anywhere}
+    .stat .v{font-size:.94rem}
+    .temp-cell .k{overflow-wrap:anywhere}
+    .batt-card{gap:10px;padding:10px 12px}
+    .pill{padding:6px 10px;font-size:.86rem}
+    .speed-head{flex-wrap:wrap}
+    .garage-card .name{min-width:0;overflow-wrap:break-word}
+    .steps li{padding-left:50px}
+    footer nav{margin-left:0}
   }
 </style>
 </head>
