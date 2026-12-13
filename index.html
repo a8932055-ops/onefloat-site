@@ -193,6 +193,94 @@
     background:rgba(125,215,242,.05);margin:0 0 8px;
   }
 
+  /* ---------- interactive demo ---------- */
+  .demo-wrap{display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap}
+  .demo-copy{flex:1 1 260px;min-width:240px}
+  .demo-copy p{color:var(--muted);margin:0 0 14px}
+  .demo-copy ul{color:var(--muted);margin:0;padding-left:1.2em}
+  .demo-copy li{margin-bottom:8px}
+  .demo-badge{
+    display:inline-block;border:1px solid rgba(255,196,86,.5);color:#ffd98a;
+    border-radius:999px;padding:5px 13px;font-size:.88rem;font-weight:700;
+    background:rgba(255,196,86,.08);margin-bottom:16px;
+  }
+  .phone{
+    flex:none;width:min(380px,100%);margin:0 auto;
+    background:#04101d;border:1px solid var(--line-strong);border-radius:44px;
+    padding:14px 14px 10px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 6px rgba(11,33,56,.7);
+  }
+  .phone-notch{width:110px;height:22px;background:#04101d;border:1px solid var(--line);border-top:none;border-radius:0 0 14px 14px;margin:-14px auto 8px}
+  .phone-head{display:flex;align-items:center;justify-content:space-between;padding:2px 6px 10px}
+  .phone-head .logo{font-family:"Chakra Petch","Segoe UI",system-ui,sans-serif;font-weight:700;letter-spacing:.16em;font-size:.95rem}
+  .phone-head .logo .one{color:var(--ice)}
+  .phone-head .demo-tag{font-size:.72rem;color:#ffd98a;border:1px solid rgba(255,196,86,.45);border-radius:999px;padding:2px 9px;font-weight:700}
+  .board-switch{display:flex;gap:8px;padding:0 2px 12px}
+  .board-switch button{
+    flex:1;min-height:42px;border-radius:999px;border:1px solid var(--line);
+    background:rgba(125,215,242,.05);color:var(--muted);font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  .board-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e;border-color:transparent}
+  .demo-panel{display:none;min-height:430px}
+  .demo-panel.active{display:block}
+  .gauge{position:relative;width:216px;height:216px;margin:6px auto 2px}
+  .gauge svg{transform:rotate(135deg)}
+  .gauge .arc-bg{stroke:rgba(125,215,242,.14)}
+  .gauge .arc-fg{stroke:var(--ice);transition:stroke-dashoffset .25s linear}
+  .gauge-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .speed{font-family:"Chakra Petch","Segoe UI",system-ui,sans-serif;font-size:3.4rem;font-weight:700;line-height:1}
+  .speed-unit{color:var(--faint);font-size:.85rem;letter-spacing:.12em}
+  .batt-line{color:var(--ice-bright);font-weight:700;margin-top:8px}
+  .duty{margin:14px 4px 4px}
+  .duty-head{display:flex;justify-content:space-between;font-size:.88rem;color:var(--muted);margin-bottom:6px}
+  .duty-head b{color:var(--text)}
+  .duty-track{height:12px;border-radius:999px;background:rgba(125,215,242,.13);overflow:hidden}
+  .duty-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--ice-deep),var(--ice));transition:width .18s linear}
+  .duty-fill.danger{background:linear-gradient(90deg,#d64545,#ff6b6b)}
+  .demo-cells{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:16px 2px}
+  .demo-cell{border:1px solid var(--line);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(125,215,242,.05);text-align:center;padding:6px}
+  .demo-cell .v{font-weight:900;font-size:1.02rem}
+  .demo-cell .k{color:var(--faint);font-size:.74rem}
+  .ride-btn{
+    display:block;width:calc(100% - 4px);margin:4px 2px 8px;min-height:50px;border:none;border-radius:999px;
+    background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e;font:inherit;font-weight:900;font-size:1rem;cursor:pointer;
+  }
+  .ride-btn:hover{filter:brightness(1.12)}
+  .rank-list{list-style:none;margin:4px 2px;padding:0}
+  .rank-list li{
+    display:flex;align-items:center;gap:12px;padding:12px 14px;margin-bottom:10px;
+    border:1px solid var(--line);border-radius:16px;background:rgba(125,215,242,.05);
+  }
+  .rank-list li.me{border-color:var(--ice);background:rgba(125,215,242,.13)}
+  .medal{
+    flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:900;
+    border:1.5px solid var(--line-strong);color:var(--ice-bright);font-family:"Chakra Petch","Segoe UI",system-ui,sans-serif;
+  }
+  .rank-list .who{font-weight:700}
+  .rank-list .km{margin-left:auto;color:var(--ice-bright);font-weight:900;white-space:nowrap}
+  .rank-note{color:var(--faint);font-size:.85rem;text-align:center;margin:12px 0 0}
+  .garage-card{
+    display:block;width:100%;text-align:left;font:inherit;color:var(--text);cursor:pointer;
+    border:1px solid var(--line);border-radius:18px;background:linear-gradient(165deg,var(--panel2),var(--panel));
+    padding:16px 18px;margin:0 0 12px;
+  }
+  .garage-card .row{display:flex;align-items:baseline;gap:10px}
+  .garage-card .name{font-weight:900;font-size:1.08rem}
+  .garage-card .total{margin-left:auto;color:var(--ice-bright);font-weight:900;white-space:nowrap}
+  .garage-card .meta{color:var(--muted);font-size:.9rem;margin-top:4px}
+  .maint-tag{display:inline-block;margin-top:9px;font-size:.8rem;font-weight:700;border-radius:999px;padding:3px 11px;border:1px solid var(--line);color:var(--ice-bright);background:rgba(125,215,242,.07)}
+  .maint-tag.warn{color:#ffd98a;border-color:rgba(255,196,86,.5);background:rgba(255,196,86,.08)}
+  .garage-detail{color:var(--muted);font-size:.92rem;margin:10px 0 0;display:none}
+  .garage-card.open .garage-detail{display:block}
+  .demo-tabs{display:flex;border-top:1px solid var(--line);margin:10px -6px 0;padding-top:8px}
+  .demo-tabs button{
+    flex:1;min-height:52px;border:none;background:none;color:var(--faint);font:inherit;font-weight:700;font-size:.95rem;cursor:pointer;border-radius:14px;
+  }
+  .demo-tabs button[aria-selected="true"]{color:var(--ice-bright);background:rgba(125,215,242,.1)}
+  .demo-tabs .ic{display:block;font-size:1.15rem;line-height:1.25}
+  @media (prefers-reduced-motion:reduce){
+    .gauge .arc-fg,.duty-fill{transition:none}
+  }
+
   footer{
     margin-top:64px;border-top:1px solid var(--line);
     padding:34px 0 46px;color:var(--faint);font-size:.92rem;
@@ -212,6 +300,7 @@
     <a class="brand" href="#top" aria-label="ONEFLOAT 首頁"><img src="icon.png" alt=""><span class="brand-name">ONEFLOAT</span></a>
     <div class="links">
       <a href="#features">功能</a>
+      <a href="#demo">演示</a>
       <a href="#support">支援</a>
       <a href="#privacy">隱私政策</a>
       <a href="#delete-account">刪除帳號</a>
@@ -284,6 +373,102 @@
         <p>依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史；需要服務時可直接透過 LINE 預約。</p>
         <span class="tag">依里程提醒</span>
       </article>
+    </div>
+  </section>
+
+  <!-- ================= 互動演示 ================= -->
+  <section class="section" id="demo">
+    <div class="target-flash">
+    <div class="section-head"><h2>互動演示</h2><span class="en">Demo</span></div>
+    <p class="lede">不用安裝，先點點看 ONEFLOAT 長什麼樣。</p>
+    <div class="rule"></div>
+    <div class="demo-wrap">
+      <div class="demo-copy">
+        <span class="demo-badge">互動演示・假資料</span>
+        <p>右邊這支手機可以直接操作：切換板子、開始模擬騎乘、看排行榜與板倉。</p>
+        <ul>
+          <li>所有數字都是假的，不連藍牙、不需登入</li>
+          <li>動力輸出接近極限時會變紅提醒，跟 App 裡一樣</li>
+          <li>保養提醒依里程出現，小保 100 km、大保 500 km</li>
+        </ul>
+      </div>
+
+      <div class="phone" role="group" aria-label="ONEFLOAT 互動演示（假資料）">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-head">
+          <span class="logo"><span class="one">ONE</span>FLOAT</span>
+          <span class="demo-tag">演示・假資料</span>
+        </div>
+        <div class="board-switch" role="group" aria-label="切換板子">
+          <button type="button" data-board="adv2" aria-pressed="true">ADV2</button>
+          <button type="button" data-board="xrc" aria-pressed="false">XR Classic</button>
+          <button type="button" data-board="pintx" aria-pressed="false">Pint X</button>
+        </div>
+
+        <div class="demo-panel active" id="panel-dash" role="tabpanel" aria-label="儀表演示">
+          <div class="gauge">
+            <svg width="216" height="216" viewBox="0 0 216 216" aria-hidden="true">
+              <circle class="arc-bg" cx="108" cy="108" r="92" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="433.5 578"/>
+              <circle class="arc-fg" id="battArc" cx="108" cy="108" r="92" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="433.5 578" stroke-dashoffset="60"/>
+            </svg>
+            <div class="gauge-center">
+              <span class="speed" id="speedVal">0.0</span>
+              <span class="speed-unit">KM/H</span>
+              <span class="batt-line">電量 <span id="battVal">86</span>%</span>
+            </div>
+          </div>
+          <div class="duty">
+            <div class="duty-head"><span>動力輸出</span><b id="dutyVal">0%</b></div>
+            <div class="duty-track"><div class="duty-fill" id="dutyFill"></div></div>
+          </div>
+          <div class="demo-cells">
+            <div class="demo-cell"><span class="v" id="distVal">0.00</span><span class="k">本次 km</span></div>
+            <div class="demo-cell"><span class="v" id="voltVal">79.8V</span><span class="k">電壓</span></div>
+            <div class="demo-cell"><span class="v" id="tempVal">34°C</span><span class="k">馬達溫度</span></div>
+          </div>
+          <button type="button" class="ride-btn" id="rideBtn">開始模擬騎乘</button>
+        </div>
+
+        <div class="demo-panel" id="panel-rank" role="tabpanel" aria-label="排行榜演示">
+          <ol class="rank-list">
+            <li><span class="medal">1</span><span class="who">八卦山飛毛腿</span><span class="km">128.4 km</span></li>
+            <li><span class="medal">2</span><span class="who">夜騎小隊長</span><span class="km">96.2 km</span></li>
+            <li class="me"><span class="medal">3</span><span class="who">你</span><span class="km">84.7 km</span></li>
+            <li><span class="medal">4</span><span class="who">海線追風</span><span class="km">71.3 km</span></li>
+            <li><span class="medal">5</span><span class="who">慢慢騎比較快</span><span class="km">58.9 km</span></li>
+          </ol>
+          <p class="rank-note">本週里程排行（假資料）・預設不參加，開啟才會出現</p>
+        </div>
+
+        <div class="demo-panel" id="panel-garage" role="tabpanel" aria-label="板倉演示">
+          <button type="button" class="garage-card">
+            <span class="row"><span class="name">Floatwheel ADV2</span><span class="total">3,626 km</span></span>
+            <span class="meta">VESC 板・上次騎乘 昨天</span><br>
+            <span class="maint-tag warn">大保養快到了・還剩 38 km</span>
+            <span class="garage-detail">電池健康良好，胎壓正常。大保養含軸承清潔潤滑，點 LINE 就能預約（演示）。</span>
+          </button>
+          <button type="button" class="garage-card">
+            <span class="row"><span class="name">Onewheel XR Classic</span><span class="total">5,639 km</span></span>
+            <span class="meta">原廠板・Delirium 模式</span><br>
+            <span class="maint-tag">小保養完成・下次 100 km 後</span>
+            <span class="garage-detail">原廠板即時數據需官方 App 背景連線，ONEFLOAT 負責中文儀表與紀錄（演示）。</span>
+          </button>
+          <button type="button" class="garage-card">
+            <span class="row"><span class="name">Onewheel Pint X</span><span class="total">613 km</span></span>
+            <span class="meta">原廠板・Skyline 模式</span><br>
+            <span class="maint-tag warn">小保養到期・已超過 12 km</span>
+            <span class="garage-detail">小保養檢查胎壓、腳踏感應與螺絲扭力，自己 DIY 或預約都可以（演示）。</span>
+          </button>
+          <p class="rank-note">點板子卡片看細節（假資料）</p>
+        </div>
+
+        <div class="demo-tabs" role="tablist" aria-label="演示分頁">
+          <button type="button" role="tab" data-panel="panel-dash" aria-selected="true"><span class="ic" aria-hidden="true">◎</span>儀表</button>
+          <button type="button" role="tab" data-panel="panel-rank" aria-selected="false"><span class="ic" aria-hidden="true">▥</span>排行榜</button>
+          <button type="button" role="tab" data-panel="panel-garage" aria-selected="false"><span class="ic" aria-hidden="true">▦</span>板倉</button>
+        </div>
+      </div>
+    </div>
     </div>
   </section>
 
@@ -441,5 +626,87 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  "use strict";
+  var boards = {
+    adv2:  { batt: 86, volt: 79.8, temp: 34, cruise: 26, peak: 38 },
+    xrc:   { batt: 72, volt: 61.4, temp: 38, cruise: 22, peak: 31 },
+    pintx: { batt: 64, volt: 58.9, temp: 36, cruise: 19, peak: 27 }
+  };
+  var cur = "adv2", riding = false, timer = null, t = 0, dist = 0;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(id){ return document.getElementById(id); };
+  var speedEl=$("speedVal"), battEl=$("battVal"), arcEl=$("battArc"),
+      dutyEl=$("dutyVal"), fillEl=$("dutyFill"), distEl=$("distVal"),
+      voltEl=$("voltVal"), tempEl=$("tempVal"), btn=$("rideBtn");
+  var ARC = 433.5;
+
+  function render(speed, batt, duty){
+    speedEl.textContent = speed.toFixed(1);
+    battEl.textContent = Math.round(batt);
+    arcEl.style.strokeDashoffset = (ARC * (1 - batt/100)).toFixed(1);
+    arcEl.style.stroke = batt < 20 ? "#ff6b6b" : "";
+    dutyEl.textContent = Math.round(duty) + "%";
+    fillEl.style.width = Math.min(duty,100) + "%";
+    fillEl.classList.toggle("danger", duty >= 80);
+    distEl.textContent = dist.toFixed(2);
+  }
+  function idle(){
+    var b = boards[cur];
+    render(0, b.batt, 0);
+    voltEl.textContent = b.volt.toFixed(1) + "V";
+    tempEl.textContent = b.temp + "°C";
+  }
+  function tick(){
+    var b = boards[cur];
+    t += 0.14;
+    var wave = (Math.sin(t) + Math.sin(t*0.37+1.3)) / 2;      // -1..1
+    var speed = Math.max(0, b.cruise + wave * (b.peak - b.cruise) * 0.85 + (Math.random()-0.5)*1.6);
+    var duty = Math.min(97, Math.pow(speed / b.peak, 1.6) * 92 + Math.random()*4);
+    b.batt = Math.max(5, b.batt - 0.004);
+    dist += speed * 0.14 / 3600;
+    voltEl.textContent = (b.volt - duty*0.012).toFixed(1) + "V";
+    tempEl.textContent = Math.round(b.temp + duty*0.09) + "°C";
+    render(speed, b.batt, duty);
+  }
+  function setRiding(on){
+    riding = on;
+    btn.textContent = on ? "暫停模擬" : "開始模擬騎乘";
+    if (on && !timer) timer = setInterval(tick, 140);
+    if (!on && timer){ clearInterval(timer); timer = null; }
+    if (!on) render(0, boards[cur].batt, 0);
+  }
+  btn.addEventListener("click", function(){ setRiding(!riding); });
+
+  document.querySelectorAll(".board-switch button").forEach(function(b){
+    b.addEventListener("click", function(){
+      document.querySelectorAll(".board-switch button").forEach(function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      cur = b.getAttribute("data-board");
+      if (!riding) idle();
+    });
+  });
+
+  document.querySelectorAll(".demo-tabs button").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      document.querySelectorAll(".demo-tabs button").forEach(function(x){
+        x.setAttribute("aria-selected", x === tab ? "true" : "false");
+      });
+      document.querySelectorAll(".demo-panel").forEach(function(p){
+        p.classList.toggle("active", p.id === tab.getAttribute("data-panel"));
+      });
+    });
+  });
+
+  document.querySelectorAll(".garage-card").forEach(function(card){
+    card.addEventListener("click", function(){ card.classList.toggle("open"); });
+  });
+
+  idle();
+  if (reduced) btn.textContent = "開始模擬騎乘（已依系統設定暫停動畫）";
+})();
+</script>
 </body>
 </html>
