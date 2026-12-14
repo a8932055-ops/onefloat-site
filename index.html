@@ -515,7 +515,8 @@
     <div class="links">
       <a href="#features">功能</a>
       <a href="#demo">演示</a>
-      <a href="#maintenance">保養</a>
+      <!-- 保養區暫時隱藏（App 上架後再開啟）：重新啟用時，取消下一行註解，並移除 #maintenance section 的 style="display:none" -->
+      <!-- <a href="#maintenance">保養</a> -->
       <a href="#support">支援</a>
       <a href="#privacy">隱私政策</a>
       <a href="#terms">使用條款</a>
@@ -552,7 +553,9 @@
         聯絡支援
       </a>
       <a class="btn" href="#privacy">隱私政策</a>
+      <!-- 保養預約入口暫時隱藏（App 上架後再開啟）：重新啟用時取消下一行註解
       <a class="btn" href="https://line.me/R/ti/p/@tsw7798n" target="_blank" rel="noopener">LINE 預約保養</a>
+      -->
     </div>
   </div>
 </header>
@@ -586,7 +589,8 @@
       <article class="feature">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
         <h3>保養提醒</h3>
-        <p>依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史；需要服務時可直接透過 LINE 預約。</p>
+        <!-- 保養預約文案暫時隱藏（App 上架後再開啟）：原句為「依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史；需要服務時可直接透過 LINE 預約。」 -->
+        <p>依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史。</p>
         <span class="tag">依里程提醒</span>
       </article>
     </div>
@@ -719,7 +723,7 @@
             <span class="row"><span class="name">Floatwheel ADV2</span><span class="total">3625.9 km</span></span>
             <span class="meta"><span>控制器：</span>ADV500 · VESC <span>板</span></span><br>
             <span class="maint-tag warn">距下次大保養 38 km</span>
-            <span class="garage-detail">電池健康良好，胎壓正常。大保養含軸承清潔潤滑，點 LINE 就能預約（演示）。</span>
+            <span class="garage-detail">電池健康良好，胎壓正常。大保養含軸承清潔潤滑（演示）。</span>
           </button>
           <button type="button" class="garage-card">
             <span class="row"><span class="name">Onewheel XR Classic</span><span class="total">5639.1 km</span></span>
@@ -731,7 +735,7 @@
             <span class="row"><span class="name">Onewheel Pint X</span><span class="total">613.2 km</span></span>
             <span class="meta">原廠板・Skyline 模式</span><br>
             <span class="maint-tag warn">小保養到期，已超過 12 km</span>
-            <span class="garage-detail">小保養檢查胎壓、腳踏感應與螺絲扭力，自己 DIY 或預約都可以（演示）。</span>
+            <span class="garage-detail">小保養檢查胎壓、腳踏感應與螺絲扭力（演示）。</span>
           </button>
           <div class="hub-head"><span class="icon-badge" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L5 16v3h3l4.3-4.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-.7-.7-2.1 2.4-2.8z"/></svg></span><span class="hub-title">保養</span><span class="hub-line"></span></div>
           <button type="button" class="hub-entry garage-card">
@@ -792,8 +796,11 @@
   </section>
 
 
-  <!-- ================= 保養服務 ================= -->
-  <section class="section" id="maintenance">
+  <!-- ================= 保養服務（暫時隱藏） =================
+       App 尚未上架，先不公開營運項目，避免觀感不佳。
+       重新啟用：移除下方 section 的 style="display:none"，
+       並取消導覽列中「保養」連結的註解。內容與 i18n 詞條保留不動。 -->
+  <section class="section" id="maintenance" style="display:none" aria-hidden="true">
     <div class="section-head"><h2>保養服務</h2><span class="en">Maintenance</span></div>
     <p class="lede">台灣在地保養服務。我們鼓勵先自己動手：App 會依里程提醒時機並說明做法，想省事或不確定時，再交給我們。</p>
     <div class="rule"></div>
@@ -829,7 +836,8 @@
   <section class="section" id="support">
     <div class="target-flash">
     <div class="section-head"><h2>支援</h2><span class="en">Support</span></div>
-    <p class="lede">使用上有問題、想回報錯誤，或要預約保養，都可以從下面兩個管道聯絡我們。</p>
+    <!-- 保養預約文案暫時隱藏（App 上架後再開啟）：原句含「或要預約保養」 -->
+    <p class="lede">使用上有問題、想回報錯誤，都可以從下面兩個管道聯絡我們。</p>
     <div class="rule"></div>
 
     <div class="contact-grid">
@@ -845,7 +853,8 @@
       </a>
     </div>
 
-    <p class="note">支援信箱（support@onefloat.app）我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計）。複雜問題可能需要更久時間處理，我們會先回覆說明進度。LINE 保養預約為另外約定的付費服務，回覆與工期依預約確認內容為準，不適用此時限。</p>
+    <p class="note">支援信箱（support@onefloat.app）我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計）。複雜問題可能需要更久時間處理，我們會先回覆說明進度。</p>
+    <!-- 保養預約文案暫時隱藏（App 上架後再開啟）：原 note 末句為「LINE 保養預約為另外約定的付費服務，回覆與工期依預約確認內容為準，不適用此時限。」 -->
 
     <h3 class="sub">常見問題</h3>
 
@@ -872,12 +881,14 @@
       </div>
     </details>
 
+    <!-- 保養預約 FAQ 暫時隱藏（App 上架後再開啟）：重新啟用時取消本註解區塊
     <details>
       <summary>保養怎麼預約？</summary>
       <div class="answer">
         <p>加入 LINE 官方帳號「ONEFLOAT 保養」@tsw7798n（<a href="https://line.me/R/ti/p/@tsw7798n" target="_blank" rel="noopener">https://line.me/R/ti/p/@tsw7798n</a>），點選「預約保養」填寫板子型號、里程與服務項目即可，面交與寄送都可以。</p>
       </div>
     </details>
+    -->
 
     <details>
       <summary>我的 GPS 軌跡會被上傳嗎？</summary>
@@ -1062,6 +1073,11 @@
   "功能": "Features",
   "演示": "Demo",
   "保養": "Maintenance",
+  "依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史。": "Mileage-based reminders for minor and major service, with a service history for every board.",
+  "電池健康良好，胎壓正常。大保養含軸承清潔潤滑（演示）。": "Battery health is good and tire pressure is normal. Major service includes bearing cleaning and lubrication (demo).",
+  "小保養檢查胎壓、腳踏感應與螺絲扭力（演示）。": "Minor service checks tire pressure, footpad sensors and bolt torque (demo).",
+  "使用上有問題、想回報錯誤，都可以從下面兩個管道聯絡我們。": "Questions or bug reports — reach us through either channel below.",
+  "支援信箱（support@onefloat.app）我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計）。複雜問題可能需要更久時間處理，我們會先回覆說明進度。": "We aim to send a first reply to support email (support@onefloat.app) within 3 business days (Taiwan business days, excluding weekends and public holidays). Complex issues may take longer to resolve, in which case we will reply first with a progress update.",
   "保養服務": "Maintenance Service",
   "台灣在地保養服務。我們鼓勵先自己動手：App 會依里程提醒時機並說明做法，想省事或不確定時，再交給我們。": "Maintenance service in Taiwan. We encourage DIY first: the app reminds you by mileage and explains how; hand it to us when you want convenience or are unsure.",
   "小保養": "Minor Service",
