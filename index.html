@@ -907,56 +907,60 @@
 
     <article class="doc">
       <h3>ONEFLOAT 隱私政策</h3>
-      <p class="meta">生效日期：2026 年 12 月 13 日</p>
+      <p class="meta">生效日期：2026 年 12 月 16 日</p>
       <p class="meta">營運者：ONEFLOAT</p>
       <p class="meta">聯絡信箱：<a href="mailto:support@onefloat.app">support@onefloat.app</a></p>
       <p class="intro">ONEFLOAT（以下稱「本 App」）由 ONEFLOAT 營運。本政策說明本 App 蒐集哪些資料、如何使用，以及你如何控制這些資料。</p>
 
       <h4>1. 不登入也能用</h4>
-      <p>儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳。</p>
+      <p>儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填機種相容性回報（見第 4 節），該回報不含個人資料。</p>
 
       <h4>2. 登入時蒐集的資料</h4>
       <p>當你選擇以 Google 或 Apple 帳號登入時，我們透過該登入服務與 Supabase（雲端資料庫服務商，伺服器位於新加坡地區）取得並儲存：電子郵件地址與顯示名稱（辨識帳號）；同步的板子資料（型號、暱稱、總里程）；保養紀錄（項目與日期）；騎乘摘要（日期、距離、時間、平均／最高速度等統計數字）。</p>
       <p>我們不會上傳你的 GPS 軌跡。軌跡只存在你的手機裡，除非你自己匯出分享。雲端資料以資料列層級權限（RLS）保護，每個帳號只能存取自己的資料，傳輸全程加密（HTTPS）。</p>
 
       <h4>3. 排行榜（預設不參加）</h4>
-      <p>排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與里程統計（本週／本月／總里程）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。</p>
+      <p>排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與統計（本週／本月／總里程、最高速度與累積爬升；爬升為 GPS 高度估算）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。</p>
 
-      <h4>4. 手機權限與第三方服務</h4>
+      <h4>4. 選填的機種相容性回報（預設不送）</h4>
+      <p>連上尚未實測的機型組合時，App 可能詢問你是否送出一筆相容性回報，協助我們支援更多板子。完全選填：不送、稍後再說或不要再問，都不影響任何功能。送出前你可以預覽回報的全部內容。</p>
+      <p>回報只含板子的技術資訊：機型、硬體與韌體版本、設定版面判別結果、功能是否可用，以及你選填的問卷答案（例如電池為原廠或改裝、燈光與停車功能狀態）與備註。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄、精確里程、藍牙 MAC／UUID 或序號。回報不需登入，儲存於 Supabase（新加坡地區）；一般使用者無法讀取任何人的回報。</p>
+
+      <h4>5. 手機權限與第三方服務</h4>
       <p class="perm"><b>藍牙：</b>連接你的板子讀取騎乘數據，數據在本機處理。</p>
       <p class="perm"><b>位置：</b>記錄騎乘軌跡（只存手機本機）與查詢天氣。天氣功能會把你的座標傳送給 Open-Meteo（open-meteo.com）換取天氣資訊，不附帶帳號資料。</p>
       <p class="perm"><b>地圖：</b>地圖圖磚由 OpenStreetMap 與 Esri 等圖磚服務提供；載入圖磚時，該服務會收到圖磚座標與你的 IP 位址，屬一般網路請求。</p>
       <p class="perm"><b>通知：</b>騎乘提醒與警告（若你開啟）。</p>
       <p>你可以隨時在手機系統設定中撤回這些權限，撤回後相關功能將無法使用，但不影響其他功能。</p>
 
-      <h4>5. 資料如何使用</h4>
-      <p>我們只用上述資料提供同步、排行榜與保養提醒功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。</p>
+      <h4>6. 資料如何使用</h4>
+      <p>我們只用上述資料提供同步、排行榜、保養提醒與機種相容性改善功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。</p>
 
-      <h4>6. 保養預約</h4>
+      <h4>7. 保養預約</h4>
       <p>當你透過 LINE 官方帳號預約保養時，你提供的聯絡方式與板子資訊只用於安排該次服務。</p>
 
-      <h4>7. 跨境傳輸</h4>
-      <p>登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4 節）。這些地區的個人資料保護法規可能與你所在地不同。</p>
-      <p>跨境傳輸僅在你主動登入並啟用同步／排行榜時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。</p>
+      <h4>8. 跨境傳輸</h4>
+      <p>登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4、5 節）。這些地區的個人資料保護法規可能與你所在地不同。</p>
+      <p>跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出機種相容性回報時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。</p>
 
-      <h4>8. 你的權利與帳號刪除</h4>
+      <h4>9. 你的權利與帳號刪除</h4>
       <p>你可以隨時登出，登出後本機資料仍保留在手機上。如需刪除雲端帳號與全部同步資料，可直接在 App 內操作：設定 → 帳號 →「刪除帳號」，輸入「刪除」並完成最後確認後，雲端帳號與同步資料即會刪除，本機紀錄保留。也可以來信 <a href="mailto:support@onefloat.app">support@onefloat.app</a> 申請，我們會在合理期間內刪除並回覆確認。關閉排行榜開關即可立即停止公開顯示。</p>
       <p>依你所在地的法規（例如台灣《個人資料保護法》、歐盟《一般資料保護規則》GDPR），你對我們持有的你的個人資料享有以下權利：查詢與閱覽、請求提供複本（資料可攜）、補充或更正、限制或停止蒐集／處理／利用、刪除，以及反對處理。若處理是基於你的同意，你也可隨時撤回同意，撤回不影響撤回前處理的合法性。</p>
       <p>行使上述權利，請來信 <a href="mailto:support@onefloat.app">support@onefloat.app</a>，註明你的登入方式與帳號電子郵件。我們可能先驗證你的身分以保護帳號安全，並在法規要求的期間內回覆（GDPR 原則上為一個月內，複雜案件得依法延長並通知你）。若你認為你的權利受侵害，可向你所在地的主管機關或資料保護機關申訴。</p>
 
-      <h4>9. 兒童</h4>
+      <h4>10. 兒童</h4>
       <p>本 App 不以 13 歲以下兒童為對象，我們不會在知情情況下蒐集兒童的個人資料。</p>
 
-      <h4>10. 政策變更</h4>
+      <h4>11. 政策變更</h4>
       <p>本政策如有重大變更，我們會在 App 內或本頁面公告，並更新生效日期。</p>
 
-      <h4>11. 聯絡我們</h4>
+      <h4>12. 聯絡我們</h4>
       <p>ONEFLOAT<br><a href="mailto:support@onefloat.app">support@onefloat.app</a></p>
 
       <div class="en-summary" id="english" lang="en">
         <h3>ONEFLOAT Privacy Policy (English summary)</h3>
-        <p>Effective December 13, 2026. Operator: ONEFLOAT. Contact: <a href="mailto:support@onefloat.app">support@onefloat.app</a>.</p>
-        <p>ONEFLOAT works without an account; ride records and board data stay on your phone unless you sign in. If you sign in with Google or Apple, we store via Supabase (Singapore region, row-level security, HTTPS): your email and display name, synced board data (model, nickname, total mileage), maintenance records, and ride summaries (date, distance, duration, speed statistics). We do not upload GPS tracks. The leaderboard is off by default; only if you opt in are your chosen public nickname and mileage statistics visible to other users, and you can opt out at any time. Bluetooth connects to your board. Location records rides on-device and is sent to Open-Meteo for weather (no account data attached). Map tiles from OpenStreetMap/Esri receive tile coordinates and your IP address as part of normal network requests. Notifications are used for ride alerts if enabled. We do not sell personal data, serve ads, or use third-party advertising/analytics SDKs. To delete your cloud account and synced data, use the in-app option in Settings → Account → Delete Account (type DELETE and confirm; cloud data is deleted, local records are kept), or email <a href="mailto:support@onefloat.app">support@onefloat.app</a> as an alternative. Signed-in data is transferred to and stored outside Taiwan: Supabase servers are in Singapore, and sign-in, weather and map providers may process data in other countries; if you do not accept cross-border transfer, simply do not sign in — core features keep data on your phone. Depending on where you live (for example Taiwan's Personal Data Protection Act or the EU GDPR), you may request access, a copy/portability, correction, restriction, cessation of use or deletion, object to processing, and withdraw consent at any time; email us to exercise these rights (GDPR requests are answered within one month in principle), and you may complain to your local supervisory authority. ONEFLOAT is not directed at children under 13. Material changes will be announced in the app or on this page.</p>
+        <p>Effective December 16, 2026. Operator: ONEFLOAT. Contact: <a href="mailto:support@onefloat.app">support@onefloat.app</a>.</p>
+        <p>ONEFLOAT works without an account; ride records and board data stay on your phone unless you sign in. If you sign in with Google or Apple, we store via Supabase (Singapore region, row-level security, HTTPS): your email and display name, synced board data (model, nickname, total mileage), maintenance records, and ride summaries (date, distance, duration, speed statistics). We do not upload GPS tracks. An optional board-compatibility report may be offered when you connect an untested board combination; it is sent only with your consent, can be previewed in full, and contains only board technical information (model, hardware/firmware versions, config-layout identification, feature availability and your optional questionnaire answers) — no account, name, email, nickname, photo, GPS, ride records, precise mileage, Bluetooth MAC/UUID or serial number. It needs no sign-in and is stored in Supabase (Singapore); users cannot read anyone's reports. The leaderboard is off by default; only if you opt in are your chosen public nickname and statistics (mileage, top speed and GPS-estimated cumulative ascent) visible to other users, and you can opt out at any time. Bluetooth connects to your board. Location records rides on-device and is sent to Open-Meteo for weather (no account data attached). Map tiles from OpenStreetMap/Esri receive tile coordinates and your IP address as part of normal network requests. Notifications are used for ride alerts if enabled. We do not sell personal data, serve ads, or use third-party advertising/analytics SDKs. To delete your cloud account and synced data, use the in-app option in Settings → Account → Delete Account (type DELETE and confirm; cloud data is deleted, local records are kept), or email <a href="mailto:support@onefloat.app">support@onefloat.app</a> as an alternative. Signed-in data is transferred to and stored outside Taiwan: Supabase servers are in Singapore, and sign-in, weather and map providers may process data in other countries; if you do not accept cross-border transfer, simply do not sign in — core features keep data on your phone. Depending on where you live (for example Taiwan's Personal Data Protection Act or the EU GDPR), you may request access, a copy/portability, correction, restriction, cessation of use or deletion, object to processing, and withdraw consent at any time; email us to exercise these rights (GDPR requests are answered within one month in principle), and you may complain to your local supervisory authority. ONEFLOAT is not directed at children under 13. Material changes will be announced in the app or on this page.</p>
       </div>
     </article>
     </div>
@@ -1186,13 +1190,16 @@
   "聯絡信箱：": "Contact: ",
   "ONEFLOAT（以下稱「本 App」）由 ONEFLOAT 營運。本政策說明本 App 蒐集哪些資料、如何使用，以及你如何控制這些資料。": "ONEFLOAT (the \"App\") is operated by ONEFLOAT. This policy explains what data the App collects, how it is used, and how you control it.",
   "1. 不登入也能用": "1. No account required",
-  "儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳。": "Core features such as the dashboard, ride records and maintenance reminders work without signing in. Signed out, ride records and board data stay on your phone and are not uploaded.",
+  "儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填機種相容性回報（見第 4 節），該回報不含個人資料。": "Core features such as the dashboard, ride records and maintenance reminders work without signing in. Signed out, ride records and board data stay on your phone and are not uploaded. The only exception is the optional board-compatibility report you actively agree to send (see section 4), which contains no personal data.",
   "2. 登入時蒐集的資料": "2. Data collected when you sign in",
   "當你選擇以 Google 或 Apple 帳號登入時，我們透過該登入服務與 Supabase（雲端資料庫服務商，伺服器位於新加坡地區）取得並儲存：電子郵件地址與顯示名稱（辨識帳號）；同步的板子資料（型號、暱稱、總里程）；保養紀錄（項目與日期）；騎乘摘要（日期、距離、時間、平均／最高速度等統計數字）。": "If you sign in with Google or Apple, we obtain and store the following through that sign-in service and Supabase (our cloud database provider, servers in the Singapore region): your email address and display name (to identify your account); synced board data (model, nickname, total mileage); maintenance records (items and dates); and ride summaries (date, distance, duration, average/maximum speed and similar statistics).",
   "我們不會上傳你的 GPS 軌跡。軌跡只存在你的手機裡，除非你自己匯出分享。雲端資料以資料列層級權限（RLS）保護，每個帳號只能存取自己的資料，傳輸全程加密（HTTPS）。": "We do not upload your GPS tracks. Tracks stay on your phone unless you export and share them yourself. Cloud data is protected by row-level security (RLS) so each account can only access its own data, and all transfers are encrypted (HTTPS).",
   "3. 排行榜（預設不參加）": "3. Leaderboard (off by default)",
-  "排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與里程統計（本週／本月／總里程）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。": "The leaderboard is off by default. Only after you actively turn on \"Join leaderboard\" and confirm a public nickname can other users see that nickname and your mileage statistics (weekly / monthly / total). Your email, GPS tracks and board details are never made public. Turn the switch off at any time and you disappear from the leaderboard.",
-  "4. 手機權限與第三方服務": "4. Phone permissions and third-party services",
+  "排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與統計（本週／本月／總里程、最高速度與累積爬升；爬升為 GPS 高度估算）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。": "The leaderboard is off by default. Only after you actively turn on \"Join leaderboard\" and confirm a public nickname can other users see that nickname and your statistics (weekly / monthly / total mileage, top speed and cumulative ascent; ascent is a GPS altitude estimate). Your email, GPS tracks and board details are never made public. Turn the switch off at any time and you disappear from the leaderboard.",
+  "4. 選填的機種相容性回報（預設不送）": "4. Optional board-compatibility reports (not sent by default)",
+  "連上尚未實測的機型組合時，App 可能詢問你是否送出一筆相容性回報，協助我們支援更多板子。完全選填：不送、稍後再說或不要再問，都不影響任何功能。送出前你可以預覽回報的全部內容。": "When you connect a board combination we have not tested yet, the App may ask whether to send a compatibility report to help us support more boards. It is entirely optional: declining, postponing or asking not to be prompted again affects no feature. You can preview the full report before sending.",
+  "回報只含板子的技術資訊：機型、硬體與韌體版本、設定版面判別結果、功能是否可用，以及你選填的問卷答案（例如電池為原廠或改裝、燈光與停車功能狀態）與備註。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄、精確里程、藍牙 MAC／UUID 或序號。回報不需登入，儲存於 Supabase（新加坡地區）；一般使用者無法讀取任何人的回報。": "A report contains only board technical information: model, hardware and firmware versions, config-layout identification, feature availability, and your optional questionnaire answers (for example stock or modified battery, lights and stop-function status) and notes. It contains no account, name, email, nickname, photo, GPS location, ride records, precise mileage, Bluetooth MAC/UUID or serial number. No sign-in is required; reports are stored in Supabase (Singapore region) and users cannot read anyone's reports.",
+  "5. 手機權限與第三方服務": "5. Phone permissions and third-party services",
   "藍牙：": "Bluetooth: ",
   "連接你的板子讀取騎乘數據，數據在本機處理。": "Connects to your board to read ride data, processed on your device.",
   "位置：": "Location: ",
@@ -1202,18 +1209,18 @@
   "通知：": "Notifications: ",
   "騎乘提醒與警告（若你開啟）。": "Ride reminders and warnings, if you enable them.",
   "你可以隨時在手機系統設定中撤回這些權限，撤回後相關功能將無法使用，但不影響其他功能。": "You can revoke any of these permissions at any time in your phone's system settings. Related features will stop working, but everything else is unaffected.",
-  "5. 資料如何使用": "5. How we use data",
-  "我們只用上述資料提供同步、排行榜與保養提醒功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。": "We use the data above only to provide sync, the leaderboard and maintenance reminders. We do not sell personal data, serve ads, use third-party advertising or analytics SDKs, or share your data with third parties for marketing.",
-  "6. 保養預約": "6. Maintenance bookings",
+  "6. 資料如何使用": "6. How we use data",
+  "我們只用上述資料提供同步、排行榜、保養提醒與機種相容性改善功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。": "We use the data above only to provide sync, the leaderboard, maintenance reminders and board-compatibility improvements. We do not sell personal data, serve ads, use third-party advertising or analytics SDKs, or share your data with third parties for marketing.",
+  "7. 保養預約": "7. Maintenance bookings",
   "當你透過 LINE 官方帳號預約保養時，你提供的聯絡方式與板子資訊只用於安排該次服務。": "When you book maintenance through our LINE official account, the contact details and board information you provide are used only to arrange that service.",
-  "8. 你的權利與帳號刪除": "8. Your rights and account deletion",
+  "9. 你的權利與帳號刪除": "9. Your rights and account deletion",
   "你可以隨時登出，登出後本機資料仍保留在手機上。如需刪除雲端帳號與全部同步資料，可直接在 App 內操作：設定 → 帳號 →「刪除帳號」，輸入「刪除」並完成最後確認後，雲端帳號與同步資料即會刪除，本機紀錄保留。也可以來信": "You can sign out at any time; local data remains on your phone. To delete your cloud account and all synced data, do it right in the app: Settings → Account → \"Delete Account\", type \"刪除\" (or DELETE) and complete the final confirmation — your cloud account and synced data are then deleted, while local records are kept. You can also email ",
   "申請，我們會在合理期間內刪除並回覆確認。關閉排行榜開關即可立即停止公開顯示。": " to request deletion; we will delete your data within a reasonable period and reply to confirm. Turning off the leaderboard switch stops public display immediately.",
-  "9. 兒童": "9. Children",
+  "10. 兒童": "10. Children",
   "本 App 不以 13 歲以下兒童為對象，我們不會在知情情況下蒐集兒童的個人資料。": "The App is not directed at children under 13, and we do not knowingly collect personal data from children.",
-  "10. 政策變更": "10. Policy changes",
+  "11. 政策變更": "11. Policy changes",
   "本政策如有重大變更，我們會在 App 內或本頁面公告，並更新生效日期。": "If this policy changes materially, we will announce it in the app or on this page and update the effective date.",
-  "11. 聯絡我們": "11. Contact us",
+  "12. 聯絡我們": "12. Contact us",
   "想刪除 ONEFLOAT 雲端帳號與全部同步資料，直接在 App 內操作即可，也可以寄信申請。": "To delete your ONEFLOAT cloud account and all synced data, do it right in the app — or send us an email request.",
   "App 內刪除": "Delete in the app",
   "：開啟 ONEFLOAT，進入「設定 → 帳號」，點紅色的「刪除帳號」，輸入「刪除」並完成最後確認，雲端帳號與全部同步資料（板子資料、保養紀錄、騎乘摘要與排行榜資料）即會刪除。": ": Open ONEFLOAT, go to Settings → Account, tap the red \"Delete Account\" button, type \"刪除\" (or DELETE) and complete the final confirmation. Your cloud account and all synced data (board data, maintenance records, ride summaries and leaderboard data) will be deleted.",
@@ -1277,8 +1284,8 @@
   "約": "≈",
   "ONEFLOAT 非 Future Motion 官方產品。Onewheel 為 Future Motion 之商標，本頁僅作相容性說明之描述性使用。": "ONEFLOAT is not an official Future Motion product. Onewheel is a trademark of Future Motion; it is used descriptively on this page only to indicate compatibility.",
   "使用條款": "Terms of Service",
-  "7. 跨境傳輸": "7. Cross-border data transfers",
-  "登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4 節）。這些地區的個人資料保護法規可能與你所在地不同。": "When you sign in and sync, your account and synced data are transferred to and stored outside Taiwan: our cloud database provider Supabase hosts its servers in Singapore, and third-party services such as Google/Apple sign-in, weather (Open-Meteo) and map tiles may also process your data in other countries or regions (see Sections 2 and 4). Data protection laws in those places may differ from those where you live.",
+  "8. 跨境傳輸": "8. Cross-border data transfers",
+  "登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4、5 節）。這些地區的個人資料保護法規可能與你所在地不同。": "When you sign in and sync, your account and synced data are transferred to and stored outside Taiwan: our cloud database provider Supabase hosts its servers in Singapore, and third-party services such as Google/Apple sign-in, weather (Open-Meteo) and map tiles may also process your data in other countries or regions (see Sections 2, 4 and 5). Data protection laws in those places may differ from those where you live.",
   "跨境傳輸僅在你主動登入並啟用同步／排行榜時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Cross-border transfer happens only when you actively sign in and enable sync or the leaderboard, and is limited to the data needed to provide those features. Safeguards we apply include encrypted transfer (HTTPS) and row-level security (RLS, so each account can only access its own data). If you do not accept cross-border transfer, please do not sign in — core features still work and your data stays on your phone.",
   "依你所在地的法規（例如台灣《個人資料保護法》、歐盟《一般資料保護規則》GDPR），你對我們持有的你的個人資料享有以下權利：查詢與閱覽、請求提供複本（資料可攜）、補充或更正、限制或停止蒐集／處理／利用、刪除，以及反對處理。若處理是基於你的同意，你也可隨時撤回同意，撤回不影響撤回前處理的合法性。": "Depending on the laws where you live (for example Taiwan's Personal Data Protection Act or the EU General Data Protection Regulation, GDPR), you have the following rights over the personal data we hold about you: to inquire and access it, to request a copy (data portability), to have it supplemented or corrected, to restrict or stop its collection, processing or use, to have it deleted, and to object to processing. Where processing is based on your consent, you may withdraw that consent at any time; withdrawal does not affect the lawfulness of processing before withdrawal.",
   "行使上述權利，請來信": "To exercise these rights, email",
