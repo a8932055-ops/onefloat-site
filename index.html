@@ -446,8 +446,8 @@
     padding:8px 13px;min-height:44px;cursor:pointer;
   }
   .lang-toggle button[aria-pressed="true"]{background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e}
-  html[lang="en"] .section-head .en{display:none}
-  html[lang="en"] .en-summary{display:none}
+  html[lang="en"] .section-head .en,html[lang="fr"] .section-head .en{display:none}
+  html[lang="en"] .en-summary,html[lang="fr"] .en-summary{display:none}
   @media (max-width:760px){
     nav .wrap{flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
     nav .links{margin-left:auto}
@@ -521,7 +521,7 @@
       <a href="#privacy">隱私政策</a>
       <a href="#terms">使用條款</a>
       <a href="#delete-account">刪除帳號</a>
-      <span class="lang-toggle" role="group" aria-label="Language / 語言"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button></span>
+      <span class="lang-toggle" role="group" aria-label="Language / 語言 / Langue"><button type="button" data-lang="zh" aria-pressed="true">中文</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="fr" aria-pressed="false">Français</button></span>
     </div>
   </div>
 </nav>
@@ -1322,7 +1322,269 @@
   "11. 條款變更": "11. Changes to these terms",
   "我們得修訂本條款，重大變更會在 App 內或本頁面公告並更新生效日期；公告後你繼續使用本 App，即視為同意修訂後的條款。": "We may revise these terms. Material changes will be announced in the app or on this page, with the effective date updated; continuing to use the App after such an announcement means you accept the revised terms.",
   "12. 準據法與聯絡我們": "12. Governing law and contact",
-  "本條款以中華民國（台灣）法律為準據法；這不影響你依所在地法規享有的強制性消費者保護權利。": "These terms are governed by the laws of the Republic of China (Taiwan). This does not affect any mandatory consumer protection rights you have under the laws where you live."
+  "本條款以中華民國（台灣）法律為準據法；這不影響你依所在地法規享有的強制性消費者保護權利。": "These terms are governed by the laws of the Republic of China (Taiwan). This does not affect any mandatory consumer protection rights you have under the laws where you live.",
+  "生效日期：2026 年 12 月 16 日": "Effective date: December 16, 2026",
+  "跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出機種相容性回報時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Cross-border transfer happens only when you actively sign in and enable sync or the leaderboard, or actively agree to send a board-compatibility report, and is limited to the data needed to provide those features. Safeguards we apply include encrypted transfer (HTTPS) and row-level security (RLS, so each account can only access its own data). If you do not accept cross-border transfer, please do not sign in — core features still work and your data stays on your phone.",
+  "動力輸出 0%": "Duty 0%",
+  "約 38 km": "≈ 38 km",
+  "✓ 本週": "✓ Week",
+  "3.99V/芯": "3.99V/cell"
+};
+  var FR = {
+  "ONEFLOAT — 支援、隱私政策與使用條款": "ONEFLOAT — Assistance, politique de confidentialité et conditions d'utilisation",
+  "功能": "Fonctionnalités",
+  "演示": "Démo",
+  "保養": "Entretien",
+  "依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史。": "Des rappels d'entretien mineur et majeur selon ton kilométrage, avec l'historique de chaque board.",
+  "電池健康良好，胎壓正常。大保養含軸承清潔潤滑（演示）。": "La batterie est en bon état et la pression du pneu est normale. L'entretien majeur inclut le nettoyage et la lubrification des roulements (démo).",
+  "小保養檢查胎壓、腳踏感應與螺絲扭力（演示）。": "L'entretien mineur contrôle la pression du pneu, les capteurs des footpads et le serrage des vis (démo).",
+  "使用上有問題、想回報錯誤，都可以從下面兩個管道聯絡我們。": "Une question ou un bug à signaler ? Contacte-nous par l'un des deux canaux ci-dessous.",
+  "支援信箱（support@onefloat.app）我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計）。複雜問題可能需要更久時間處理，我們會先回覆說明進度。": "On vise une première réponse à ton e-mail d'assistance (support@onefloat.app) sous 3 jours ouvrés (jours ouvrés à Taïwan, hors week-ends et jours fériés). Les cas complexes peuvent prendre plus de temps ; on te répond d'abord avec un point d'avancement.",
+  "保養服務": "Service d'entretien",
+  "台灣在地保養服務。我們鼓勵先自己動手：App 會依里程提醒時機並說明做法，想省事或不確定時，再交給我們。": "Service d'entretien à Taïwan. On t'encourage à le faire toi-même d'abord : l'app te rappelle au bon kilométrage et t'explique comment faire. Confie-le-nous si tu veux gagner du temps ou si tu n'es pas sûr.",
+  "小保養": "Entretien mineur",
+  "建議每 100 km 一次：清潔、檢查與基本調整。": "Recommandé tous les 100 km : nettoyage, contrôle et réglages de base.",
+  "大保養": "Entretien majeur",
+  "建議每 500 km 一次：深度清潔、軸承清潔潤滑與全面檢查。": "Recommandé tous les 500 km : nettoyage en profondeur, nettoyage et lubrification des roulements, contrôle complet.",
+  "大保養＋換胎": "Entretien majeur + changement de pneu",
+  "大保養同時換胎，輪胎另計，含補胎液。": "Entretien majeur avec changement de pneu. Pneu en supplément, liquide anti-crevaison inclus.",
+  "單換胎": "Changement de pneu seul",
+  "只換輪胎，輪胎另計，含補胎液。": "Changement de pneu uniquement. Pneu en supplément, liquide anti-crevaison inclus.",
+  "檢測": "Diagnostic",
+  "找出問題在哪；後續施工可折抵檢測費。": "Trouve d'où vient le problème ; les frais de diagnostic sont déduits de l'intervention suivante.",
+  "首保優惠": "Offre premier entretien",
+  "大保養折 NT$300": "NT$300 de remise sur l'entretien majeur",
+  "第一次大保養專屬優惠，在 App 內領取，每人一次，預約時出示。": "Remise réservée à ton premier entretien majeur, à récupérer dans l'app, une fois par personne ; montre-la lors de la réservation.",
+  "里程只是參考：騎感變怪、出現異音或續航明顯變少時，不用等里程到，先檢查再說。保養提醒是建議，不是安全檢驗。": "Le kilométrage n'est qu'un repère : si le comportement change, si un bruit nouveau apparaît ou si l'autonomie baisse nettement, fais contrôler ta board sans attendre. Les rappels d'entretien sont des suggestions, pas un contrôle de sécurité.",
+  "預約與流程": "Réservation et déroulement",
+  "預約走 LINE 官方帳號：填寫板子型號、里程與服務項目，我們確認後再約時間。本站不提供線上預約表單與線上付款。": "Réserve via notre compte officiel LINE : envoie le modèle de ta board, son kilométrage et la prestation souhaitée, on te confirme un horaire. Ce site ne propose ni formulaire de réservation ni paiement en ligne.",
+  "面交與寄送都可以。寄送前請先在 LINE 確認我們能受理你的板子與寄送方式，不要直接寄出；運費另計。": "Remise en main propre ou envoi, les deux sont possibles. Avant d'expédier, confirme sur LINE qu'on peut accepter ta board et ton mode d'envoi — n'envoie rien sans confirmation. Les frais de port sont en supplément.",
+  "寄送包裝：原廠箱優先，否則厚紙箱加氣泡布固定、輪胎固定不晃動；關機寄送，電量保持 30–50%，寄出前拍照存證。": "Emballage : carton d'origine de préférence, sinon carton épais avec papier bulle et roue bien calée ; expédie board éteinte, batterie entre 30 et 50 %, et prends des photos avant l'envoi.",
+  "收到板子後三個工作天內完工寄出；急件加 NT$800，一個工作天完工。": "On termine et on te renvoie ta board sous trois jours ouvrés après réception ; l'option express ajoute NT$800 pour un jour ouvré.",
+  "工資保固 30 天：施工問題免費處理；零件瑕疵、耗材、摔車進水與未施工項目不在保固範圍。": "Garantie main-d'œuvre de 30 jours : les défauts d'intervention sont corrigés gratuitement ; les défauts de pièces, l'usure, les dégâts de chute ou d'eau et les éléments non entretenus ne sont pas couverts.",
+  "零件代購：代購費 10%（最低 NT$300／筆），代購加安裝 5%；先付款後下單，國際運費與關稅實報實銷，不退換，保固依原廠。": "Achat de pièces pour ton compte : frais de 10 % (minimum NT$300 par commande), 5 % avec pose ; paiement avant commande, transport international et droits de douane au réel, ni retour ni échange, garantie du fabricant.",
+  "保養服務僅限台灣。海外騎士請先參考 App 的 DIY 保養提醒，或洽詢當地店家。": "Le service d'entretien est réservé à Taïwan. Si tu rides ailleurs, commence par les rappels d'entretien DIY de l'app, ou demande à un shop local.",
+  "支援": "Assistance",
+  "隱私政策": "Politique de confidentialité",
+  "刪除帳號": "Supprimer ton compte",
+  "第一個全中文 Onewheel 原廠板與 VESC 板共用 App": "La première app entièrement en chinois traditionnel pour les boards Onewheel d'origine et les boards VESC",
+  "一支 App 看懂你的每一台板：即時儀表、騎乘紀錄、里程排行榜與保養提醒，全部繁體中文介面。": "Comprends chacune de tes boards dans une seule app : tableau de bord en direct, historique de rides, classement kilométrique et rappels d'entretien — le tout en chinois traditionnel.",
+  "ONEFLOAT 非 Future Motion 官方產品": "ONEFLOAT n'est pas un produit officiel Future Motion",
+  "聯絡支援": "Contacter l'assistance",
+  "LINE 預約保養": "Réserver un entretien sur LINE",
+  "App 功能": "Fonctionnalités de l'app",
+  "原廠板與 VESC 改裝板放在同一個 App 裡管理，不登入也能用基本功能。": "Gère tes boards d'origine et tes boards converties en VESC dans une seule app. Les fonctions de base marchent sans compte.",
+  "儀表": "Tableau de bord",
+  "Onewheel 原廠板與 VESC 板共用同一個儀表：速度、電量、動力輸出與騎乘狀態一目了然，全中文顯示。": "Boards Onewheel d'origine et boards VESC partagent le même tableau de bord : vitesse, batterie, duty et état de ride en un coup d'œil, le tout en chinois.",
+  "原廠板 ＋ VESC 板": "Boards d'origine + VESC",
+  "騎乘紀錄": "Historique de rides",
+  "記錄每趟騎乘的距離、時間與速度，軌跡只存在你的手機裡，不會上傳。": "Enregistre la distance, la durée et la vitesse de chaque ride. Tes traces GPS restent sur ton téléphone et ne sont jamais envoyées.",
+  "軌跡只存本機": "Les traces restent sur ton téléphone",
+  "排行榜": "Classement",
+  "本週／本月／總里程排行，跨板里程一起算。預設不參加，只有你主動開啟並確認公開暱稱後才會出現，隨時關閉就消失。": "Classements hebdo, mensuel et total, toutes tes boards confondues. Désactivé par défaut : tu n'apparais qu'après activation et confirmation d'un pseudo public, et tu disparais dès que tu coupes l'option.",
+  "預設不參加": "Désactivé par défaut",
+  "保養提醒": "Rappels d'entretien",
+  "依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史；需要服務時可直接透過 LINE 預約。": "Des rappels d'entretien mineur et majeur selon ton kilométrage, avec l'historique de chaque board. Réserve une prestation directement sur LINE quand tu en as besoin.",
+  "依里程提醒": "Selon ton kilométrage",
+  "互動演示": "Démo interactive",
+  "不用安裝，先點點看 ONEFLOAT 長什麼樣。": "Pas d'installation : touche et explore à quoi ressemble ONEFLOAT.",
+  "互動演示・假資料": "Démo interactive · Données fictives",
+  "這支手機可以直接操作：切換板子、按「開始記錄」模擬騎乘、看排行榜與板倉，版面跟 App 一樣。": "Ce téléphone est entièrement tactile : change de board, touche « Commencer l'enregistrement » pour une ride simulée, et regarde le classement et le garage — même mise en page que l'app.",
+  "演示數字為模擬資料，實際騎乘時連接你的板子即時顯示": "Les chiffres de la démo sont simulés ; en vraie ride, ONEFLOAT se connecte à ta board et affiche les données en direct",
+  "動力輸出接近極限時會變紅提醒，跟 App 裡一樣": "Le duty passe au rouge près de la limite, exactement comme dans l'app",
+  "保養提醒依里程出現，小保 100 km、大保 500 km": "Rappels d'entretien selon le kilométrage : mineur tous les 100 km, majeur tous les 500 km",
+  "手錶跟手機同步，騎乘記錄中保持顯示不黑屏": "La montre reste synchronisée avec le téléphone et garde son écran allumé pendant l'enregistrement",
+  "演示・假資料": "Démo · Données fictives",
+  "電量": "Batterie",
+  "動力輸出": "Duty",
+  "本次 km": "Cette ride (km)",
+  "電壓": "Tension",
+  "馬達溫度": "Temp. moteur",
+  "開始模擬騎乘": "Démarrer la ride simulée",
+  "暫停模擬": "Pause",
+  "開始模擬騎乘（已依系統設定暫停動畫）": "Démarrer la ride simulée (animation en pause selon tes réglages système)",
+  "八卦山飛毛腿": "Éclair des monts Bagua",
+  "夜騎小隊長": "Capitaine des rides de nuit",
+  "你": "Toi",
+  "海線追風": "Chasseur de la côte",
+  "慢慢騎比較快": "Lentement, c'est plus vite",
+  "本週里程排行（假資料）・預設不參加，開啟才會出現": "Kilométrage de la semaine (données fictives) · Désactivé par défaut : tu n'apparais que si tu actives l'option",
+  "VESC 板・上次騎乘 昨天": "Board VESC · Dernière ride hier",
+  "大保養快到了・還剩 38 km": "Entretien majeur bientôt · plus que 38 km",
+  "電池健康良好，胎壓正常。大保養含軸承清潔潤滑，點 LINE 就能預約（演示）。": "La batterie est en bon état et la pression du pneu est normale. L'entretien majeur inclut le nettoyage et la lubrification des roulements — réserve sur LINE (démo).",
+  "原廠板・Delirium 模式": "Board d'origine · mode Delirium",
+  "原廠板・Skyline 模式": "Board d'origine · mode Skyline",
+  "小保養完成・下次 100 km 後": "Entretien mineur terminé · prochain dans 100 km",
+  "原廠板即時數據需官方 App 背景連線，ONEFLOAT 負責中文儀表與紀錄（演示）。": "Les données en direct d'une board d'origine exigent l'app officielle connectée en arrière-plan ; ONEFLOAT fournit le tableau de bord et l'historique (démo).",
+  "小保養到期・已超過 12 km": "Entretien mineur dû · 12 km de retard",
+  "小保養檢查胎壓、腳踏感應與螺絲扭力，自己 DIY 或預約都可以（演示）。": "L'entretien mineur contrôle la pression du pneu, les capteurs des footpads et le serrage des vis — fais-le toi-même ou réserve une prestation (démo).",
+  "點板子卡片看細節（假資料）": "Touche une carte de board pour voir le détail (données fictives)",
+  "板倉": "Garage",
+  "使用上有問題、想回報錯誤，或要預約保養，都可以從下面兩個管道聯絡我們。": "Une question, un bug à signaler ou un entretien à réserver ? Contacte-nous par l'un des deux canaux ci-dessous.",
+  "電子郵件": "E-mail",
+  "App 問題回報、帳號與隱私相關申請": "Assistance app, compte et demandes liées à la confidentialité",
+  "LINE 官方帳號": "Compte officiel LINE",
+  "ONEFLOAT 保養 @tsw7798n": "ONEFLOAT Entretien @tsw7798n",
+  "加入好友：": "Ajoute-nous en ami : ",
+  "支援信箱（support@onefloat.app）我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計）。複雜問題可能需要更久時間處理，我們會先回覆說明進度。LINE 保養預約為另外約定的付費服務，回覆與工期依預約確認內容為準，不適用此時限。": "On vise une première réponse à ton e-mail d'assistance (support@onefloat.app) sous 3 jours ouvrés (jours ouvrés à Taïwan, hors week-ends et jours fériés). Les cas complexes peuvent prendre plus de temps ; on te répond d'abord avec un point d'avancement. L'entretien réservé via LINE est une prestation payante convenue séparément ; ses délais de réponse et de réalisation suivent ce qui est confirmé à la réservation et ne sont pas couverts par ce délai.",
+  "常見問題": "Questions fréquentes",
+  "原廠板為什麼要同時開官方 App？": "Pourquoi une board d'origine a-t-elle besoin de l'app officielle ouverte en même temps ?",
+  "Onewheel 原廠板的即時騎乘數據，需要官方 App 保持連線在背景，ONEFLOAT 才能讀到。先用官方 App 連上你的板子、保持它在背景執行，再回到 ONEFLOAT 看儀表即可。": "Les données de ride en direct d'une board Onewheel d'origine ne sont disponibles que si l'app officielle reste connectée en arrière-plan. Connecte-toi à ta board dans l'app officielle, laisse-la tourner en arrière-plan, puis reviens dans ONEFLOAT pour le tableau de bord.",
+  "如果只連一次就把官方 App 關掉，騎乘數據會停在 0，這是原廠板的連線方式，不是 ONEFLOAT 壞掉。": "Si tu te connectes une fois puis fermes l'app officielle, les données de ride restent à 0. C'est le fonctionnement des boards d'origine — ONEFLOAT n'est pas en panne.",
+  "不用登入能不能用？": "Tu peux l'utiliser sans compte ?",
+  "可以。儀表、騎乘紀錄、保養提醒等基本功能不需登入，未登入時資料只存在你的手機裡，不會上傳。": "Oui. Le tableau de bord, l'historique de rides, les rappels d'entretien et les autres fonctions de base ne demandent aucun compte. Sans connexion, tes données restent sur ton téléphone et ne sont jamais envoyées.",
+  "登入（Google 或 Apple）是給想跨裝置同步板子資料、保養紀錄與騎乘摘要，或參加排行榜的人用的。": "La connexion (Google ou Apple) sert à synchroniser les données de tes boards, l'historique d'entretien et les résumés de rides entre tes appareils, ou à rejoindre le classement.",
+  "排行榜怎麼關？": "Comment désactiver le classement ?",
+  "排行榜預設不參加。如果你曾經開啟，在 App 內關閉「參加排行榜」開關，你就會立刻從排行榜消失，其他使用者看不到你的暱稱與里程。": "Le classement est désactivé par défaut. Si tu l'as activé, coupe l'option « Participer au classement » dans l'app et tu disparais immédiatement — les autres ne voient plus ton pseudo ni ton kilométrage.",
+  "保養怎麼預約？": "Comment réserver un entretien ?",
+  "加入 LINE 官方帳號「ONEFLOAT 保養」@tsw7798n（": "Ajoute le compte officiel LINE « ONEFLOAT Entretien » @tsw7798n (",
+  "），點選「預約保養」填寫板子型號、里程與服務項目即可，面交與寄送都可以。": "), touche « Réserver un entretien » et indique le modèle de ta board, son kilométrage et la prestation souhaitée. Remise en main propre et envoi sont tous les deux possibles.",
+  "我的 GPS 軌跡會被上傳嗎？": "Mes traces GPS seront-elles envoyées ?",
+  "不會。騎乘軌跡只存在你的手機裡，除非你自己匯出分享。登入同步的只有騎乘摘要（日期、距離、時間、速度統計），不含軌跡。詳見下方": "Non. Tes traces de ride restent sur ton téléphone, sauf si tu les exportes et les partages toi-même. La synchronisation ne couvre que les résumés de rides (date, distance, durée, statistiques de vitesse) — jamais les traces. Voir la ",
+  "。": ".",
+  "ONEFLOAT 隱私政策": "Politique de confidentialité ONEFLOAT",
+  "生效日期：2026 年 12 月 13 日": "Date d'entrée en vigueur : 13 décembre 2026",
+  "營運者：ONEFLOAT": "Exploitant : ONEFLOAT",
+  "聯絡信箱：": "Contact : ",
+  "ONEFLOAT（以下稱「本 App」）由 ONEFLOAT 營運。本政策說明本 App 蒐集哪些資料、如何使用，以及你如何控制這些資料。": "ONEFLOAT (l'« App ») est exploitée par ONEFLOAT. Cette politique explique quelles données l'App collecte, comment elles sont utilisées et comment tu les contrôles.",
+  "1. 不登入也能用": "1. Aucun compte requis",
+  "儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填機種相容性回報（見第 4 節），該回報不含個人資料。": "Les fonctions de base comme le tableau de bord, l'historique de rides et les rappels d'entretien marchent sans connexion. Sans compte, ton historique et les données de tes boards restent sur ton téléphone et ne sont pas envoyés. La seule exception est le rapport de compatibilité optionnel que tu acceptes activement d'envoyer (voir section 4), qui ne contient aucune donnée personnelle.",
+  "2. 登入時蒐集的資料": "2. Données collectées quand tu te connectes",
+  "當你選擇以 Google 或 Apple 帳號登入時，我們透過該登入服務與 Supabase（雲端資料庫服務商，伺服器位於新加坡地區）取得並儲存：電子郵件地址與顯示名稱（辨識帳號）；同步的板子資料（型號、暱稱、總里程）；保養紀錄（項目與日期）；騎乘摘要（日期、距離、時間、平均／最高速度等統計數字）。": "Si tu te connectes avec Google ou Apple, on obtient et stocke, via ce service de connexion et Supabase (notre fournisseur de base de données cloud, serveurs dans la région de Singapour) : ton adresse e-mail et ton nom d'affichage (pour identifier ton compte) ; les données synchronisées de tes boards (modèle, surnom, kilométrage total) ; l'historique d'entretien (prestations et dates) ; et les résumés de rides (date, distance, durée, vitesse moyenne/maximale et statistiques similaires).",
+  "我們不會上傳你的 GPS 軌跡。軌跡只存在你的手機裡，除非你自己匯出分享。雲端資料以資料列層級權限（RLS）保護，每個帳號只能存取自己的資料，傳輸全程加密（HTTPS）。": "On n'envoie pas tes traces GPS. Elles restent sur ton téléphone, sauf si tu les exportes et les partages toi-même. Les données cloud sont protégées par la sécurité au niveau des lignes (RLS) : chaque compte n'accède qu'à ses propres données, et tous les transferts sont chiffrés (HTTPS).",
+  "3. 排行榜（預設不參加）": "3. Classement (désactivé par défaut)",
+  "排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與統計（本週／本月／總里程、最高速度與累積爬升；爬升為 GPS 高度估算）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。": "Le classement est désactivé par défaut. Ce n'est qu'après avoir activé « Participer au classement » et confirmé un pseudo public que les autres peuvent voir ce pseudo et tes statistiques (kilométrage hebdo / mensuel / total, vitesse de pointe et dénivelé cumulé ; le dénivelé est une estimation par l'altitude GPS). Ton e-mail, tes traces GPS et le détail de tes boards ne sont jamais rendus publics. Coupe l'option quand tu veux et tu disparais du classement.",
+  "4. 選填的機種相容性回報（預設不送）": "4. Rapports de compatibilité optionnels (non envoyés par défaut)",
+  "連上尚未實測的機型組合時，App 可能詢問你是否送出一筆相容性回報，協助我們支援更多板子。完全選填：不送、稍後再說或不要再問，都不影響任何功能。送出前你可以預覽回報的全部內容。": "Quand tu connectes une combinaison de board qu'on n'a pas encore testée, l'App peut te demander d'envoyer un rapport de compatibilité pour nous aider à prendre en charge plus de boards. C'est entièrement optionnel : refuser, reporter ou demander à ne plus être sollicité n'affecte aucune fonction. Tu peux prévisualiser tout le rapport avant l'envoi.",
+  "回報只含板子的技術資訊：機型、硬體與韌體版本、設定版面判別結果、功能是否可用，以及你選填的問卷答案（例如電池為原廠或改裝、燈光與停車功能狀態）與備註。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄、精確里程、藍牙 MAC／UUID 或序號。回報不需登入，儲存於 Supabase（新加坡地區）；一般使用者無法讀取任何人的回報。": "Un rapport ne contient que des informations techniques sur la board : modèle, versions du matériel et du firmware, identification du format de configuration, disponibilité des fonctions, et tes réponses optionnelles au questionnaire (par exemple batterie d'origine ou modifiée, état des lumières et de la fonction d'arrêt) ainsi que tes remarques. Il ne contient ni compte, ni nom, ni e-mail, ni pseudo, ni photo, ni position GPS, ni historique de rides, ni kilométrage précis, ni MAC/UUID Bluetooth, ni numéro de série. Aucune connexion n'est requise ; les rapports sont stockés dans Supabase (région de Singapour) et personne ne peut lire les rapports des autres.",
+  "5. 手機權限與第三方服務": "5. Autorisations du téléphone et services tiers",
+  "藍牙：": "Bluetooth : ",
+  "連接你的板子讀取騎乘數據，數據在本機處理。": "Se connecte à ta board pour lire les données de ride, traitées sur ton appareil.",
+  "位置：": "Localisation : ",
+  "記錄騎乘軌跡（只存手機本機）與查詢天氣。天氣功能會把你的座標傳送給 Open-Meteo（open-meteo.com）換取天氣資訊，不附帶帳號資料。": "Enregistre tes traces de ride (stockées uniquement sur ton téléphone) et consulte la météo. La fonction météo envoie tes coordonnées à Open-Meteo (open-meteo.com) pour récupérer les conditions, sans aucune donnée de compte.",
+  "地圖：": "Cartes : ",
+  "地圖圖磚由 OpenStreetMap 與 Esri 等圖磚服務提供；載入圖磚時，該服務會收到圖磚座標與你的 IP 位址，屬一般網路請求。": "Les tuiles de carte sont fournies par des services comme OpenStreetMap et Esri. Quand les tuiles se chargent, ces services reçoivent les coordonnées des tuiles et ton adresse IP, comme pour une requête réseau normale.",
+  "通知：": "Notifications : ",
+  "騎乘提醒與警告（若你開啟）。": "Rappels et alertes de ride, si tu les actives.",
+  "你可以隨時在手機系統設定中撤回這些權限，撤回後相關功能將無法使用，但不影響其他功能。": "Tu peux révoquer chacune de ces autorisations à tout moment dans les réglages système de ton téléphone. Les fonctions liées cesseront de marcher, mais tout le reste n'est pas affecté.",
+  "6. 資料如何使用": "6. Comment on utilise les données",
+  "我們只用上述資料提供同步、排行榜、保養提醒與機種相容性改善功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。": "On n'utilise les données ci-dessus que pour fournir la synchronisation, le classement, les rappels d'entretien et l'amélioration de la compatibilité des boards. On ne vend pas de données personnelles, on n'affiche pas de pub, on n'utilise aucun SDK publicitaire ou d'analyse tiers, et on ne partage pas tes données avec des tiers à des fins marketing.",
+  "7. 保養預約": "7. Réservations d'entretien",
+  "當你透過 LINE 官方帳號預約保養時，你提供的聯絡方式與板子資訊只用於安排該次服務。": "Quand tu réserves un entretien via notre compte officiel LINE, les coordonnées et les informations sur ta board que tu fournis ne servent qu'à organiser cette prestation.",
+  "9. 你的權利與帳號刪除": "9. Tes droits et la suppression de ton compte",
+  "你可以隨時登出，登出後本機資料仍保留在手機上。如需刪除雲端帳號與全部同步資料，可直接在 App 內操作：設定 → 帳號 →「刪除帳號」，輸入「刪除」並完成最後確認後，雲端帳號與同步資料即會刪除，本機紀錄保留。也可以來信": "Tu peux te déconnecter à tout moment ; tes données locales restent sur ton téléphone. Pour supprimer ton compte cloud et toutes tes données synchronisées, fais-le directement dans l'app : Réglages → Compte → « Supprimer le compte », tape « 刪除 » (ou DELETE) et confirme jusqu'au bout — ton compte cloud et tes données synchronisées sont alors supprimés, tandis que ton historique local est conservé. Tu peux aussi écrire à ",
+  "申請，我們會在合理期間內刪除並回覆確認。關閉排行榜開關即可立即停止公開顯示。": " pour demander la suppression ; on supprimera tes données dans un délai raisonnable et on te répondra pour confirmer. Couper l'option classement arrête immédiatement l'affichage public.",
+  "10. 兒童": "10. Enfants",
+  "本 App 不以 13 歲以下兒童為對象，我們不會在知情情況下蒐集兒童的個人資料。": "L'App ne s'adresse pas aux enfants de moins de 13 ans, et on ne collecte pas sciemment de données personnelles d'enfants.",
+  "11. 政策變更": "11. Modifications de cette politique",
+  "本政策如有重大變更，我們會在 App 內或本頁面公告，並更新生效日期。": "Si cette politique change de façon importante, on l'annoncera dans l'app ou sur cette page et on mettra à jour la date d'entrée en vigueur.",
+  "12. 聯絡我們": "12. Nous contacter",
+  "想刪除 ONEFLOAT 雲端帳號與全部同步資料，直接在 App 內操作即可，也可以寄信申請。": "Pour supprimer ton compte cloud ONEFLOAT et toutes tes données synchronisées, fais-le directement dans l'app — ou envoie-nous une demande par e-mail.",
+  "App 內刪除": "Supprimer dans l'app",
+  "：開啟 ONEFLOAT，進入「設定 → 帳號」，點紅色的「刪除帳號」，輸入「刪除」並完成最後確認，雲端帳號與全部同步資料（板子資料、保養紀錄、騎乘摘要與排行榜資料）即會刪除。": " : Ouvre ONEFLOAT, va dans Réglages → Compte, touche le bouton rouge « Supprimer le compte », tape « 刪除 » (ou DELETE) et confirme jusqu'au bout. Ton compte cloud et toutes tes données synchronisées (données de boards, historique d'entretien, résumés de rides et données de classement) seront supprimés.",
+  "或寄信申請": "Ou demande par e-mail",
+  "：用你登入 ONEFLOAT 的電子郵件，寄信到": " : Écris-nous depuis l'adresse que tu utilises pour te connecter à ONEFLOAT, à ",
+  "，主旨寫「ONEFLOAT 刪除帳號申請」，內文註明你的登入方式（Google 或 Apple）與帳號電子郵件；我們會在合理期間內刪除並回信確認。": ", avec l'objet « Demande de suppression de compte ONEFLOAT », en indiquant ton mode de connexion (Google ou Apple) et l'e-mail de ton compte. On supprimera tes données dans un délai raisonnable et on te répondra pour confirmer.",
+  "本機資料": "Données locales",
+  "：手機裡的騎乘紀錄與軌跡不會被雲端刪除影響，刪除帳號後仍保留；想一併清除，刪除 App 即可移除本機資料。": " : L'historique de rides et les traces sur ton téléphone ne sont pas affectés par la suppression cloud et restent après la suppression de ton compte. Pour les effacer aussi, supprime simplement l'app.",
+  "只想停止排行榜公開顯示的話，不用刪帳號——在 App 內關閉「參加排行榜」開關即可立即消失。": "Tu veux juste ne plus apparaître au classement ? Pas besoin de supprimer ton compte — coupe l'option « Participer au classement » dans l'app et tu disparais immédiatement.",
+  "寄信申請刪除帳號": "Demander la suppression par e-mail",
+  "營運者：ONEFLOAT · Taiwan": "Exploitant : ONEFLOAT · Taïwan",
+  "切換板子": "Changer de board",
+  "已連線：": "Connecté : ",
+  "中斷連線": "Déconnecter",
+  "今日天氣": "Météo du jour",
+  "降雨機率": "Risque de pluie",
+  "風速": "Vent",
+  "適合騎乘": "Bon pour rider",
+  "目前沒有記錄中的行程": "Aucune ride en cours d'enregistrement",
+  "記錄中": "Enregistrement",
+  "開始記錄": "Commencer l'enregistrement",
+  "結束行程": "Terminer la ride",
+  "自動記錄": "Enregistrement auto",
+  "時速 >3 km/h 連續 3 秒自動開始；連續靜止 30 分鐘自動結束並詢問儲存": "Démarre automatiquement après 3 s au-dessus de 3 km/h ; se termine après 30 min d'arrêt et te propose d'enregistrer",
+  "單芯": "Cellule",
+  "就緒": "Prêt",
+  "即時連線": "En direct",
+  "本趟里程": "Ride",
+  "總里程": "Total",
+  "續航": "Autonomie",
+  "騎乘模式": "Mode de ride",
+  "騎乘時間": "Temps de ride",
+  "休息時間": "Temps de pause",
+  "最高時速": "Vitesse max",
+  "板子自動・odometer（直連主控制器）": "Odomètre de la board (directement depuis le contrôleur)",
+  "原廠板總里程": "Odomètre de la board d'origine",
+  "控制器溫度": "Temp. contrôleur",
+  "馬達電流": "Courant moteur",
+  "本週": "Semaine",
+  "本月": "Mois",
+  "不公開 GPS": "GPS privé",
+  "假資料・預設不參加，開啟才會出現": "Données fictives · Désactivé par défaut : tu n'apparais que si tu actives l'option",
+  "控制器：": "Contrôleur : ",
+  "板": "board",
+  "距下次大保養 38 km": "Entretien majeur dans 38 km",
+  "距下次小保養 100 km": "Entretien mineur dans 100 km",
+  "小保養到期，已超過 12 km": "Entretien mineur dû, 12 km de retard",
+  "保養週期：小保 100 km／大保 500 km，依每台板子的總里程計算（演示）。": "Cycle d'entretien : mineur tous les 100 km, majeur tous les 500 km, suivi par board selon le kilométrage total (démo).",
+  "中英對照表": "Glossaire",
+  "查看對照表": "Voir le glossaire",
+  "手錶版（Wear OS）": "App montre (Wear OS)",
+  "跟手機同一個模擬：切板子、開始記錄，手錶即時跟著變。點下方小點看第二頁。": "Même simulation que le téléphone : change de board ou commence un enregistrement et la montre suit en direct. Touche les points pour la deuxième page.",
+  "俯仰 / 橫滾": "Pitch / Roll",
+  "馬達 / 控制器": "Moteur / Contrôleur",
+  "已連線": "Connecté",
+  "/芯": "/cellule",
+  "（我）": " (moi)",
+  " 趟": " rides",
+  "約": "≈",
+  "ONEFLOAT 非 Future Motion 官方產品。Onewheel 為 Future Motion 之商標，本頁僅作相容性說明之描述性使用。": "ONEFLOAT n'est pas un produit officiel Future Motion. Onewheel est une marque de Future Motion ; elle n'est utilisée sur cette page qu'à titre descriptif pour indiquer la compatibilité.",
+  "使用條款": "Conditions d'utilisation",
+  "8. 跨境傳輸": "8. Transferts transfrontaliers de données",
+  "登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4、5 節）。這些地區的個人資料保護法規可能與你所在地不同。": "Quand tu te connectes et synchronises, ton compte et tes données synchronisées sont transférés et stockés hors de Taïwan : notre fournisseur de base de données cloud Supabase héberge ses serveurs à Singapour, et des services tiers comme la connexion Google/Apple, la météo (Open-Meteo) et les tuiles de carte peuvent traiter tes données dans d'autres pays ou régions (voir sections 2, 4 et 5). Les lois sur la protection des données de ces endroits peuvent différer de celles de ton lieu de résidence.",
+  "跨境傳輸僅在你主動登入並啟用同步／排行榜時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Le transfert transfrontalier n'a lieu que lorsque tu te connectes activement et actives la synchronisation ou le classement, et il se limite aux données nécessaires à ces fonctions. Les protections qu'on applique incluent le transfert chiffré (HTTPS) et la sécurité au niveau des lignes (RLS, pour que chaque compte n'accède qu'à ses propres données). Si tu n'acceptes pas le transfert transfrontalier, ne te connecte pas — les fonctions de base marchent toujours et tes données restent sur ton téléphone.",
+  "依你所在地的法規（例如台灣《個人資料保護法》、歐盟《一般資料保護規則》GDPR），你對我們持有的你的個人資料享有以下權利：查詢與閱覽、請求提供複本（資料可攜）、補充或更正、限制或停止蒐集／處理／利用、刪除，以及反對處理。若處理是基於你的同意，你也可隨時撤回同意，撤回不影響撤回前處理的合法性。": "Selon les lois de ton lieu de résidence (par exemple la loi taïwanaise sur la protection des données personnelles ou le Règlement général sur la protection des données de l'UE, RGPD), tu disposes des droits suivants sur les données personnelles qu'on détient à ton sujet : les consulter et y accéder, en demander une copie (portabilité), les faire compléter ou corriger, restreindre ou faire cesser leur collecte, leur traitement ou leur utilisation, les faire supprimer, et t'opposer au traitement. Quand le traitement repose sur ton consentement, tu peux le retirer à tout moment ; le retrait n'affecte pas la licéité du traitement antérieur.",
+  "行使上述權利，請來信": "Pour exercer ces droits, écris à",
+  "，註明你的登入方式與帳號電子郵件。我們可能先驗證你的身分以保護帳號安全，並在法規要求的期間內回覆（GDPR 原則上為一個月內，複雜案件得依法延長並通知你）。若你認為你的權利受侵害，可向你所在地的主管機關或資料保護機關申訴。": ", en indiquant ton mode de connexion et l'e-mail de ton compte. On peut d'abord vérifier ton identité pour protéger ton compte, et on répondra dans le délai exigé par la loi (sous le RGPD, sous un mois en principe ; les demandes complexes peuvent être prolongées comme la loi le permet, et on t'en informera). Si tu estimes que tes droits ont été violés, tu peux déposer une plainte auprès de l'autorité compétente ou de l'autorité de protection des données de ton lieu de résidence.",
+  "使用本 App 前，請先了解以下條款，特別是調校寫入、原廠板控制與保養提醒的風險說明。": "Avant d'utiliser l'app, lis ces conditions — surtout les notes de risque sur l'écriture des réglages de tune, le contrôle des boards d'origine et les rappels d'entretien.",
+  "ONEFLOAT 使用條款": "Conditions d'utilisation ONEFLOAT",
+  "歡迎使用 ONEFLOAT（以下稱「本 App」）。本 App 由 ONEFLOAT 營運（以下稱「我們」）。下載、安裝或使用本 App，即表示你同意本使用條款與隱私政策；若你不同意，請勿使用本 App。本 App 非 Future Motion 官方產品，與 Future Motion 無隸屬或背書關係；Onewheel 等商標為其權利人所有，本 App 僅作相容性說明之描述性使用。": "Bienvenue sur ONEFLOAT (l'« App »), exploitée par ONEFLOAT (« on »). En téléchargeant, installant ou utilisant l'App, tu acceptes ces conditions d'utilisation et notre politique de confidentialité ; si tu n'es pas d'accord, n'utilise pas l'App. ONEFLOAT n'est pas un produit officiel Future Motion et n'est ni affiliée ni approuvée par Future Motion. Onewheel et les autres marques appartiennent à leurs propriétaires respectifs et ne sont utilisées dans l'App qu'à titre descriptif pour indiquer la compatibilité.",
+  "1. 服務內容": "1. Le service",
+  "本 App 提供單輪平衡板（Onewheel 原廠板與 VESC 板）的儀表顯示、騎乘紀錄、里程統計與排行榜、保養提醒，以及部分板子的設定調整功能。基本功能不需登入；登入後可同步板子資料、保養紀錄與騎乘摘要。實際可用功能依你的板子型號、韌體與手機而定，我們不保證支援所有板子或所有功能在所有裝置上都能使用。": "L'App fournit un tableau de bord, un historique de rides, des statistiques de kilométrage et un classement, des rappels d'entretien, et le réglage de paramètres pour certaines boards, couvrant les boards Onewheel d'origine et les boards VESC. Les fonctions de base ne demandent aucun compte ; la connexion synchronise les données de tes boards, l'historique d'entretien et les résumés de rides. Les fonctions disponibles dépendent du modèle de ta board, de son firmware et de ton téléphone, et on ne garantit ni la prise en charge de chaque board, ni que chaque fonction marche sur chaque appareil.",
+  "2. 騎乘安全與風險自負": "2. Sécurité de ride et acceptation du risque",
+  "單輪平衡板本身具有跌倒與受傷風險，騎乘時請配戴安全帽與護具、遵守當地交通法規，並在每次騎乘前檢查板子狀態（電量、胎壓、螺絲與感應器等）。你對自己的騎乘行為與安全負完全責任。": "Une board d'équilibre à une roue comporte un risque inhérent de chute et de blessure. Porte un casque et des protections, respecte le code de la route local, et contrôle ta board avant chaque ride (batterie, pression du pneu, vis, capteurs, etc.). Tu es entièrement responsable de ta ride et de ta sécurité.",
+  "本 App 顯示的數據（速度、電量、動力輸出、溫度、里程與警告等）來自板子與手機感測器，可能因藍牙連線、韌體或感測誤差而延遲、不準確或中斷，僅供參考，不能取代你的判斷。騎乘中請勿操作或盯著手機；警告未出現不代表沒有危險。": "Les données affichées dans l'App (vitesse, batterie, duty, température, kilométrage, alertes, etc.) viennent de ta board et des capteurs de ton téléphone et peuvent être retardées, inexactes ou interrompues à cause de la connexion Bluetooth, du firmware ou d'une erreur de capteur. Elles sont fournies à titre indicatif et ne remplacent pas ton jugement. N'utilise pas ton téléphone et ne le fixe pas pendant que tu rides ; l'absence d'alerte ne signifie pas l'absence de danger. Le pushback et le carving demandent ton attention, pas celle de ton écran.",
+  "3. 調校（Tune）寫入風險": "3. Risques liés à l'écriture du tune",
+  "本 App 允許調整 VESC 板的調校參數（例如積極度、ATR、PID 等）。不當的參數可能造成板子反應異常、失去平衡（nosedive）、跌倒受傷或硬體損壞。調整前請確認你了解每個參數的作用，並記錄原始設定以便還原。": "L'App te permet de régler les paramètres de tune des boards VESC (par exemple l'agressivité, l'ATR et les valeurs PID). Des paramètres inadaptés peuvent rendre la board imprévisible, lui faire perdre l'équilibre (un nosedive), et causer des chutes, des blessures ou des dégâts matériels. Avant de régler quoi que ce soit, assure-toi de comprendre le rôle de chaque paramètre, et note tes réglages d'origine pour pouvoir les restaurer.",
+  "「套用」為暫時設定，板子關機後失效；「寫入設定」為永久寫入控制器。寫入前 App 會要求二次確認，請只在板子靜止、無人騎乘時進行，並在低速、安全的環境測試新設定。因你選擇或寫入的參數所造成的後果，由你自行承擔。": "« Apply » est temporaire et disparaît quand la board s'éteint ; « Write Config » écrit de façon permanente dans le contrôleur. L'App te demande une double confirmation avant d'écrire — ne le fais que board à l'arrêt, personne dessus, et teste les nouveaux réglages à basse vitesse dans un endroit sûr. Tu assumes les conséquences des paramètres que tu choisis ou écris.",
+  "4. 原廠板控制風險": "4. Risques liés au contrôle des boards d'origine",
+  "本 App 對 Onewheel 原廠板的部分功能（例如騎乘模式切換）屬於非官方的相容操作，預設關閉，且只應在板子靜止時使用。這類操作可能與官方 App 或原廠韌體衝突，可能影響原廠保固，也可能因原廠更新韌體或通訊方式而隨時失效。": "Certaines fonctions de l'App pour les boards Onewheel d'origine (par exemple changer de mode de ride) sont des opérations de compatibilité non officielles. Elles sont désactivées par défaut et ne doivent être utilisées que board à l'arrêt. Ces opérations peuvent entrer en conflit avec l'app officielle ou le firmware d'origine, peuvent affecter ta garantie fabricant, et peuvent cesser de marcher à tout moment si le fabricant modifie son firmware ou son protocole de communication.",
+  "本 App 不會解除原廠的安全限制（例如速度或電量限制）。是否啟用原廠板控制功能由你自行決定並承擔風險；若你不確定，請不要啟用，改用官方 App 操作你的板子。": "L'App ne supprime pas les limites de sécurité du fabricant (comme les limites de vitesse ou de batterie). Activer ou non les fonctions de contrôle des boards d'origine relève de ta décision et de ton risque ; si tu n'es pas sûr, ne les active pas — utilise l'app officielle pour piloter ta board.",
+  "5. 保養提醒僅為建議": "5. Les rappels d'entretien ne sont que des suggestions",
+  "保養提醒依記錄到的里程（例如小保 100 km、大保 500 km）推算，只是提醒你安排檢查的建議，不是安全檢驗、診斷或合格證明。里程記錄可能因換手機、未記錄或板子維修而與實際不符；沒有出現提醒，不代表板子處於安全狀態。": "Les rappels d'entretien sont estimés à partir du kilométrage enregistré (par exemple entretien mineur tous les 100 km et majeur tous les 500 km). Ce n'est qu'une suggestion pour organiser un contrôle — pas un contrôle de sécurité, un diagnostic ou un certificat d'aptitude. Le kilométrage enregistré peut différer de la réalité si tu changes de téléphone, si des rides ne sont pas enregistrées ou si la board est réparée ; l'absence de rappel ne signifie pas que ta board est en état sûr.",
+  "若板子出現異音、騎感異常、續航明顯變少或其他異常，請停止騎乘並尋求檢查，不要等到提醒出現才處理。是否保養、保養內容與施工品質，由你與實際施工者負責確認。": "Si ta board fait des bruits inhabituels, semble bizarre, perd nettement en autonomie ou présente toute autre anomalie, arrête de rider et fais-la contrôler — n'attends pas un rappel. Décider d'entretenir la board, le contenu des travaux et leur qualité relèvent de toi et de la personne qui réalise l'intervention.",
+  "6. 支援範圍：App 與板子／硬體的界線": "6. Limites de l'assistance : l'app contre ta board/ton matériel",
+  "我們的 App 支援（support@onefloat.app）處理本 App 的使用問題、帳號與同步、排行榜與資料刪除等事項，我們會在 3 個工作天內首次回覆（以台灣工作天計算，週末與國定假日不計；複雜問題的處理時間可能更長，我們會先回覆說明進度）。板子本身的硬體故障、維修與保固，請聯絡板子的製造商或銷售者；我們無法透過 App 支援診斷或維修你的板子硬體。": "Notre assistance app (support@onefloat.app) couvre l'utilisation de l'App, les comptes et la synchronisation, le classement et la suppression de données. On vise une première réponse sous 3 jours ouvrés (jours ouvrés à Taïwan, hors week-ends et jours fériés ; les cas complexes peuvent prendre plus de temps, auquel cas on te répond d'abord avec un point d'avancement). Pour les pannes matérielles, les réparations et la garantie de la board elle-même, contacte le fabricant ou le vendeur de la board ; on ne peut ni diagnostiquer ni réparer le matériel de ta board via l'assistance app.",
+  "透過 LINE 官方帳號預約的保養與代購服務，為另外約定的付費服務，價格、工期與保固依預約時雙方確認的內容為準，不屬於本 App 的免費功能或支援範圍。": "Les services d'entretien et d'achat de pièces réservés via notre compte officiel LINE sont des prestations payantes convenues séparément. Leur prix, leurs délais et leur garantie suivent ce qui est confirmé à la réservation, et ils ne font pas partie des fonctions gratuites ni du périmètre d'assistance de l'App.",
+  "7. 帳號與排行榜": "7. Comptes et classement",
+  "你應妥善保管登入帳號，並對帳號下的活動負責。排行榜為自願參加（預設關閉），公開暱稱請勿冒用他人或包含不當內容；里程數據由裝置記錄上傳，可能不完全準確。我們得移除明顯造假、作弊或違規的排行榜資料或暱稱。": "Protège ton compte de connexion ; tu es responsable de l'activité sous ton compte. Le classement est optionnel (désactivé par défaut). N'utilise pas de pseudo public qui usurpe l'identité de quelqu'un ou contient du contenu inapproprié. Les données de kilométrage sont enregistrées par ton appareil puis envoyées, et peuvent ne pas être entièrement exactes. On peut retirer les entrées de classement ou les pseudos clairement fabriqués, relevant de la triche ou en violation de ces conditions.",
+  "8. 使用限制": "8. Utilisation acceptable",
+  "你不得利用本 App 從事違法行為、干擾或破壞本服務或他人資料、未經授權存取他人帳號，或以造假數據操縱排行榜。除法律允許的情形外，你不得對本 App 進行逆向工程以繞過安全或權限控管。": "Tu ne dois pas utiliser l'App pour une activité illégale, perturber ou endommager le service ou les données des autres, accéder au compte de quelqu'un sans autorisation, ou manipuler le classement avec des données fabriquées. Sauf lorsque la loi le permet, tu ne dois pas procéder à l'ingénierie inverse de l'App pour contourner les contrôles de sécurité ou d'accès.",
+  "9. 服務變更與中斷": "9. Modifications et interruption du service",
+  "我們得隨時新增、修改或停止本 App 的全部或部分功能。同步、登入、天氣、地圖與原廠板連線等功能依賴第三方服務（例如 Supabase、Google、Apple、Open-Meteo、地圖圖磚服務與官方 App），第三方變更或中斷可能使功能暫時或永久無法使用，我們不保證服務不中斷或無錯誤。": "On peut ajouter, modifier ou interrompre tout ou partie des fonctions de l'App à tout moment. La synchronisation, la connexion, la météo, les cartes et les connexions aux boards d'origine dépendent de services tiers (comme Supabase, Google, Apple, Open-Meteo, les services de tuiles de carte et l'app officielle) ; des changements ou pannes chez ces tiers peuvent rendre des fonctions temporairement ou définitivement indisponibles. On ne garantit pas que le service sera ininterrompu ou sans erreur.",
+  "10. 免責聲明與責任限制": "10. Exclusion de garantie et limitation de responsabilité",
+  "本 App 依「現狀」提供，在法律允許的最大範圍內，我們不對其適銷性、特定用途適用性或數據準確性作任何明示或默示保證。": "L'App est fournie « en l'état ». Dans la mesure maximale permise par la loi, on n'offre aucune garantie expresse ou implicite quant à la qualité marchande, l'adéquation à un usage particulier ou l'exactitude de ses données.",
+  "在法律允許的範圍內，對於因使用或無法使用本 App、依賴 App 數據或提醒、或你寫入的調校參數與啟用的原廠板控制功能所生之間接、附隨或衍生損害，我們不負賠償責任。本條不排除或限制依法不得排除或限制的責任（例如故意或重大過失所致之損害）。": "Dans la mesure permise par la loi, on n'est pas responsable des dommages indirects, accessoires ou consécutifs résultant de l'utilisation ou de l'impossibilité d'utiliser l'App, de la confiance accordée aux données ou rappels de l'App, ou des paramètres de tune que tu écris et des fonctions de contrôle des boards d'origine que tu actives. Cette section n'exclut ni ne limite aucune responsabilité qui ne peut être exclue ou limitée par la loi (comme les dommages causés intentionnellement ou par négligence grave).",
+  "11. 條款變更": "11. Modifications de ces conditions",
+  "我們得修訂本條款，重大變更會在 App 內或本頁面公告並更新生效日期；公告後你繼續使用本 App，即視為同意修訂後的條款。": "On peut réviser ces conditions. Les modifications importantes seront annoncées dans l'app ou sur cette page, avec mise à jour de la date d'entrée en vigueur ; continuer à utiliser l'App après une telle annonce signifie que tu acceptes les conditions révisées.",
+  "12. 準據法與聯絡我們": "12. Droit applicable et contact",
+  "本條款以中華民國（台灣）法律為準據法；這不影響你依所在地法規享有的強制性消費者保護權利。": "Ces conditions sont régies par les lois de la République de Chine (Taïwan). Cela n'affecte aucun droit impératif de protection du consommateur dont tu bénéficies selon les lois de ton lieu de résidence.",
+  "生效日期：2026 年 12 月 16 日": "Date d'entrée en vigueur : 16 décembre 2026",
+  "跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出機種相容性回報時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Le transfert transfrontalier n'a lieu que lorsque tu te connectes activement et actives la synchronisation ou le classement, ou que tu acceptes activement d'envoyer un rapport de compatibilité, et il se limite aux données nécessaires à ces fonctions. Les protections qu'on applique incluent le transfert chiffré (HTTPS) et la sécurité au niveau des lignes (RLS, pour que chaque compte n'accède qu'à ses propres données). Si tu n'acceptes pas le transfert transfrontalier, ne te connecte pas — les fonctions de base marchent toujours et tes données restent sur ton téléphone.",
+  "動力輸出 0%": "Duty 0%",
+  "約 38 km": "≈ 38 km",
+  "✓ 本週": "✓ Semaine",
+  "3.99V/芯": "3.99V/cellule"
 };
   var ARIA = {
   "頁面導覽": "Page navigation",
@@ -1342,9 +1604,28 @@
   "自動記錄": "Auto record",
   "頁尾導覽": "Footer navigation"
 };
+  var ARIA_FR = {
+  "頁面導覽": "Navigation de la page",
+  "ONEFLOAT 首頁": "Accueil ONEFLOAT",
+  "ONEFLOAT App 圖示：單輪平衡板的線條圖": "Icône de l'app ONEFLOAT : dessin au trait d'une board d'équilibre à une roue",
+  "ONEFLOAT 互動演示（假資料）": "Démo interactive ONEFLOAT (données fictives)",
+  "切換板子": "Changer de board",
+  "儀表演示": "Démo du tableau de bord",
+  "排行榜演示": "Démo du classement",
+  "板倉演示": "Démo du garage",
+  "演示分頁": "Onglets de la démo",
+  "ONEFLOAT 手錶版演示（假資料）": "Démo montre ONEFLOAT (données fictives)",
+  "手錶演示分頁": "Pages de la démo montre",
+  "手錶第一頁": "Première page de la montre",
+  "手錶第二頁": "Deuxième page de la montre",
+  "排行榜期間": "Période du classement",
+  "自動記錄": "Enregistrement auto",
+  "頁尾導覽": "Navigation de pied de page"
+};
   var META = {
     zh: "ONEFLOAT — 第一個全中文 Onewheel 原廠板與 VESC 板共用 App。支援、隱私政策、使用條款與帳號刪除說明。",
-    en: "ONEFLOAT — One app for stock Onewheel boards and VESC boards, in full Traditional Chinese. Support, privacy policy, terms of service and account deletion."
+    en: "ONEFLOAT — One app for stock Onewheel boards and VESC boards, in full Traditional Chinese. Support, privacy policy, terms of service and account deletion.",
+    fr: "ONEFLOAT — Une seule app pour tes boards Onewheel d'origine et tes boards VESC. Assistance, politique de confidentialité, conditions d'utilisation et suppression de compte."
   };
   var lang = "zh";
   var nodes = [];   // {node, orig, key}
@@ -1364,37 +1645,40 @@
     var n;
     while ((n = walker.nextNode())){
       var key = n.nodeValue.replace(/\s+/g, " ").trim();
-      if (key && EN[key]) nodes.push({node:n, orig:n.nodeValue, key:key});
+      if (key && (EN[key] || FR[key])) nodes.push({node:n, orig:n.nodeValue, key:key});
     }
     document.querySelectorAll("[aria-label],[alt]").forEach(function(el){
       ["aria-label","alt"].forEach(function(name){
         var v = el.getAttribute(name);
-        if (v && ARIA[v]) attrs.push({el:el, name:name, orig:v, en:ARIA[v]});
+        if (v && (ARIA[v] || ARIA_FR[v])) attrs.push({el:el, name:name, orig:v, en:ARIA[v], fr:ARIA_FR[v]});
       });
     });
   }
 
-  window.__ofT = function(zh){ return lang === "en" && EN[zh] ? EN[zh] : zh; };
+  window.__ofT = function(zh){ if (lang === "en" && EN[zh]) return EN[zh]; if (lang === "fr" && FR[zh]) return FR[zh]; return zh; };
 
   function apply(next, save){
-    lang = next === "en" ? "en" : "zh";
-    document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+    lang = (next === "en" || next === "fr") ? next : "zh";
+    document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
     nodes.forEach(function(it){
-      if (lang === "en"){
+      if (lang !== "zh"){
         var lead = it.orig.match(/^\s*/)[0], tail = it.orig.match(/\s*$/)[0];
-        it.node.nodeValue = lead + EN[it.key] + tail;
+        var dict = lang === "fr" ? FR : EN;
+        it.node.nodeValue = lead + (dict[it.key] || it.key) + tail;
       } else {
         it.node.nodeValue = it.orig;
       }
     });
-    attrs.forEach(function(it){ it.el.setAttribute(it.name, lang === "en" ? it.en : it.orig); });
-    document.title = lang === "en" ? EN["ONEFLOAT — 支援、隱私政策與使用條款"] : "ONEFLOAT — 支援、隱私政策與使用條款";
+    attrs.forEach(function(it){ it.el.setAttribute(it.name, lang === "zh" ? it.orig : (lang === "fr" ? (it.fr || it.en || it.orig) : (it.en || it.orig))); });
+    document.title = lang === "zh" ? "ONEFLOAT — 支援、隱私政策與使用條款" : (lang === "fr" ? FR : EN)["ONEFLOAT — 支援、隱私政策與使用條款"];
     var meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", META[lang]);
     document.querySelectorAll('a[href^="mailto:support@onefloat.app?subject="]').forEach(function(a){
       if (!a.dataset.origHref) a.dataset.origHref = a.getAttribute("href");
       a.setAttribute("href", lang === "en"
         ? "mailto:support@onefloat.app?subject=ONEFLOAT%20account%20deletion%20request"
+        : lang === "fr"
+        ? "mailto:support@onefloat.app?subject=Demande%20de%20suppression%20de%20compte%20ONEFLOAT"
         : a.dataset.origHref);
     });
     document.querySelectorAll(".lang-toggle button").forEach(function(b){
@@ -1404,7 +1688,7 @@
       try { localStorage.setItem("onefloat-lang", lang); } catch(e){}
       try {
         var url = new URL(window.location.href);
-        if (lang === "en") url.searchParams.set("lang", "en");
+        if (lang !== "zh") url.searchParams.set("lang", lang);
         else url.searchParams.delete("lang");
         if (lang === "zh" && url.hash === "#english") url.hash = "";
         history.replaceState(null, "", url);
@@ -1416,11 +1700,12 @@
   function initial(){
     var q = null;
     try { q = new URLSearchParams(window.location.search).get("lang"); } catch(e){}
-    if (q) return /^en/i.test(q) ? "en" : "zh";
+    if (q) return /^fr/i.test(q) ? "fr" : (/^en/i.test(q) ? "en" : "zh");
     if (window.location.hash === "#english") return "en";
+    if (window.location.hash === "#francais") return "fr";
     try {
       var saved = localStorage.getItem("onefloat-lang");
-      if (saved === "en" || saved === "zh") return saved;
+      if (saved === "en" || saved === "fr" || saved === "zh") return saved;
     } catch(e){}
     return "zh";
   }
@@ -1430,15 +1715,16 @@
     b.addEventListener("click", function(){ apply(b.getAttribute("data-lang"), true); });
   });
   window.addEventListener("hashchange", function(){
-    if (window.location.hash === "#english" && lang !== "en"){
-      apply("en", true);
+    var want = window.location.hash === "#english" ? "en" : (window.location.hash === "#francais" ? "fr" : null);
+    if (want && lang !== want){
+      apply(want, true);
       var target = document.getElementById("privacy");
       if (target) target.scrollIntoView();
     }
   });
   var start = initial();
   apply(start, false);
-  if (window.location.hash === "#english"){
+  if (window.location.hash === "#english" || window.location.hash === "#francais"){
     // English summary block is hidden in EN mode (full policy above is translated);
     // land on the privacy section instead so the anchor still works.
     var t = document.getElementById("privacy");
@@ -1470,10 +1756,10 @@
   function fmtTime(sec){var m=Math.floor(sec/60),ss=Math.floor(sec%60);return m+":"+(ss<10?"0":"")+ss;}
   function clock(){
     var d=new Date(), wd=["日","一","二","三","四","五","六"][d.getDay()];
-    var en=document.documentElement.lang==="en";
-    var w=en?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][d.getDay()]:"（"+wd+"）";
+    var en=document.documentElement.lang==="en", fr=document.documentElement.lang==="fr";
+    var w=en?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][d.getDay()]:(fr?["dim.","lun.","mar.","mer.","jeu.","ven.","sam."][d.getDay()]:"（"+wd+"）");
     function p(n){return (n<10?"0":"")+n;}
-    $("clockVal").textContent=(d.getMonth()+1)+"/"+d.getDate()+(en?" ":"")+w+" "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds());
+    $("clockVal").textContent=(d.getMonth()+1)+"/"+d.getDate()+((en||fr)?" ":"")+w+" "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds());
     $("watchClock").textContent=p(d.getHours())+":"+p(d.getMinutes());
   }
   function title(){
@@ -1629,7 +1915,11 @@
       });
     });
   });
-  boardUI(); renderRanks(); clock();
+  document.querySelectorAll(".seg button").forEach(function(x){
+      var on=x.getAttribute("aria-selected")==="true";
+      x.textContent=(on?"✓ ":"")+T(x.getAttribute("data-period")==="week"?"本週":x.getAttribute("data-period")==="month"?"本月":"總里程");
+    });
+    boardUI(); renderRanks(); clock();
   if(!reduced)setInterval(clock,1000);
 })();
 </script>
