@@ -13,36 +13,36 @@
 <title>ONEFLOAT — 支援、隱私政策與使用條款</title>
 <style>
   :root{
-    --bg:#050f1a; --bg2:#081a2c; --panel:#0b2138; --panel2:#0d2742;
-    --line:rgba(125,215,242,.18); --line-strong:rgba(125,215,242,.38);
-    --ice:#7dd7f2; --ice-bright:#b9ecff; --ice-deep:#1e7fa8;
-    --text:#eaf5fb; --muted:#a7c2d4; --faint:#7e9cb1;
+    --bg:#02040a; --bg2:#050914; --panel:#050914; --panel2:#08101f;
+    --line:rgba(154,168,188,.22); --line-strong:rgba(215,222,232,.45);
+    --ice:#d7dee8; --ice-bright:#edf3ff; --ice-deep:#9aa8bc;
+    --text:#edf3ff; --muted:#8fa3c4; --faint:#5c6b8a;
     --radius:20px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
 
-  /* watch demo = wear/lib/main.dart v0.1.6: space #04060C, frost #EAF3FF,
-     ice #A8D0FF, glow #7FD4FF, muted #8FA3C4, faint #5C6B8A, ember #F5B85C, ok #4ADE80 */
+  /* watch demo = wear/lib/main.dart v0.1.6: space #02040A, frost #EAF3FF,
+     ice #9AA8BC, glow #D7DEE8, muted #8FA3C4, faint #5C6B8A, ember #F5B85C, ok #4ADE80 */
   .demo-watch-col{flex:none;width:212px;margin:0 auto;padding-top:150px;text-align:center}
   .watch{position:relative;width:204px;height:204px;margin:0 auto;color:#EAF3FF;
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
   .watch-strap{position:absolute;left:50%;transform:translateX(-50%);width:92px;height:64px;
-    background:linear-gradient(180deg,#131c30,#0B111F);border:1px solid #1B2740;z-index:0}
+    background:linear-gradient(180deg,#131c30,#08101F);border:1px solid #24304A;z-index:0}
   .watch-strap.top{top:-46px;border-radius:18px 18px 0 0;border-bottom:none}
   .watch-strap.bottom{bottom:-46px;border-radius:0 0 18px 18px;border-top:none;
-    background:linear-gradient(0deg,#131c30,#0B111F)}
+    background:linear-gradient(0deg,#131c30,#08101F)}
   .watch-case{position:relative;z-index:1;width:204px;height:204px;border-radius:50%;
-    background:#04060C;border:2px solid #26355a;overflow:hidden;
-    box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 5px rgba(11,17,31,.85),inset 0 0 0 1px #1B2740}
+    background:#02040A;border:2px solid #26355a;overflow:hidden;
+    box-shadow:0 24px 50px rgba(0,0,0,.55),0 0 0 5px rgba(11,17,31,.85),inset 0 0 0 1px #24304A}
   .watch-case::before{content:"";position:absolute;inset:0;pointer-events:none;
     background:
-      radial-gradient(circle at 50% 50%,transparent 41px,rgba(168,208,255,.10) 42px,transparent 43px),
-      radial-gradient(circle at 50% 50%,transparent 61px,rgba(168,208,255,.10) 62px,transparent 63px),
-      radial-gradient(circle at 50% 50%,transparent 81px,rgba(168,208,255,.10) 82px,transparent 83px),
-      radial-gradient(circle at 50% 50%,transparent 96px,rgba(168,208,255,.10) 97px,transparent 98px)}
+      radial-gradient(circle at 50% 50%,transparent 41px,rgba(154,168,188,.10) 42px,transparent 43px),
+      radial-gradient(circle at 50% 50%,transparent 61px,rgba(154,168,188,.10) 62px,transparent 63px),
+      radial-gradient(circle at 50% 50%,transparent 81px,rgba(154,168,188,.10) 82px,transparent 83px),
+      radial-gradient(circle at 50% 50%,transparent 96px,rgba(154,168,188,.10) 97px,transparent 98px)}
   .watch-crown{position:absolute;z-index:2;right:-5px;top:64px;width:7px;height:30px;border-radius:4px;
-    background:#26355a;border:1px solid #1B2740}
+    background:#26355a;border:1px solid #24304A}
   .watch-page{display:none;position:relative;height:100%;box-sizing:border-box;
     padding:16px 22px 22px;flex-direction:column;align-items:center;justify-content:center}
   .watch-page.active{display:flex}
@@ -56,12 +56,12 @@
   .watch-speed{font-size:4.35rem;font-weight:200;line-height:1.02;letter-spacing:.01em;color:#EAF3FF;margin-top:2px}
   .watch-unit{color:#8FA3C4;font-size:.78rem;letter-spacing:.3em;text-indent:.3em}
   .watch-batt-row{display:flex;align-items:baseline;gap:7px;margin-top:7px;white-space:nowrap}
-  .watch-batt{color:#A8D0FF;font-size:1.65rem;font-weight:300;line-height:1}
+  .watch-batt{color:#9AA8BC;font-size:1.65rem;font-weight:300;line-height:1}
   .watch-volt{color:#EDF3FF;font-size:1.05rem;font-weight:300}
   .watch-cell{color:#8FA3C4;font-size:.68rem}
-  .watch-dutybar{width:100%;height:5px;border-radius:3px;background:#1B2740;margin-top:8px;overflow:hidden}
-  .watch-dutybar i{display:block;height:100%;width:0;border-radius:3px;background:#7FD4FF;
-    box-shadow:0 0 6px rgba(127,212,255,.6);transition:width .18s linear}
+  .watch-dutybar{width:100%;height:5px;border-radius:3px;background:#24304A;margin-top:8px;overflow:hidden}
+  .watch-dutybar i{display:block;height:100%;width:0;border-radius:3px;background:#D7DEE8;
+    box-shadow:0 0 6px rgba(215,222,232,.6);transition:width .18s linear}
   .watch-duty{color:#8FA3C4;font-size:.68rem;letter-spacing:.16em;margin-top:4px;white-space:nowrap}
   .watch-clock{font-size:1.7rem;font-weight:200;letter-spacing:.08em;color:#EAF3FF;margin-bottom:6px}
   .watch-row{display:flex;justify-content:space-between;width:100%;padding:2.5px 0;font-size:.72rem}
@@ -70,7 +70,7 @@
   .watch-status{color:#5C6B8A;font-size:.64rem;letter-spacing:.16em;margin-top:6px}
   .watch-dots{position:absolute;left:0;right:0;bottom:7px;z-index:2;display:flex;justify-content:center;gap:4px}
   .watch-dots button{border:none;padding:0;cursor:pointer;height:5px;width:5px;border-radius:3px;background:#5C6B8A}
-  .watch-dots button[aria-selected="true"]{width:10px;background:#A8D0FF}
+  .watch-dots button[aria-selected="true"]{width:10px;background:#9AA8BC}
   .watch-caption{color:var(--muted);font-size:.9rem;margin:58px 0 0;line-height:1.65}
   .watch-caption b{color:var(--text)}
   @media (max-width:760px){
@@ -82,8 +82,8 @@
     margin:0; color:var(--text);
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
     background:
-      radial-gradient(900px 520px at 85% -80px, rgba(30,127,168,.34), transparent 62%),
-      radial-gradient(700px 460px at -10% 340px, rgba(30,127,168,.16), transparent 60%),
+      radial-gradient(900px 520px at 85% -80px, rgba(154,168,188,.34), transparent 62%),
+      radial-gradient(700px 460px at -10% 340px, rgba(154,168,188,.16), transparent 60%),
       linear-gradient(180deg,var(--bg2),var(--bg) 620px);
     background-color:var(--bg);
     line-height:1.75;
@@ -97,7 +97,7 @@
   /* ---------- top nav ---------- */
   nav{
     position:sticky;top:0;z-index:20;
-    background:rgba(5,15,26,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:rgba(2,4,10,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
     border-bottom:1px solid var(--line);
   }
   nav .wrap{display:flex;align-items:center;gap:8px;min-height:58px}
@@ -112,7 +112,7 @@
     color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500;
     padding:10px 11px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;
   }
-  nav .links a:hover,nav .links a:focus-visible{color:var(--ice-bright);background:rgba(125,215,242,.1)}
+  nav .links a:hover,nav .links a:focus-visible{color:var(--ice-bright);background:rgba(215,222,232,.1)}
   @media (max-width:560px){
     nav .links{flex-wrap:wrap;gap:0}
     nav .links a{padding:8px 7px;font-size:.85rem;white-space:normal}
@@ -127,7 +127,7 @@
   .hero-inner{position:relative;display:flex;gap:34px;align-items:center}
   .app-icon{
     width:148px;height:148px;border-radius:34px;flex:none;display:block;
-    box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px rgba(185,236,255,.25);
+    box-shadow:0 22px 50px rgba(0,0,0,.5),0 0 0 1px rgba(237,243,255,.25);
   }
   h1{
     font-family:"Chakra Petch","Segoe UI",system-ui,sans-serif;font-weight:700;
@@ -139,7 +139,7 @@
   .disclaimer{
     display:inline-block;border:1px solid var(--line-strong);color:var(--ice-bright);
     border-radius:999px;padding:6px 14px;font-size:.9rem;font-weight:500;
-    background:rgba(125,215,242,.07);
+    background:rgba(215,222,232,.07);
   }
   @media (max-width:640px){
     .hero{padding:42px 0 40px}
@@ -150,9 +150,9 @@
   .btn{
     display:inline-flex;align-items:center;gap:9px;min-height:50px;
     padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;
-    border:1px solid var(--line-strong);color:var(--ice-bright);background:rgba(125,215,242,.06);
+    border:1px solid var(--line-strong);color:var(--ice-bright);background:rgba(215,222,232,.06);
   }
-  .btn.primary{background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e;border-color:transparent}
+  .btn.primary{background:linear-gradient(180deg,#d7dee8,#9aa8bc);color:#02040a;border-color:transparent}
   .btn:hover,.btn:focus-visible{filter:brightness(1.14)}
   .btn svg{width:19px;height:19px;flex:none}
 
@@ -173,14 +173,14 @@
   }
   .feature .glyph{
     width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px;
-    border:1.5px solid var(--line-strong);color:var(--ice);background:rgba(125,215,242,.06);
+    border:1.5px solid var(--line-strong);color:var(--ice);background:rgba(215,222,232,.06);
   }
   .feature .glyph svg{width:27px;height:27px}
   .feature h3{margin:0 0 6px;font-size:1.18rem;font-weight:900}
   .feature p{margin:0;color:var(--muted);font-size:.97rem}
   .feature .tag{
     display:inline-block;margin-top:13px;font-size:.82rem;font-weight:700;color:var(--ice-bright);
-    border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:rgba(125,215,242,.06);
+    border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:rgba(215,222,232,.06);
   }
 
 
@@ -192,7 +192,7 @@
   .price-card h3{margin:0 0 4px;font-size:1.12rem;font-weight:900}
   .price-card .price{font-size:1.55rem;font-weight:900;color:var(--ice-bright);margin:0 0 6px;overflow-wrap:anywhere}
   .price-card p{margin:0;color:var(--muted);font-size:.95rem}
-  .maint-list{color:#d7e8f2;margin:0 0 22px;padding-left:1.25em}
+  .maint-list{color:#d7dee8;margin:0 0 22px;padding-left:1.25em}
   .maint-list li{margin-bottom:9px}
   .maint-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
 
@@ -212,7 +212,7 @@
 
   h3.sub{font-size:1.2rem;font-weight:900;margin:0 0 14px}
   details{
-    border:1px solid var(--line);border-radius:16px;background:rgba(11,33,56,.55);
+    border:1px solid var(--line);border-radius:16px;background:rgba(5,9,20,.55);
     margin-bottom:12px;overflow:hidden;
   }
   summary{
@@ -231,7 +231,7 @@
 
   /* privacy / long text */
   .doc{
-    background:rgba(8,26,44,.66);border:1px solid var(--line);
+    background:rgba(5,9,20,.66);border:1px solid var(--line);
     border-radius:var(--radius);padding:34px 36px 28px;
   }
   @media (max-width:640px){.doc{padding:26px 20px 20px}}
@@ -239,7 +239,7 @@
   .doc .meta{color:var(--muted);margin:0 0 4px}
   .doc .intro{margin:18px 0 6px}
   .doc h4{font-size:1.06rem;font-weight:900;margin:28px 0 8px;color:var(--ice-bright)}
-  .doc p{margin:0 0 12px;color:#d7e8f2}
+  .doc p{margin:0 0 12px;color:#d7dee8}
   .doc a{word-break:break-all}
   .doc .perm{margin:0 0 8px}
   .doc .perm b{color:var(--text)}
@@ -249,21 +249,21 @@
   /* delete account */
   .steps{counter-reset:step;list-style:none;margin:0 0 22px;padding:0}
   .steps li{
-    counter-increment:step;position:relative;padding:4px 0 4px 58px;margin-bottom:18px;color:#d7e8f2;
+    counter-increment:step;position:relative;padding:4px 0 4px 58px;margin-bottom:18px;color:#d7dee8;
   }
   .steps li::before{
     content:counter(step);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;
     display:grid;place-items:center;font-family:"Chakra Petch","Segoe UI",system-ui,sans-serif;font-weight:700;
-    color:var(--ice-bright);border:1.5px solid var(--line-strong);background:rgba(125,215,242,.07);
+    color:var(--ice-bright);border:1.5px solid var(--line-strong);background:rgba(215,222,232,.07);
   }
   .steps b{color:var(--text)}
   .note{
     border:1px solid var(--line);border-radius:16px;padding:16px 20px;color:var(--muted);
-    background:rgba(125,215,242,.05);margin:0 0 8px;
+    background:rgba(215,222,232,.05);margin:0 0 8px;
   }
 
 
-  /* ---------- interactive demo (mirrors app v0.1.33/34) ---------- */
+  /* ---------- interactive demo (mirrors app v0.1.66: C silver default / A gold, dashboard page 1) ---------- */
   .demo-wrap{display:flex;gap:34px;align-items:flex-start;flex-wrap:wrap}
   .demo-copy{flex:1 1 220px;min-width:200px}
   .demo-copy p{color:var(--muted);margin:0 0 14px}
@@ -279,38 +279,38 @@
   .board-switch .bs-label{color:var(--faint);font-size:.82rem;flex:none}
   .board-switch button{
     flex:1;min-height:40px;border-radius:999px;border:1px solid var(--line);
-    background:rgba(125,215,242,.05);color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
+    background:rgba(215,222,232,.05);color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;
   }
-  .board-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e;border-color:transparent}
-  /* phone = app screen: space #04060C, panel #080C16, card #0B111F, line #1B2740,
-     frost #EAF3FF, muted #8FA3C4, faint #5C6B8A, ice #A8D0FF, glow #7FD4FF, ember #F5B85C */
+  .board-switch button[aria-pressed="true"]{background:linear-gradient(180deg,#d7dee8,#9aa8bc);color:#02040a;border-color:transparent}
+  /* phone = app screen: space #02040A, panel #050914, card #08101F, line #24304A,
+     frost #EAF3FF, muted #8FA3C4, faint #5C6B8A, ice #9AA8BC, glow #D7DEE8, ember #F5B85C */
   .phone{
-    position:relative;background:#04060C;border:1px solid #1B2740;border-radius:42px;
+    position:relative;background:#02040A;border:1px solid #24304A;border-radius:42px;
     padding:10px 0 0;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 6px rgba(11,17,31,.8);
     color:#EAF3FF;overflow:hidden;
     font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   }
   .phone::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
     background:
-      radial-gradient(circle at 50% 42%,transparent 118px,rgba(110,147,196,.13) 119px,transparent 120px),
-      radial-gradient(circle at 50% 42%,transparent 178px,rgba(110,147,196,.09) 179px,transparent 180px),
-      radial-gradient(circle at 88% 12%,rgba(127,212,255,.10),transparent 150px);}
-  .phone-notch{position:relative;width:104px;height:20px;background:#04060C;border:1px solid #1B2740;border-top:none;border-radius:0 0 13px 13px;margin:-10px auto 2px}
+      radial-gradient(circle at 50% 42%,transparent 118px,rgba(154,168,188,.13) 119px,transparent 120px),
+      radial-gradient(circle at 50% 42%,transparent 178px,rgba(154,168,188,.09) 179px,transparent 180px),
+      radial-gradient(circle at 88% 12%,rgba(215,222,232,.10),transparent 150px);}
+  .phone-notch{position:relative;width:104px;height:20px;background:#02040A;border:1px solid #24304A;border-top:none;border-radius:0 0 13px 13px;margin:-10px auto 2px}
   .phone-head{position:relative;display:flex;align-items:center;gap:14px;padding:8px 16px 10px;min-height:52px}
   .phone-head .burger{color:#EDF3FF;flex:none;display:grid;place-items:center}
   .phone-head .app-title{font-weight:200;letter-spacing:.32em;font-size:1.02rem;color:#EAF3FF;
-    text-shadow:0 0 14px rgba(127,212,255,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    text-shadow:0 0 14px rgba(215,222,232,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .phone-head .app-title.plain{letter-spacing:.18em;font-weight:300;text-shadow:none;font-size:1.12rem}
   .phone-head .edit-ic{margin-left:auto;color:#EDF3FF;flex:none;display:grid;place-items:center}
   .phone .demo-tag{position:absolute;top:34px;right:12px;z-index:3;font-size:.68rem;color:#ffd98a;
     border:1px solid rgba(255,196,86,.45);border-radius:999px;padding:1px 8px;font-weight:700;background:rgba(4,6,12,.75)}
-  .demo-panel{display:none;position:relative;height:618px;overflow-y:auto;padding:4px 12px 14px;scrollbar-width:thin;scrollbar-color:#1B2740 transparent}
+  .demo-panel{display:none;position:relative;height:618px;overflow-y:auto;padding:4px 12px 14px;scrollbar-width:thin;scrollbar-color:#24304A transparent}
   .demo-panel.active{display:block}
-  .app-card{background:#0B111F;border:.7px solid #1B2740;border-radius:16px;padding:12px;margin-bottom:8px}
+  .app-card{background:#08101F;border:.7px solid #24304A;border-radius:16px;padding:12px;margin-bottom:8px}
   .conn-row{display:flex;align-items:center;gap:8px}
-  .conn-row .bt{color:#7FD4FF;display:grid;place-items:center;flex:none}
+  .conn-row .bt{color:#D7DEE8;display:grid;place-items:center;flex:none}
   .conn-row .conn-name{color:#EDF3FF;font-weight:500;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .conn-row .disc{color:#A8D0FF;font-size:.92rem;flex:none}
+  .conn-row .disc{color:#9AA8BC;font-size:.92rem;flex:none}
   .weather-row{display:flex;gap:10px;align-items:flex-start}
   .weather-row .sun{color:#F5B85C;flex:none;margin-top:2px}
   .weather-main{color:#EAF3FF;font-size:.95rem;font-weight:500}
@@ -320,42 +320,42 @@
   .recording .rec-dot{display:block}
   .rec-btns{display:flex;gap:8px;margin-top:10px}
   .rec-btns button{flex:1;min-height:44px;border-radius:12px;font:inherit;font-size:.98rem;cursor:pointer}
-  .btn-elevated{background:#12203A;color:#EAF3FF;border:1px solid #6E93C4}
-  .btn-outline{background:transparent;color:#EDF3FF;border:1px solid #1B2740}
+  .btn-elevated{background:#08101F;color:#EAF3FF;border:1px solid #9AA8BC}
+  .btn-outline{background:transparent;color:#EDF3FF;border:1px solid #24304A}
   .rec-btns button:disabled{color:#5C6B8A;cursor:default}
   .auto-row{display:flex;align-items:center;gap:12px;margin-top:12px}
   .auto-row .auto-text{flex:1}
   .auto-row .auto-title{color:#EAF3FF}
   .auto-row .auto-hint{color:#8FA3C4;font-size:.82rem;margin-top:2px}
   .app-switch{flex:none;width:52px;height:32px;border-radius:999px;border:none;cursor:pointer;position:relative;
-    background:rgba(168,208,255,.5);transition:background .2s}
+    background:rgba(154,168,188,.5);transition:background .2s}
   .app-switch::after{content:"";position:absolute;top:4px;right:4px;width:24px;height:24px;border-radius:50%;background:#EAF3FF;transition:all .2s}
-  .app-switch[aria-checked="false"]{background:#1B2740}
+  .app-switch[aria-checked="false"]{background:#24304A}
   .app-switch[aria-checked="false"]::after{right:24px;background:#8FA3C4}
-  .batt-card{background:#0E1B33;display:flex;align-items:center;gap:16px;padding:10px 16px}
+  .batt-card{background:#08101F;display:flex;align-items:center;gap:16px;padding:10px 16px}
   .batt-gauge{position:relative;width:92px;height:92px;flex:none}
   .batt-gauge svg{transform:rotate(135deg)}
   .batt-gauge .arc-bg{stroke:rgba(27,39,64,.9)}
-  .batt-gauge .arc-fg{stroke:#7FD4FF;filter:drop-shadow(0 0 6px rgba(127,212,255,.8));transition:stroke-dashoffset .25s linear}
+  .batt-gauge .arc-fg{stroke:#D7DEE8;filter:drop-shadow(0 0 6px rgba(215,222,232,.8));transition:stroke-dashoffset .25s linear}
   .batt-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
   .batt-center .pct{font-size:1.25rem;font-weight:300;color:#EAF3FF;line-height:1.1}
   .batt-center .lbl{color:#8FA3C4;font-size:.72rem;letter-spacing:.2em}
   .pill-row{display:flex;flex-wrap:wrap;gap:8px}
-  .pill{display:inline-flex;align-items:center;gap:6px;background:#12203A;border:1px solid #6E93C4;
+  .pill{display:inline-flex;align-items:center;gap:6px;background:#08101F;border:1px solid #9AA8BC;
     color:#EAF3FF;border-radius:999px;padding:7px 14px;font-size:.92rem}
-  .pill svg{color:#A8D0FF}
+  .pill svg{color:#9AA8BC}
   .pill[hidden]{display:none}
   .speed-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
   .ready{display:flex;align-items:center;gap:6px}
-  .ready .dot{width:10px;height:10px;border-radius:50%;background:#7FD4FF;flex:none}
+  .ready .dot{width:10px;height:10px;border-radius:50%;background:#D7DEE8;flex:none}
   .ready .ready-t{color:#EAF3FF;font-size:1.05rem}
   .ready .live-t{color:#8FA3C4;font-size:.9rem;margin-left:4px}
   .speed-clock{color:#EAF3FF;font-size:.92rem;white-space:nowrap}
   .dual-ring{position:relative;width:232px;height:232px;margin:8px auto 2px}
   .dual-ring svg{transform:rotate(-90deg)}
-  .dual-ring .ring-bg{stroke:#0B111F}
-  .dual-ring .ring-speed{stroke:#A8D0FF;filter:drop-shadow(0 0 5px rgba(168,208,255,.7));transition:stroke-dashoffset .18s linear}
-  .dual-ring .ring-duty{stroke:#7FD4FF;filter:drop-shadow(0 0 5px rgba(127,212,255,.7));transition:stroke-dashoffset .18s linear}
+  .dual-ring .ring-bg{stroke:#08101F}
+  .dual-ring .ring-speed{stroke:#9AA8BC;filter:drop-shadow(0 0 5px rgba(154,168,188,.7));transition:stroke-dashoffset .18s linear}
+  .dual-ring .ring-duty{stroke:#D7DEE8;filter:drop-shadow(0 0 5px rgba(215,222,232,.7));transition:stroke-dashoffset .18s linear}
   .dual-ring .ring-duty.danger{stroke:#EF4444;filter:drop-shadow(0 0 6px rgba(239,68,68,.8))}
   .ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
   .speed{font-size:3.5rem;font-weight:200;letter-spacing:.02em;line-height:1;color:#EAF3FF}
@@ -365,69 +365,130 @@
   .stat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px 4px;margin-top:8px;text-align:center}
   .stat .k{color:#8FA3C4;font-size:.82rem;letter-spacing:.08em}
   .stat .v{color:#EAF3FF;font-size:1.02rem;font-weight:500;margin-top:1px;white-space:nowrap}
-  .odo-line{color:#7FD4FF;font-size:.75rem;text-align:center;margin-top:8px}
+  .odo-line{color:#D7DEE8;font-size:.75rem;text-align:center;margin-top:8px}
   .temp-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .temp-cell{background:#0B111F;border:.7px solid #1B2740;border-radius:50%;aspect-ratio:1;
+  .temp-cell{background:#08101F;border:.7px solid #24304A;border-radius:50%;aspect-ratio:1;
     display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px}
   .temp-cell .v{color:#EAF3FF;font-weight:500;font-size:.98rem}
   .temp-cell .k{color:#8FA3C4;font-size:.72rem;margin-top:2px}
   /* leaderboard */
-  .seg{display:flex;border:1px solid #6E93C4;border-radius:999px;overflow:hidden;margin:8px 26px 10px}
+  .seg{display:flex;border:1px solid #9AA8BC;border-radius:999px;overflow:hidden;margin:8px 26px 10px}
   .seg button{flex:1;min-height:42px;border:none;background:transparent;color:#EAF3FF;font:inherit;font-size:.95rem;cursor:pointer}
-  .seg button + button{border-left:1px solid rgba(110,147,196,.45)}
+  .seg button + button{border-left:1px solid rgba(154,168,188,.45)}
   .seg button[aria-selected="true"]{background:rgba(143,163,196,.42)}
-  .gps-pill{display:inline-flex;align-items:center;gap:6px;background:#0B111F;border:1px solid #6E93C4;
+  .gps-pill{display:inline-flex;align-items:center;gap:6px;background:#08101F;border:1px solid #9AA8BC;
     color:#EAF3FF;border-radius:999px;padding:7px 14px;font-size:.9rem;margin-bottom:12px}
   .rank-list{list-style:none;margin:0;padding:0}
-  .rank-list li{background:#0B111F;border:.7px solid #1B2740;border-radius:16px;padding:12px 14px;margin-bottom:8px}
-  .rank-list li.me{border-color:#A8D0FF}
+  .rank-list li{background:#08101F;border:.7px solid #24304A;border-radius:16px;padding:12px 14px;margin-bottom:8px}
+  .rank-list li.me{border-color:#9AA8BC}
   .rank-row{display:flex;align-items:center;gap:12px}
   .medal{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1rem}
   .medal.gold{color:#F5B85C;background:rgba(245,184,92,.14);border:1px solid rgba(245,184,92,.6)}
-  .medal.ice{color:#A8D0FF;background:rgba(168,208,255,.14);border:1px solid rgba(168,208,255,.6)}
+  .medal.ice{color:#9AA8BC;background:rgba(154,168,188,.14);border:1px solid rgba(154,168,188,.6)}
   .medal.dim{color:#8FA3C4;background:rgba(143,163,196,.14);border:1px solid rgba(143,163,196,.6)}
   .rank-who{flex:1;min-width:0}
   .rank-who .who{color:#EAF3FF;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .rank-who .rides{color:#8FA3C4;font-size:.78rem}
   .rank-km{color:#EAF3FF;font-weight:600;white-space:nowrap}
   .rank-bar{height:5px;border-radius:999px;background:rgba(27,39,64,.6);margin-top:10px;overflow:hidden}
-  .rank-bar i{display:block;height:100%;border-radius:999px;background:#6E93C4}
-  .rank-list li.me .rank-bar i{background:#7FD4FF}
+  .rank-bar i{display:block;height:100%;border-radius:999px;background:#9AA8BC}
+  .rank-list li.me .rank-bar i{background:#D7DEE8}
   .rank-note{color:#5C6B8A;font-size:.82rem;text-align:center;margin:12px 0 0}
   /* garage */
   .hub-head{display:flex;align-items:center;gap:10px;margin:14px 0 10px}
   .hub-head:first-child{margin-top:6px}
   .icon-badge{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
-    color:#A8D0FF;border:1px solid rgba(110,147,196,.65);background:rgba(18,32,58,.65);
-    box-shadow:0 0 14px rgba(127,212,255,.25)}
+    color:#9AA8BC;border:1px solid rgba(154,168,188,.65);background:rgba(18,32,58,.65);
+    box-shadow:0 0 14px rgba(215,222,232,.25)}
   .hub-head .hub-title{color:#EAF3FF;font-size:1.02rem;letter-spacing:.14em}
-  .hub-head .hub-line{flex:1;height:1px;background:linear-gradient(90deg,rgba(110,147,196,.6),transparent)}
+  .hub-head .hub-line{flex:1;height:1px;background:linear-gradient(90deg,rgba(154,168,188,.6),transparent)}
   .garage-card{display:block;width:100%;text-align:left;font:inherit;color:#EAF3FF;cursor:pointer;
-    background:#0B111F;border:.7px solid #1B2740;border-radius:16px;padding:14px;margin:0 0 8px}
+    background:#08101F;border:.7px solid #24304A;border-radius:16px;padding:14px;margin:0 0 8px}
   .garage-card .row{display:flex;align-items:baseline;gap:10px}
   .garage-card .name{font-size:1.12rem;font-weight:300;letter-spacing:.06em}
   .garage-card .total{margin-left:auto;color:#EAF3FF;font-weight:600;white-space:nowrap}
   .garage-card .meta{color:#8FA3C4;font-size:.88rem;margin-top:3px}
   .maint-tag{display:inline-block;margin-top:9px;font-size:.8rem;border-radius:999px;padding:3px 11px;
-    border:1px solid #6E93C4;color:#A8D0FF;background:rgba(18,32,58,.6)}
+    border:1px solid #9AA8BC;color:#9AA8BC;background:rgba(18,32,58,.6)}
   .maint-tag.warn{color:#F5B85C;border-color:rgba(245,184,92,.55);background:rgba(245,184,92,.08)}
   .garage-detail{color:#8FA3C4;font-size:.9rem;margin:10px 0 0;display:none;line-height:1.6}
   .garage-card.open .garage-detail{display:block}
   .hub-entry .garage-detail{flex-basis:100%}
   .hub-entry{display:flex;align-items:center;gap:12px;flex-wrap:wrap;width:100%;text-align:left;font:inherit;cursor:pointer;
-    background:#0B111F;border:.7px solid #1B2740;border-radius:16px;padding:14px;color:#EAF3FF}
+    background:#08101F;border:.7px solid #24304A;border-radius:16px;padding:14px;color:#EAF3FF}
   .hub-entry .entry-t{flex:1;font-size:1rem;font-weight:500}
   .hub-entry .chev{color:#8FA3C4}
   /* bottom nav */
-  .demo-tabs{position:relative;display:flex;background:#080C16;border-top:.7px solid #1B2740;padding:6px 0 10px}
+  .demo-tabs{position:relative;display:flex;background:#050914;border-top:.7px solid #24304A;padding:6px 0 10px}
   .demo-tabs button{flex:1;border:none;background:none;color:#5C6B8A;font:inherit;cursor:pointer;
     display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 0 2px;
     font-size:.78rem;letter-spacing:.3em;text-indent:.3em}
-  .demo-tabs button[aria-selected="true"]{color:#A8D0FF}
+  .demo-tabs button[aria-selected="true"]{color:#9AA8BC}
   @media (prefers-reduced-motion:reduce){
     .batt-gauge .arc-fg,.dual-ring .ring-speed,.dual-ring .ring-duty,.app-switch,.app-switch::after{transition:none}
   }
 
+  /* A 深藍金主題（演示切換，預設 C 黑藍銀白） */
+  .theme-switch{display:flex;gap:8px;padding:0 2px 12px;align-items:center}
+  .theme-switch .bs-label{color:var(--faint);font-size:.82rem;flex:none}
+  .theme-switch button{flex:1;min-height:40px;border-radius:999px;border:1px solid var(--line);
+    background:rgba(215,222,232,.05);color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}
+  .theme-switch button[aria-pressed="true"]{background:#d7dee8;color:#02040a;border-color:transparent}
+  .theme-switch button[data-theme="gold"][aria-pressed="true"]{background:#d8b56a;color:#020817}
+  .demo-wrap.gold .phone{background:#020817;border-color:#35415e}
+  .demo-wrap.gold .app-card,.demo-wrap.gold .garage-card,.demo-wrap.gold .hub-entry,
+  .demo-wrap.gold .rank-list li{background:#0a1834;border-color:#35415e}
+  .demo-wrap.gold .demo-tabs{background:#061126;border-color:#35415e}
+  .demo-wrap.gold .demo-tabs button[aria-selected="true"]{color:#d8b56a}
+  .demo-wrap.gold .batt-gauge .arc-fg,.demo-wrap.gold .dual-ring .ring-speed{stroke:#d8b56a}
+  .demo-wrap.gold .duty-bar i{background:#d8b56a}
+  .demo-wrap.gold .pill,.demo-wrap.gold .icon-badge,.demo-wrap.gold .maint-tag{border-color:#b8a77a;color:#d8b56a}
+  .demo-wrap.gold .watch-case{background:#020817;border-color:#35415e}
+  .demo-wrap.gold .watch-batt{color:#d8b56a}
+  .demo-wrap.gold .watch-dutybar i{background:#d8b56a}
+  .demo-wrap.gold .btn-elevated{background:#d8b56a;color:#020817;border-color:transparent}
+  /* current dashboard page 1 */
+  .duty-row{display:flex;justify-content:space-between;color:#8fa3c4;font-size:.85rem;margin-top:2px}
+  .duty-bar{height:8px;border-radius:999px;background:#24304a;overflow:hidden;margin-top:6px}
+  .duty-bar i{display:block;height:100%;width:0;background:#d7dee8;transition:width .18s linear}
+  .duty-bar i.warn{background:#f5b85c}.duty-bar i.danger{background:#ef4444}
+  .mode-pill{display:none;margin:4px auto 0}
+  .orb-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:14px}
+  .orb{aspect-ratio:1;border-radius:50%;border:1px solid #24304a;background:#050914;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px}
+  .orb .v{color:#edf3ff;font-weight:600;font-size:.98rem;white-space:nowrap}
+  .orb .k{color:#8fa3c4;font-size:.72rem;margin-top:2px}
+  .rec-main{width:100%;min-height:52px;border-radius:999px;border:none;cursor:pointer;font:inherit;
+    font-size:1rem;font-weight:700;background:#d7dee8;color:#02040a;margin-top:14px}
+  .lights-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+  .lights-row .entry-t{flex:1;color:#edf3ff}
+
+  /* fullscreen riding simulation overlay */
+  .fs-open{width:100%;min-height:44px;border-radius:999px;border:1px solid #9aa8bc;cursor:pointer;
+    font:inherit;font-size:.95rem;font-weight:700;background:transparent;color:#edf3ff;margin-top:10px}
+  .demo-wrap.gold .fs-open{border-color:#b8a77a;color:#d8b56a}
+  .fs-overlay{position:absolute;inset:0;z-index:5;display:none;flex-direction:column;
+    background:#02040a;padding:44px 18px 20px;text-align:center}
+  .demo-wrap.gold .fs-overlay{background:#020817}
+  .fs-overlay.on{display:flex}
+  .fs-overlay .fs-tag{position:absolute;top:34px;right:12px;font-size:.68rem;color:#ffd98a;
+    border:1px solid rgba(255,196,86,.45);border-radius:999px;padding:1px 8px;font-weight:700;background:rgba(4,6,12,.75)}
+  .fs-board{color:#8fa3c4;font-size:.9rem;letter-spacing:.14em}
+  .fs-ring{position:relative;width:262px;height:262px;margin:14px auto 2px}
+  .fs-ring svg{transform:rotate(-90deg)}
+  .fs-ring .ring-bg{stroke:#08101f}
+  .fs-ring .ring-speed{stroke:#d7dee8;filter:drop-shadow(0 0 6px rgba(215,222,232,.7));transition:stroke-dashoffset .18s linear}
+  .demo-wrap.gold .fs-ring .ring-speed{stroke:#d8b56a}
+  .fs-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .fs-speed{font-size:4.6rem;font-weight:200;line-height:1;color:#eaf3ff}
+  .fs-unit{color:#8fa3c4;letter-spacing:.35em;font-size:.85rem;margin-top:4px}
+  .fs-batt{color:#8fa3c4;margin-top:12px;font-size:1rem}
+  .fs-duty-wrap{margin-top:16px;text-align:left}
+  .fs-mode{display:none;margin:16px auto 0}
+  .fs-orbs{margin-top:18px}
+  .fs-exit{margin-top:auto;min-height:48px;border-radius:999px;border:1px solid #24304a;cursor:pointer;
+    font:inherit;font-size:.95rem;background:transparent;color:#8fa3c4}
+  .fs-hint{color:#5c6b8a;font-size:.8rem;margin-top:10px}
   footer{
     margin-top:64px;border-top:1px solid var(--line);
     padding:34px 0 46px;color:var(--faint);font-size:.92rem;
@@ -445,7 +506,7 @@
     border:none;background:none;color:var(--muted);font:inherit;font-size:.88rem;font-weight:700;
     padding:8px 13px;min-height:44px;cursor:pointer;
   }
-  .lang-toggle button[aria-pressed="true"]{background:linear-gradient(180deg,#3db6dd,#1e7fa8);color:#04121e}
+  .lang-toggle button[aria-pressed="true"]{background:linear-gradient(180deg,#d7dee8,#9aa8bc);color:#02040a}
   html[lang="en"] .section-head .en,html[lang="fr"] .section-head .en{display:none}
   html[lang="en"] .en-summary,html[lang="fr"] .en-summary{display:none}
   @media (max-width:760px){
@@ -528,14 +589,14 @@
 
 <header class="hero" id="top">
   <svg class="hero-rings" viewBox="0 0 560 560" fill="none" aria-hidden="true">
-    <circle cx="280" cy="280" r="268" stroke="rgba(125,215,242,.16)" stroke-width="1.5"/>
-    <circle cx="280" cy="280" r="196" stroke="rgba(125,215,242,.22)" stroke-width="1.5"/>
-    <circle cx="280" cy="280" r="150" stroke="rgba(125,215,242,.3)" stroke-width="2"/>
-    <circle cx="280" cy="280" r="138" stroke="rgba(125,215,242,.18)" stroke-width="1.5"/>
-    <circle cx="280" cy="280" r="26" stroke="rgba(185,236,255,.5)" stroke-width="2"/>
-    <circle cx="280" cy="280" r="10" stroke="rgba(185,236,255,.6)" stroke-width="2"/>
-    <line x1="60" y1="118" x2="500" y2="118" stroke="rgba(185,236,255,.35)" stroke-width="3" stroke-linecap="round"/>
-    <line x1="60" y1="448" x2="500" y2="448" stroke="rgba(125,215,242,.25)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="280" cy="280" r="268" stroke="rgba(215,222,232,.16)" stroke-width="1.5"/>
+    <circle cx="280" cy="280" r="196" stroke="rgba(215,222,232,.22)" stroke-width="1.5"/>
+    <circle cx="280" cy="280" r="150" stroke="rgba(215,222,232,.3)" stroke-width="2"/>
+    <circle cx="280" cy="280" r="138" stroke="rgba(215,222,232,.18)" stroke-width="1.5"/>
+    <circle cx="280" cy="280" r="26" stroke="rgba(237,243,255,.5)" stroke-width="2"/>
+    <circle cx="280" cy="280" r="10" stroke="rgba(237,243,255,.6)" stroke-width="2"/>
+    <line x1="60" y1="118" x2="500" y2="118" stroke="rgba(237,243,255,.35)" stroke-width="3" stroke-linecap="round"/>
+    <line x1="60" y1="448" x2="500" y2="448" stroke="rgba(215,222,232,.25)" stroke-width="2" stroke-linecap="round"/>
   </svg>
   <div class="wrap">
     <div class="hero-inner">
@@ -571,7 +632,7 @@
       <article class="feature">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4.2-4.2"/><circle cx="12" cy="14" r="1.4" fill="currentColor" stroke="none"/><path d="M3 19h18"/></svg></div>
         <h3>儀表</h3>
-        <p>Onewheel 原廠板與 VESC 板共用同一個儀表：速度、電量、動力輸出與騎乘狀態一目了然，全中文顯示。</p>
+        <p>三個分頁：儀表、排行榜、板倉。儀表第一頁一瞥看完時速與電量；VESC 板顯示動力輸出與電壓，原廠板只顯示電量與騎乘模式，不顯示讀不到的數值。</p>
         <span class="tag">原廠板 ＋ VESC 板</span>
       </article>
       <article class="feature">
@@ -593,6 +654,30 @@
         <p>依里程提醒小保養與大保養時機，紀錄每一台板的保養歷史。</p>
         <span class="tag">依里程提醒</span>
       </article>
+      <article class="feature">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></div>
+        <h3>全螢幕騎乘</h3>
+        <p>騎起來自動進全螢幕：大時速、電量、動力輸出與溫度都在同一頁，不用邊騎邊點。停下自動退出，長按可緊急離開。</p>
+        <span class="tag">騎乘自動進入</span>
+      </article>
+      <article class="feature">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+        <h3>一鍵回報問題</h3>
+        <p>數值怪怪的或連不上，點「回報問題」選類型就能送出，診斷資訊自動附上並遮罩識別碼，不送帳號、照片、GPS 與騎乘紀錄。</p>
+        <span class="tag">不用匯出檔案</span>
+      </article>
+      <article class="feature">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg></div>
+        <h3>雙配色主題</h3>
+        <p>預設「黑藍銀白」，也可換「深藍金」。手機與手錶一起換，警告色只用在真的需要注意的時候。</p>
+        <span class="tag">黑藍銀白／深藍金</span>
+      </article>
+      <article class="feature">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>登入同步</h3>
+        <p>不登入也能用基本功能。想跨裝置同步板子、保養紀錄與排行榜，再用 Google 或 Apple 登入（依平台提供）。</p>
+        <span class="tag">Google／Apple</span>
+      </article>
     </div>
   </section>
 
@@ -608,13 +693,20 @@
         <p>這支手機可以直接操作：切換板子、按「開始記錄」模擬騎乘、看排行榜與板倉，版面跟 App 一樣。</p>
         <ul>
           <li>演示數字為模擬資料，實際騎乘時連接你的板子即時顯示</li>
-          <li>動力輸出接近極限時會變紅提醒，跟 App 裡一樣</li>
+          <li>騎乘自動全螢幕：大時速、電量與動力輸出，停下自動退出（儀表下方可點看模擬）</li>
+          <li>原廠板只顯示電量與模式；動力輸出接近極限變紅的是 VESC 板</li>
+          <li>遇到問題一鍵「回報問題」，不用匯出檔案</li>
           <li>保養提醒依里程出現，小保 100 km、大保 500 km</li>
-          <li>手錶跟手機同步，騎乘記錄中保持顯示不黑屏</li>
+          <li>手錶（Wear OS／Apple Watch）跟手機同步，配色主題一起換</li>
         </ul>
       </div>
 
 <div class="demo-phone-col">
+      <div class="theme-switch" role="group" aria-label="切換主題">
+        <span class="bs-label">主題</span>
+        <button type="button" data-theme="silver" aria-pressed="true">黑藍銀白</button>
+        <button type="button" data-theme="gold" aria-pressed="false">深藍金</button>
+      </div>
       <div class="board-switch" role="group" aria-label="切換板子">
         <span class="bs-label">切換板子</span>
         <button type="button" data-board="adv2" aria-pressed="true">ADV2</button>
@@ -641,14 +733,32 @@
             <div>
               <div class="weather-main"><span>今日天氣</span> 25°C（18°C–30°C）</div>
               <div class="weather-sub"><span>降雨機率</span> 20% · <span>風速</span> 8.0 km/h · <span>適合騎乘</span></div>
+              <div class="weather-sub"><span>總里程</span> <span id="odoVal">3625.9 km</span></div>
             </div>
           </div>
-          <div class="app-card" id="recCard">
-            <div class="rec-status"><span class="rec-dot" aria-hidden="true"></span><span id="recStatus">目前沒有記錄中的行程</span></div>
-            <div class="rec-btns">
-              <button type="button" class="btn-elevated" id="rideBtn">開始記錄</button>
-              <button type="button" class="btn-outline" id="endBtn" disabled>結束行程</button>
+          <div class="app-card">
+            <div class="dual-ring">
+              <svg width="232" height="232" viewBox="0 0 232 232" aria-hidden="true">
+                <circle class="ring-bg" cx="116" cy="116" r="106" fill="none" stroke-width="13"/>
+                <circle class="ring-speed" id="battArc" cx="116" cy="116" r="106" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="666 666" stroke-dashoffset="93"/>
+              </svg>
+              <div class="ring-center">
+                <span class="speed" id="speedVal">0.0</span>
+                <span class="speed-unit">km/h</span>
+                <span class="duty-line"><span>電量</span> <span id="battVal">86</span>%</span>
+              </div>
             </div>
+            <div id="dutyWrap">
+              <div class="duty-row"><span>動力輸出</span><span id="dutyPct">0%</span></div>
+              <div class="duty-bar"><i id="dutyBar"></i></div>
+            </div>
+            <span class="pill mode-pill" id="modePill"><span id="modeVal">Delirium</span></span>
+            <div class="orb-row">
+              <div class="orb"><span class="v" id="distVal">0.00 km</span><span class="k">本趟里程</span></div>
+              <div class="orb"><span class="v" id="thirdVal">79.8 V</span><span class="k" id="thirdKey">電壓</span></div>
+              <div class="orb"><span class="v" id="tempVal">34°C</span><span class="k">馬達溫度</span></div>
+            </div>
+            <button type="button" class="rec-main" id="rideBtn">開始記錄</button>
             <div class="auto-row">
               <div class="auto-text">
                 <div class="auto-title">自動記錄</div>
@@ -656,53 +766,11 @@
               </div>
               <button type="button" class="app-switch" id="autoSwitch" role="switch" aria-checked="true" aria-label="自動記錄"></button>
             </div>
-          </div>
-          <div class="app-card batt-card">
-            <div class="batt-gauge">
-              <svg width="92" height="92" viewBox="0 0 92 92" aria-hidden="true">
-                <circle class="arc-bg" cx="46" cy="46" r="39" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="183.8 245"/>
-                <circle class="arc-fg" id="battArc" cx="46" cy="46" r="39" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="183.8 245" stroke-dashoffset="26"/>
-              </svg>
-              <div class="batt-center"><span class="pct"><span id="battVal">86</span>%</span><span class="lbl">電量</span></div>
+            <div class="lights-row">
+              <span class="entry-t">燈光</span>
+              <button type="button" class="app-switch" id="lightSwitch" role="switch" aria-checked="false" aria-label="燈光"></button>
             </div>
-            <div class="pill-row">
-              <span class="pill" id="voltPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg><span id="voltVal">79.8 V</span></span>
-              <span class="pill" id="cellPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="8" width="17" height="8" rx="2"/><path d="M22 11v2M6 11v2M10 11v2" stroke-linecap="round"/></svg><span><span>單芯</span> <span id="cellVal">3.99V</span></span></span>
-              <span class="pill" id="modePill" hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l4.5-5.5"/><circle cx="12" cy="15" r="1.4" fill="currentColor" stroke="none"/><path d="M3 19h18"/></svg><span id="modeVal">Delirium</span></span>
-            </div>
-          </div>
-          <div class="app-card">
-            <div class="speed-head">
-              <span class="ready"><span class="dot" aria-hidden="true"></span><span class="ready-t">就緒</span><span class="live-t">即時連線</span></span>
-              <span class="speed-clock" id="clockVal"></span>
-            </div>
-            <div class="dual-ring">
-              <svg width="232" height="232" viewBox="0 0 232 232" aria-hidden="true">
-                <circle class="ring-bg" cx="116" cy="116" r="106" fill="none" stroke-width="15"/>
-                <circle class="ring-speed" id="speedRing" cx="116" cy="116" r="106" fill="none" stroke-width="15" stroke-linecap="round" stroke-dasharray="666 666" stroke-dashoffset="666"/>
-                <circle class="ring-bg" cx="116" cy="116" r="80" fill="none" stroke-width="11"/>
-                <circle class="ring-duty" id="dutyRing" cx="116" cy="116" r="80" fill="none" stroke-width="11" stroke-linecap="round" stroke-dasharray="502.7 502.7" stroke-dashoffset="502.7"/>
-              </svg>
-              <div class="ring-center">
-                <span class="speed" id="speedVal">0.0</span>
-                <span class="speed-unit">km/h</span>
-                <span class="duty-line" id="dutyLine">動力輸出 0%</span>
-              </div>
-            </div>
-            <div class="stat-grid">
-              <div class="stat"><div class="k">本趟里程</div><div class="v" id="distVal">0.00 km</div></div>
-              <div class="stat"><div class="k">總里程</div><div class="v" id="odoVal">3625.9 km</div></div>
-              <div class="stat"><div class="k" id="thirdKey">續航</div><div class="v" id="thirdVal">約 38 km</div></div>
-              <div class="stat"><div class="k">騎乘時間</div><div class="v" id="rideTimeVal">—</div></div>
-              <div class="stat"><div class="k">休息時間</div><div class="v" id="restTimeVal">—</div></div>
-              <div class="stat"><div class="k">最高時速</div><div class="v" id="maxSpeedVal">—</div></div>
-            </div>
-            <div class="odo-line" id="odoLine">板子自動・odometer（直連主控制器）</div>
-          </div>
-          <div class="temp-row">
-            <div class="temp-cell"><span class="v" id="tempVal">34°C</span><span class="k">馬達溫度</span></div>
-            <div class="temp-cell"><span class="v" id="fetVal">31°C</span><span class="k">控制器溫度</span></div>
-            <div class="temp-cell"><span class="v" id="ampVal">0.0 A</span><span class="k">馬達電流</span></div>
+            <button type="button" class="fs-open" id="fsOpen">看全螢幕騎乘模擬</button>
           </div>
         </div>
 
@@ -758,6 +826,34 @@
           <button type="button" role="tab" data-panel="panel-rank" aria-selected="false"><span aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="4" y="12" width="3.6" height="8" rx=".8"/><rect x="10.2" y="7" width="3.6" height="13" rx=".8"/><rect x="16.4" y="3.5" width="3.6" height="16.5" rx=".8"/></svg></span>排行榜</button>
           <button type="button" role="tab" data-panel="panel-garage" aria-selected="false"><span aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span>板倉</button>
         </div>
+
+        <div class="fs-overlay" id="fsOverlay" role="group" aria-label="全螢幕騎乘模擬（示範數據）">
+          <span class="fs-tag">演示・假資料</span>
+          <div class="fs-board" id="fsBoard">ADV2</div>
+          <div class="fs-ring">
+            <svg width="262" height="262" viewBox="0 0 262 262" aria-hidden="true">
+              <circle class="ring-bg" cx="131" cy="131" r="120" fill="none" stroke-width="14"/>
+              <circle class="ring-speed" id="fsArc" cx="131" cy="131" r="120" fill="none" stroke-width="14" stroke-linecap="round" stroke-dasharray="754 754" stroke-dashoffset="106"/>
+            </svg>
+            <div class="fs-center">
+              <span class="fs-speed" id="fsSpeed">0.0</span>
+              <span class="fs-unit">km/h</span>
+              <span class="fs-batt"><span>電量</span> <span id="fsBatt">86</span>%</span>
+            </div>
+          </div>
+          <div class="fs-duty-wrap" id="fsDutyWrap">
+            <div class="duty-row"><span>動力輸出</span><span id="fsDutyPct">0%</span></div>
+            <div class="duty-bar"><i id="fsDutyBar"></i></div>
+          </div>
+          <span class="pill fs-mode" id="fsModePill"><span id="fsModeVal">Delirium</span></span>
+          <div class="orb-row fs-orbs">
+            <div class="orb"><span class="v" id="fsDist">0.00 km</span><span class="k">本趟里程</span></div>
+            <div class="orb"><span class="v" id="fsThird">79.8 V</span><span class="k" id="fsThirdKey">電壓</span></div>
+            <div class="orb"><span class="v" id="fsTemp">34°C</span><span class="k">馬達溫度</span></div>
+          </div>
+          <button type="button" class="fs-exit" id="fsExit">離開全螢幕模擬</button>
+          <p class="fs-hint">示範數據。實際 App 騎乘時自動進入、停下自動退出，長按可緊急離開。</p>
+        </div>
       </div>
       </div>
 
@@ -789,7 +885,7 @@
             </div>
           </div>
         </div>
-        <p class="watch-caption"><b>手錶版（Wear OS）</b><br><span>演示・假資料</span><br>跟手機同一個模擬：切板子、開始記錄，手錶即時跟著變。點下方小點看第二頁。</p>
+        <p class="watch-caption"><b>手錶版（Wear OS／Apple Watch）</b><br><span>演示・假資料</span><br>跟手機同一個模擬：切板子、開始記錄，手錶即時跟著變。點下方小點看第二頁。</p>
       </div>
     </div>
     </div>
@@ -907,13 +1003,13 @@
 
     <article class="doc">
       <h3>ONEFLOAT 隱私政策</h3>
-      <p class="meta">生效日期：2026 年 12 月 16 日</p>
+      <p class="meta">生效日期：2026 年 12 月 17 日</p>
       <p class="meta">營運者：ONEFLOAT</p>
       <p class="meta">聯絡信箱：<a href="mailto:support@onefloat.app">support@onefloat.app</a></p>
       <p class="intro">ONEFLOAT（以下稱「本 App」）由 ONEFLOAT 營運。本政策說明本 App 蒐集哪些資料、如何使用，以及你如何控制這些資料。</p>
 
       <h4>1. 不登入也能用</h4>
-      <p>儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填機種相容性回報（見第 4 節），該回報不含個人資料。</p>
+      <p>儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填回報（機種相容性回報與一鍵「回報問題」，見第 4 節），該回報不含個人資料。</p>
 
       <h4>2. 登入時蒐集的資料</h4>
       <p>當你選擇以 Google 或 Apple 帳號登入時，我們透過該登入服務與 Supabase（雲端資料庫服務商，伺服器位於新加坡地區）取得並儲存：電子郵件地址與顯示名稱（辨識帳號）；同步的板子資料（型號、暱稱、總里程）；保養紀錄（項目與日期）；騎乘摘要（日期、距離、時間、平均／最高速度等統計數字）。</p>
@@ -922,9 +1018,10 @@
       <h4>3. 排行榜（預設不參加）</h4>
       <p>排行榜預設關閉。只有當你主動開啟「參加排行榜」並確認公開暱稱後，其他使用者才能看到你的公開暱稱與統計（本週／本月／總里程、最高速度與累積爬升；爬升為 GPS 高度估算）。電子郵件、GPS 軌跡與板子細節不會公開。隨時關閉開關，你就會從排行榜消失。</p>
 
-      <h4>4. 選填的機種相容性回報（預設不送）</h4>
+      <h4>4. 選填回報：機種相容性與一鍵「回報問題」（預設不送）</h4>
       <p>連上尚未實測的機型組合時，App 可能詢問你是否送出一筆相容性回報，協助我們支援更多板子。完全選填：不送、稍後再說或不要再問，都不影響任何功能。送出前你可以預覽回報的全部內容。</p>
       <p>回報只含板子的技術資訊：機型、硬體與韌體版本、設定版面判別結果、功能是否可用，以及你選填的問卷答案（例如電池為原廠或改裝、燈光與停車功能狀態）與備註。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄、精確里程、藍牙 MAC／UUID 或序號。回報不需登入，儲存於 Supabase（新加坡地區）；一般使用者無法讀取任何人的回報。</p>
+      <p>當你遇到問題時，也可以在 App 內一鍵「回報問題」（抽屜或設定裡），選問題類型、寫備註（選填），預覽後再送出。完全選填，不送不影響任何功能。回報內容包含：你選的問題類型與備註、連線診斷資訊（板子機型與功能判別結果等技術資訊），以及最近的 App 事件記錄（送出前已遮罩藍牙 MAC／UUID、序號等識別碼）。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄或藍牙 MAC／UUID。回報不需登入，儲存於 Supabase（新加坡地區），只用於診斷與修復問題；一般使用者無法讀取任何人的回報。</p>
 
       <h4>5. 手機權限與第三方服務</h4>
       <p class="perm"><b>藍牙：</b>連接你的板子讀取騎乘數據，數據在本機處理。</p>
@@ -934,14 +1031,14 @@
       <p>你可以隨時在手機系統設定中撤回這些權限，撤回後相關功能將無法使用，但不影響其他功能。</p>
 
       <h4>6. 資料如何使用</h4>
-      <p>我們只用上述資料提供同步、排行榜、保養提醒與機種相容性改善功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。</p>
+      <p>我們只用上述資料提供同步、排行榜、保養提醒、機種相容性改善與問題診斷修復功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。</p>
 
       <h4>7. 保養預約</h4>
       <p>當你透過 LINE 官方帳號預約保養時，你提供的聯絡方式與板子資訊只用於安排該次服務。</p>
 
       <h4>8. 跨境傳輸</h4>
       <p>登入同步時，你的帳號與同步資料會傳輸並儲存於台灣境外：雲端資料庫服務商 Supabase 的伺服器位於新加坡；Google／Apple 登入、天氣（Open-Meteo）與地圖圖磚等第三方服務也可能在其他國家或地區處理你的資料（詳見第 2、4、5 節）。這些地區的個人資料保護法規可能與你所在地不同。</p>
-      <p>跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出機種相容性回報時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。</p>
+      <p>跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出選填回報（機種相容性或一鍵「回報問題」）時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。</p>
 
       <h4>9. 你的權利與帳號刪除</h4>
       <p>你可以隨時登出，登出後本機資料仍保留在手機上。如需刪除雲端帳號與全部同步資料，可直接在 App 內操作：設定 → 帳號 →「刪除帳號」，輸入「刪除」並完成最後確認後，雲端帳號與同步資料即會刪除，本機紀錄保留。也可以來信 <a href="mailto:support@onefloat.app">support@onefloat.app</a> 申請，我們會在合理期間內刪除並回覆確認。關閉排行榜開關即可立即停止公開顯示。</p>
@@ -959,8 +1056,8 @@
 
       <div class="en-summary" id="english" lang="en">
         <h3>ONEFLOAT Privacy Policy (English summary)</h3>
-        <p>Effective December 16, 2026. Operator: ONEFLOAT. Contact: <a href="mailto:support@onefloat.app">support@onefloat.app</a>.</p>
-        <p>ONEFLOAT works without an account; ride records and board data stay on your phone unless you sign in. If you sign in with Google or Apple, we store via Supabase (Singapore region, row-level security, HTTPS): your email and display name, synced board data (model, nickname, total mileage), maintenance records, and ride summaries (date, distance, duration, speed statistics). We do not upload GPS tracks. An optional board-compatibility report may be offered when you connect an untested board combination; it is sent only with your consent, can be previewed in full, and contains only board technical information (model, hardware/firmware versions, config-layout identification, feature availability and your optional questionnaire answers) — no account, name, email, nickname, photo, GPS, ride records, precise mileage, Bluetooth MAC/UUID or serial number. It needs no sign-in and is stored in Supabase (Singapore); users cannot read anyone's reports. The leaderboard is off by default; only if you opt in are your chosen public nickname and statistics (mileage, top speed and GPS-estimated cumulative ascent) visible to other users, and you can opt out at any time. Bluetooth connects to your board. Location records rides on-device and is sent to Open-Meteo for weather (no account data attached). Map tiles from OpenStreetMap/Esri receive tile coordinates and your IP address as part of normal network requests. Notifications are used for ride alerts if enabled. We do not sell personal data, serve ads, or use third-party advertising/analytics SDKs. To delete your cloud account and synced data, use the in-app option in Settings → Account → Delete Account (type DELETE and confirm; cloud data is deleted, local records are kept), or email <a href="mailto:support@onefloat.app">support@onefloat.app</a> as an alternative. Signed-in data is transferred to and stored outside Taiwan: Supabase servers are in Singapore, and sign-in, weather and map providers may process data in other countries; if you do not accept cross-border transfer, simply do not sign in — core features keep data on your phone. Depending on where you live (for example Taiwan's Personal Data Protection Act or the EU GDPR), you may request access, a copy/portability, correction, restriction, cessation of use or deletion, object to processing, and withdraw consent at any time; email us to exercise these rights (GDPR requests are answered within one month in principle), and you may complain to your local supervisory authority. ONEFLOAT is not directed at children under 13. Material changes will be announced in the app or on this page.</p>
+        <p>Effective December 17, 2026. Operator: ONEFLOAT. Contact: <a href="mailto:support@onefloat.app">support@onefloat.app</a>.</p>
+        <p>ONEFLOAT works without an account; ride records and board data stay on your phone unless you sign in. If you sign in with Google or Apple, we store via Supabase (Singapore region, row-level security, HTTPS): your email and display name, synced board data (model, nickname, total mileage), maintenance records, and ride summaries (date, distance, duration, speed statistics). We do not upload GPS tracks. An optional board-compatibility report may be offered when you connect an untested board combination; it is sent only with your consent, can be previewed in full, and contains only board technical information (model, hardware/firmware versions, config-layout identification, feature availability and your optional questionnaire answers) — no account, name, email, nickname, photo, GPS, ride records, precise mileage, Bluetooth MAC/UUID or serial number. It needs no sign-in and is stored in Supabase (Singapore); users cannot read anyone's reports. You can also send a one-tap problem report in the app (drawer or Settings): choose a problem type, add an optional note, preview, then send. It is entirely optional and contains the problem type and note you chose, connection diagnostics (board model and feature-identification technical information), and recent app event-log entries with Bluetooth MAC/UUID, serial numbers and similar identifiers masked before sending. It contains no account, name, email, nickname, photo, GPS, ride records or Bluetooth MAC/UUID, needs no sign-in, is stored in Supabase (Singapore), and is used only to diagnose and fix problems; users cannot read anyone's reports. The leaderboard is off by default; only if you opt in are your chosen public nickname and statistics (mileage, top speed and GPS-estimated cumulative ascent) visible to other users, and you can opt out at any time. Bluetooth connects to your board. Location records rides on-device and is sent to Open-Meteo for weather (no account data attached). Map tiles from OpenStreetMap/Esri receive tile coordinates and your IP address as part of normal network requests. Notifications are used for ride alerts if enabled. We do not sell personal data, serve ads, or use third-party advertising/analytics SDKs. To delete your cloud account and synced data, use the in-app option in Settings → Account → Delete Account (type DELETE and confirm; cloud data is deleted, local records are kept), or email <a href="mailto:support@onefloat.app">support@onefloat.app</a> as an alternative. Signed-in data is transferred to and stored outside Taiwan: Supabase servers are in Singapore, and sign-in, weather and map providers may process data in other countries; if you do not accept cross-border transfer, simply do not sign in — core features keep data on your phone. Depending on where you live (for example Taiwan's Personal Data Protection Act or the EU GDPR), you may request access, a copy/portability, correction, restriction, cessation of use or deletion, object to processing, and withdraw consent at any time; email us to exercise these rights (GDPR requests are answered within one month in principle), and you may complain to your local supervisory authority. ONEFLOAT is not directed at children under 13. Material changes will be announced in the app or on this page.</p>
       </div>
     </article>
     </div>
@@ -1073,6 +1170,32 @@
 (function(){
   "use strict";
   var EN = {
+  "三個分頁：儀表、排行榜、板倉。儀表第一頁一瞥看完時速與電量；VESC 板顯示動力輸出與電壓，原廠板只顯示電量與騎乘模式，不顯示讀不到的數值。": "Three tabs: Dashboard, Leaderboard and Garage. The first dashboard page shows speed and battery at a glance; VESC boards show duty and voltage, stock boards show only battery and ride mode — never values the board does not report.",
+  "騎乘自動全螢幕：大時速、電量與動力輸出，停下自動退出": "Auto fullscreen while riding: big speed, battery and duty; exits when you stop",
+  "原廠板只顯示電量與模式；動力輸出接近極限變紅的是 VESC 板": "Stock boards show only battery and mode; the duty bar turning red near the limit is a VESC-board feature",
+  "遇到問題一鍵「回報問題」，不用匯出檔案": "One-tap “Report a problem” — no file exporting",
+  "手錶（Wear OS／Apple Watch）跟手機同步，配色主題一起換": "Watch (Wear OS / Apple Watch) stays in sync with the phone, theme included",
+  "全螢幕騎乘": "Fullscreen Riding",
+  "騎起來自動進全螢幕：大時速、電量、動力輸出與溫度都在同一頁，不用邊騎邊點。停下自動退出，長按可緊急離開。": "Fullscreen starts automatically when you ride: big speed, battery, duty and temperatures on one page, nothing to tap while moving. It exits when you stop; long-press for an emergency exit.",
+  "騎乘自動進入": "Auto-enters while riding",
+  "一鍵回報問題": "One-Tap Problem Report",
+  "數值怪怪的或連不上，點「回報問題」選類型就能送出，診斷資訊自動附上並遮罩識別碼，不送帳號、照片、GPS 與騎乘紀錄。": "Weird values or a board that will not connect? Tap “Report a problem”, pick a type and send. Diagnostics are attached automatically with identifiers masked — no account, photos, GPS or ride records are sent.",
+  "不用匯出檔案": "No file exporting",
+  "雙配色主題": "Two Color Themes",
+  "預設「黑藍銀白」，也可換「深藍金」。手機與手錶一起換，警告色只用在真的需要注意的時候。": "“Black-blue silver-white” by default, or switch to “deep-blue gold”. Phone and watch change together, and warning colors appear only when something really needs attention.",
+  "黑藍銀白／深藍金": "Silver-white / Deep-blue gold",
+  "登入同步": "Sign-In Sync",
+  "不登入也能用基本功能。想跨裝置同步板子、保養紀錄與排行榜，再用 Google 或 Apple 登入（依平台提供）。": "Core features work without signing in. To sync boards, maintenance records and the leaderboard across devices, sign in with Google or Apple (depending on platform).",
+  "Google／Apple": "Google / Apple",
+  "手錶版（Wear OS／Apple Watch）": "Watch app (Wear OS / Apple Watch)",
+  "主題": "Theme",
+  "黑藍銀白": "Silver-white",
+  "深藍金": "Deep-blue gold",
+  "電壓": "Voltage",
+  "燈光": "Lights",
+  "結束行程": "End ride",
+  "開始記錄": "Start recording",
+
   "ONEFLOAT — 支援、隱私政策與使用條款": "ONEFLOAT — Support, Privacy Policy & Terms of Service",
   "功能": "Features",
   "演示": "Demo",
@@ -1328,9 +1451,45 @@
   "動力輸出 0%": "Duty 0%",
   "約 38 km": "≈ 38 km",
   "✓ 本週": "✓ Week",
-  "3.99V/芯": "3.99V/cell"
+  "3.99V/芯": "3.99V/cell",
+  "生效日期：2026 年 12 月 17 日": "Effective date: December 17, 2026",
+  "儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填回報（機種相容性回報與一鍵「回報問題」，見第 4 節），該回報不含個人資料。": "Core features such as the dashboard, ride records and maintenance reminders work without signing in. Signed out, ride records and board data stay on your phone and are not uploaded. The only exception is an optional report you actively agree to send (a board-compatibility report or a one-tap problem report, see section 4), which contains no personal data.",
+  "4. 選填回報：機種相容性與一鍵「回報問題」（預設不送）": "4. Optional reports: board compatibility and one-tap problem reports (not sent by default)",
+  "當你遇到問題時，也可以在 App 內一鍵「回報問題」（抽屜或設定裡），選問題類型、寫備註（選填），預覽後再送出。完全選填，不送不影響任何功能。回報內容包含：你選的問題類型與備註、連線診斷資訊（板子機型與功能判別結果等技術資訊），以及最近的 App 事件記錄（送出前已遮罩藍牙 MAC／UUID、序號等識別碼）。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄或藍牙 MAC／UUID。回報不需登入，儲存於 Supabase（新加坡地區），只用於診斷與修復問題；一般使用者無法讀取任何人的回報。": "When something goes wrong, you can also send a one-tap problem report in the app (in the drawer or Settings): choose a problem type, add an optional note, preview it, then send. It is entirely optional; not sending it affects no feature. The report contains the problem type and note you chose, connection diagnostics (board model, feature-identification results and similar technical information), and recent app event-log entries (Bluetooth MAC/UUID, serial numbers and similar identifiers are masked before sending). It contains no account, name, email, nickname, photo, GPS location, ride records or Bluetooth MAC/UUID. No sign-in is required; reports are stored in Supabase (Singapore region) and used only to diagnose and fix problems. Users cannot read anyone's reports.",
+  "我們只用上述資料提供同步、排行榜、保養提醒、機種相容性改善與問題診斷修復功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。": "We use the data above only to provide sync, the leaderboard, maintenance reminders, board-compatibility improvements, and problem diagnosis and fixes. We do not sell personal data, serve ads, use third-party advertising or analytics SDKs, or share your data with third parties for marketing.",
+  "跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出選填回報（機種相容性或一鍵「回報問題」）時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Cross-border transfer happens only when you actively sign in and enable sync or the leaderboard, or actively agree to send an optional report (board compatibility or a one-tap problem report), and is limited to the data needed to provide those features. Safeguards we apply include encrypted transfer (HTTPS) and row-level security (RLS, so each account can only access its own data). If you do not accept cross-border transfer, please do not sign in — core features still work and your data stays on your phone.",
+  "看全螢幕騎乘模擬": "See the fullscreen riding simulation",
+  "離開全螢幕模擬": "Exit fullscreen simulation",
+  "示範數據。實際 App 騎乘時自動進入、停下自動退出，長按可緊急離開。": "Sample data. In the real app, fullscreen starts automatically while riding, exits when you stop, and long-press is the emergency exit.",
+  "騎乘自動全螢幕：大時速、電量與動力輸出，停下自動退出（儀表下方可點看模擬）": "Auto fullscreen while riding: big speed, battery and duty; exits when you stop (tap below the dashboard to see the simulation)"
 };
   var FR = {
+  "三個分頁：儀表、排行榜、板倉。儀表第一頁一瞥看完時速與電量；VESC 板顯示動力輸出與電壓，原廠板只顯示電量與騎乘模式，不顯示讀不到的數值。": "Trois onglets : tableau de bord, classement et garage. La première page affiche vitesse et batterie en un coup d'œil ; les boards VESC montrent duty et tension, les boards d'origine seulement batterie et mode — jamais de valeurs que la board ne transmet pas.",
+  "騎乘自動全螢幕：大時速、電量與動力輸出，停下自動退出": "Plein écran automatique en ride : grande vitesse, batterie et duty ; sortie à l'arrêt",
+  "原廠板只顯示電量與模式；動力輸出接近極限變紅的是 VESC 板": "Les boards d'origine ne montrent que batterie et mode ; la barre de duty qui passe au rouge près de la limite concerne les boards VESC",
+  "遇到問題一鍵「回報問題」，不用匯出檔案": "« Signaler un problème » en un toucher, sans exporter de fichier",
+  "手錶（Wear OS／Apple Watch）跟手機同步，配色主題一起換": "La montre (Wear OS / Apple Watch) reste synchronisée avec le téléphone, thème compris",
+  "全螢幕騎乘": "Ride en plein écran",
+  "騎起來自動進全螢幕：大時速、電量、動力輸出與溫度都在同一頁，不用邊騎邊點。停下自動退出，長按可緊急離開。": "Le plein écran démarre automatiquement quand tu rides : grande vitesse, batterie, duty et températures sur une page, rien à toucher en roulant. Sortie à l'arrêt, appui long pour sortir en urgence.",
+  "騎乘自動進入": "Démarre en ride",
+  "一鍵回報問題": "Signalement en un toucher",
+  "數值怪怪的或連不上，點「回報問題」選類型就能送出，診斷資訊自動附上並遮罩識別碼，不送帳號、照片、GPS 與騎乘紀錄。": "Valeurs bizarres ou board qui ne se connecte pas ? Touche « Signaler un problème », choisis un type et envoie. Les diagnostics sont joints automatiquement avec identifiants masqués — aucun compte, photo, GPS ni historique de ride n'est envoyé.",
+  "不用匯出檔案": "Sans exporter de fichier",
+  "雙配色主題": "Deux thèmes de couleur",
+  "預設「黑藍銀白」，也可換「深藍金」。手機與手錶一起換，警告色只用在真的需要注意的時候。": "« Noir-bleu argent-blanc » par défaut, ou « bleu profond et or ». Téléphone et montre changent ensemble, et les couleurs d'alerte n'apparaissent que quand il le faut vraiment.",
+  "黑藍銀白／深藍金": "Argent-blanc / Bleu-or",
+  "登入同步": "Synchronisation",
+  "不登入也能用基本功能。想跨裝置同步板子、保養紀錄與排行榜，再用 Google 或 Apple 登入（依平台提供）。": "Les fonctions de base marchent sans connexion. Pour synchroniser boards, entretien et classement entre appareils, connecte-toi avec Google ou Apple (selon la plateforme).",
+  "Google／Apple": "Google / Apple",
+  "手錶版（Wear OS／Apple Watch）": "App montre (Wear OS / Apple Watch)",
+  "主題": "Thème",
+  "黑藍銀白": "Argent-blanc",
+  "深藍金": "Bleu-or",
+  "電壓": "Tension",
+  "燈光": "Lumières",
+  "結束行程": "Terminer",
+  "開始記錄": "Démarrer",
+
   "ONEFLOAT — 支援、隱私政策與使用條款": "ONEFLOAT — Assistance, politique de confidentialité et conditions d'utilisation",
   "功能": "Fonctionnalités",
   "演示": "Démo",
@@ -1506,7 +1665,7 @@
   "單芯": "Cellule",
   "就緒": "Prêt",
   "即時連線": "En direct",
-  "本趟里程": "Ride",
+  "本趟里程": "Trajet",
   "總里程": "Total",
   "續航": "Autonomie",
   "騎乘模式": "Mode de ride",
@@ -1536,7 +1695,7 @@
   "已連線": "Connecté",
   "/芯": "/cellule",
   "（我）": " (moi)",
-  " 趟": " rides",
+  " 趟": " sorties",
   "約": "≈",
   "ONEFLOAT 非 Future Motion 官方產品。Onewheel 為 Future Motion 之商標，本頁僅作相容性說明之描述性使用。": "ONEFLOAT n'est pas un produit officiel Future Motion. Onewheel est une marque de Future Motion ; elle n'est utilisée sur cette page qu'à titre descriptif pour indiquer la compatibilité.",
   "使用條款": "Conditions d'utilisation",
@@ -1584,7 +1743,17 @@
   "動力輸出 0%": "Duty 0%",
   "約 38 km": "≈ 38 km",
   "✓ 本週": "✓ Semaine",
-  "3.99V/芯": "3.99V/cellule"
+  "3.99V/芯": "3.99V/cellule",
+  "生效日期：2026 年 12 月 17 日": "Date d'entrée en vigueur : 17 décembre 2026",
+  "儀表、騎乘記錄、保養提醒等基本功能不需登入。未登入時，騎乘記錄與板子資料只存在你的手機裡，不會上傳；唯一例外是你主動同意送出的選填回報（機種相容性回報與一鍵「回報問題」，見第 4 節），該回報不含個人資料。": "Les fonctions de base comme le tableau de bord, l'historique de rides et les rappels d'entretien marchent sans connexion. Sans compte, ton historique et les données de tes boards restent sur ton téléphone et ne sont pas envoyés. La seule exception est un rapport optionnel que tu acceptes activement d'envoyer (rapport de compatibilité ou signalement de problème en un geste, voir section 4), qui ne contient aucune donnée personnelle.",
+  "4. 選填回報：機種相容性與一鍵「回報問題」（預設不送）": "4. Rapports optionnels : compatibilité et signalement de problème en un geste (non envoyés par défaut)",
+  "當你遇到問題時，也可以在 App 內一鍵「回報問題」（抽屜或設定裡），選問題類型、寫備註（選填），預覽後再送出。完全選填，不送不影響任何功能。回報內容包含：你選的問題類型與備註、連線診斷資訊（板子機型與功能判別結果等技術資訊），以及最近的 App 事件記錄（送出前已遮罩藍牙 MAC／UUID、序號等識別碼）。不含帳號、姓名、電子郵件、暱稱、照片、GPS 位置、騎乘紀錄或藍牙 MAC／UUID。回報不需登入，儲存於 Supabase（新加坡地區），只用於診斷與修復問題；一般使用者無法讀取任何人的回報。": "Quand quelque chose ne va pas, tu peux aussi signaler un problème en un geste dans l'app (dans le menu latéral ou les Réglages) : choisis un type de problème, ajoute une remarque optionnelle, prévisualise, puis envoie. C'est entièrement optionnel ; ne pas l'envoyer n'affecte aucune fonction. Le rapport contient le type de problème et la remarque que tu as choisis, des diagnostics de connexion (modèle de la board, résultats d'identification des fonctions et informations techniques similaires), et les entrées récentes du journal d'événements de l'app (MAC/UUID Bluetooth, numéros de série et identifiants similaires sont masqués avant l'envoi). Il ne contient ni compte, ni nom, ni e-mail, ni pseudo, ni photo, ni position GPS, ni historique de rides, ni MAC/UUID Bluetooth. Aucune connexion n'est requise ; les rapports sont stockés dans Supabase (région de Singapour) et ne servent qu'à diagnostiquer et corriger les problèmes. Personne ne peut lire les rapports des autres.",
+  "我們只用上述資料提供同步、排行榜、保養提醒、機種相容性改善與問題診斷修復功能。我們不販售個人資料，不投放廣告，不使用第三方廣告或分析 SDK，也不把你的資料提供給第三方行銷使用。": "On n'utilise les données ci-dessus que pour fournir la synchronisation, le classement, les rappels d'entretien, l'amélioration de la compatibilité des boards, et le diagnostic et la correction des problèmes. On ne vend pas de données personnelles, on n'affiche pas de pub, on n'utilise aucun SDK publicitaire ou d'analyse tiers, et on ne partage pas tes données avec des tiers à des fins marketing.",
+  "跨境傳輸僅在你主動登入並啟用同步／排行榜，或主動同意送出選填回報（機種相容性或一鍵「回報問題」）時發生，且限於提供該功能所需的資料。我們採取的保護包括傳輸加密（HTTPS）與資料列層級權限（RLS，每個帳號只能存取自己的資料）。如果你不接受跨境傳輸，請不要登入——不登入時基本功能仍可使用，資料只存在你的手機裡。": "Le transfert transfrontalier n'a lieu que lorsque tu te connectes activement et actives la synchronisation ou le classement, ou que tu acceptes activement d'envoyer un rapport optionnel (compatibilité ou signalement de problème en un geste), et il se limite aux données nécessaires à ces fonctions. Les protections qu'on applique incluent le transfert chiffré (HTTPS) et la sécurité au niveau des lignes (RLS, pour que chaque compte n'accède qu'à ses propres données). Si tu n'acceptes pas le transfert transfrontalier, ne te connecte pas — les fonctions de base marchent toujours et tes données restent sur ton téléphone.",
+  "看全螢幕騎乘模擬": "Voir la simulation plein écran",
+  "離開全螢幕模擬": "Quitter la simulation plein écran",
+  "示範數據。實際 App 騎乘時自動進入、停下自動退出，長按可緊急離開。": "Données fictives. Dans la vraie app, le plein écran démarre automatiquement en ride, se ferme à l'arrêt, et l'appui long sert de sortie d'urgence.",
+  "騎乘自動全螢幕：大時速、電量與動力輸出，停下自動退出（儀表下方可點看模擬）": "Plein écran automatique en ride : grande vitesse, batterie et duty ; sortie à l'arrêt (touche sous le tableau de bord pour voir la simulation)"
 };
   var ARIA = {
   "頁面導覽": "Page navigation",
@@ -1593,6 +1762,7 @@
   "ONEFLOAT 互動演示（假資料）": "ONEFLOAT interactive demo (sample data)",
   "切換板子": "Switch board",
   "儀表演示": "Dashboard demo",
+  "全螢幕騎乘模擬（示範數據）": "Fullscreen riding simulation (sample data)",
   "排行榜演示": "Leaderboard demo",
   "板倉演示": "Garage demo",
   "演示分頁": "Demo tabs",
@@ -1611,6 +1781,7 @@
   "ONEFLOAT 互動演示（假資料）": "Démo interactive ONEFLOAT (données fictives)",
   "切換板子": "Changer de board",
   "儀表演示": "Démo du tableau de bord",
+  "全螢幕騎乘模擬（示範數據）": "Simulation plein écran (données fictives)",
   "排行榜演示": "Démo du classement",
   "板倉演示": "Démo du garage",
   "演示分頁": "Onglets de la démo",
@@ -1751,7 +1922,7 @@
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $=function(id){return document.getElementById(id);};
   var T=function(zh){return window.__ofT?window.__ofT(zh):zh;};
-  var BATT_ARC=183.8, SPEED_C=666, DUTY_C=502.7;
+  var BATT_ARC=666;
 
   function fmtTime(sec){var m=Math.floor(sec/60),ss=Math.floor(sec%60);return m+":"+(ss<10?"0":"")+ss;}
   function clock(){
@@ -1759,7 +1930,6 @@
     var en=document.documentElement.lang==="en", fr=document.documentElement.lang==="fr";
     var w=en?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][d.getDay()]:(fr?["dim.","lun.","mar.","mer.","jeu.","ven.","sam."][d.getDay()]:"（"+wd+"）");
     function p(n){return (n<10?"0":"")+n;}
-    $("clockVal").textContent=(d.getMonth()+1)+"/"+d.getDate()+((en||fr)?" ":"")+w+" "+p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds());
     $("watchClock").textContent=p(d.getHours())+":"+p(d.getMinutes());
   }
   function title(){
@@ -1775,27 +1945,45 @@
     var arc=$("battArc");
     arc.style.strokeDashoffset=(BATT_ARC*(1-batt/100)).toFixed(1);
     arc.style.stroke=batt<20?"#EF4444":"";
-    $("speedRing").style.strokeDashoffset=(SPEED_C*(1-Math.min(speed/60,1))).toFixed(1);
-    var dr=$("dutyRing");
-    dr.style.strokeDashoffset=(DUTY_C*(1-Math.min(duty/100,1))).toFixed(1);
-    dr.classList.toggle("danger",duty>=80);
-    var dl=$("dutyLine");
-    dl.textContent=b.fm?b.mode:T("動力輸出")+" "+Math.round(duty)+"%";
-    dl.classList.toggle("danger",!b.fm&&duty>=80);
+    $("dutyWrap").style.display=b.fm?"none":"block";
+    $("modePill").style.display=b.fm?"inline-flex":"none";
+    if(b.fm){$("modeVal").textContent=b.mode;}
+    else{
+      $("dutyPct").textContent=Math.round(duty)+"%";
+      var bar=$("dutyBar");
+      bar.style.width=Math.min(duty,100)+"%";
+      bar.className=duty>=90?"danger":(duty>=80?"warn":"");
+    }
     $("distVal").textContent=dist.toFixed(2)+" km";
     $("odoVal").textContent=(b.odo+dist).toFixed(1)+" km";
-    $("thirdKey").textContent=T(b.fm?"騎乘模式":"續航");
-    $("thirdVal").textContent=b.fm?b.mode:T("約")+" "+Math.max(0,Math.round(b.range*batt/86))+" km";
-    $("rideTimeVal").textContent=riding||elapsed>0?fmtTime(elapsed):"—";
-    $("restTimeVal").textContent=riding||elapsed>0?"0:00":"—";
-    $("maxSpeedVal").textContent=maxSpeed>0?maxSpeed.toFixed(1)+" km/h":"—";
-    $("odoLine").textContent=T(b.odoLine);
-    if(riding)$("recStatus").textContent=T("記錄中")+"・"+dist.toFixed(2)+" km";
+    $("thirdKey").textContent=T(b.fm?"騎乘模式":"電壓");
+    if(b.fm)$("thirdVal").textContent=b.mode;
+    else if(lastVolt)$("thirdVal").textContent=lastVolt.toFixed(1)+" V";
     lastSpeed=speed; lastDuty=duty;
     $("watchSpeed").textContent=speed.toFixed(1);
     $("watchBatt").textContent=Math.round(batt);
-    $("watchDutyBar").style.width=Math.min(duty,100)+"%";
-    $("watchDuty").textContent=T("動力輸出")+" "+Math.round(duty)+"%";
+    $("watchDutyBar").style.width=b.fm?"0%":Math.min(duty,100)+"%";
+    $("watchDuty").textContent=b.fm?b.mode:T("動力輸出")+" "+Math.round(duty)+"%";
+    $("fsBoard").textContent=b.name;
+    $("fsSpeed").textContent=speed.toFixed(1);
+    $("fsBatt").textContent=Math.round(batt);
+    var fsArc=$("fsArc");
+    fsArc.style.strokeDashoffset=(754*(1-batt/100)).toFixed(1);
+    fsArc.style.stroke=batt<20?"#EF4444":"";
+    $("fsDutyWrap").style.display=b.fm?"none":"block";
+    $("fsModePill").style.display=b.fm?"inline-flex":"none";
+    if(b.fm){$("fsModeVal").textContent=b.mode;}
+    else{
+      $("fsDutyPct").textContent=Math.round(duty)+"%";
+      var fsBar=$("fsDutyBar");
+      fsBar.style.width=Math.min(duty,100)+"%";
+      fsBar.className=duty>=90?"danger":(duty>=80?"warn":"");
+    }
+    $("fsDist").textContent=dist.toFixed(2)+" km";
+    $("fsThirdKey").textContent=T(b.fm?"騎乘模式":"電壓");
+    if(b.fm)$("fsThird").textContent=b.mode;
+    else if(lastVolt)$("fsThird").textContent=lastVolt.toFixed(1)+" V";
+    $("fsTemp").textContent=Math.round(lastTempM)+"°C";
     $("watchTrip").textContent=dist.toFixed(2)+" km";
     $("watchOdo").textContent=(b.odo+dist).toFixed(1)+" km";
     $("watchPitch").textContent=lastPitch.toFixed(1)+"° / "+lastRoll.toFixed(1)+"°";
@@ -1804,13 +1992,10 @@
   function boardUI(){
     var b=boards[cur];
     $("connName").textContent=b.name;
-    $("voltPill").hidden=b.fm; $("cellPill").hidden=b.fm; $("modePill").hidden=!b.fm;
-    if(b.fm){$("modeVal").textContent=b.mode;$("voltVal").textContent="";$("cellVal").textContent="";}
-    else{$("voltVal").textContent=b.volt.toFixed(1)+" V";$("cellVal").textContent=(b.volt/b.cells).toFixed(2)+"V";}
-    $("tempVal").textContent=b.temp+"°C"; $("fetVal").textContent=b.fet+"°C"; $("ampVal").textContent="0.0 A";
+    $("tempVal").textContent=b.temp+"°C";
     $("watchBoard").textContent=b.name;
     lastTempM=b.temp; lastTempF=b.fet; lastPitch=0.2; lastRoll=-0.1;
-    if(b.fm){$("watchVolt").textContent="—V";$("watchCell").textContent="";lastVolt=0;}
+    if(b.fm){$("watchVolt").textContent="";$("watchCell").textContent="";lastVolt=0;}
     else{lastVolt=b.volt;$("watchVolt").textContent=b.volt.toFixed(1)+"V";
       $("watchCell").textContent=(b.volt/b.cells).toFixed(2)+"V"+T("/芯");}
     title(); render(0,b.batt,0);
@@ -1822,32 +2007,45 @@
     var duty=Math.min(97,Math.pow(speed/b.peak,1.6)*92+Math.random()*4);
     b.batt=Math.max(5,b.batt-0.004); dist+=speed*0.14/3600;
     if(speed>maxSpeed)maxSpeed=speed;
-    if(!b.fm){var v=b.volt-duty*0.012;lastVolt=v;$("voltVal").textContent=v.toFixed(1)+" V";$("cellVal").textContent=(v/b.cells).toFixed(2)+"V";
+    if(!b.fm){var v=b.volt-duty*0.012;lastVolt=v;
       $("watchVolt").textContent=v.toFixed(1)+"V";$("watchCell").textContent=(v/b.cells).toFixed(2)+"V"+T("/芯");}
     lastTempM=b.temp+duty*0.09; lastTempF=b.fet+duty*0.06;
     lastPitch=wave*4.5; lastRoll=Math.sin(t*0.53)*6;
     $("tempVal").textContent=Math.round(b.temp+duty*0.09)+"°C";
-    $("fetVal").textContent=Math.round(b.fet+duty*0.06)+"°C";
-    $("ampVal").textContent=(duty*0.42).toFixed(1)+" A";
     render(speed,b.batt,duty);
   }
   function setRiding(on){
     riding=on;
-    $("recCard").classList.toggle("recording",on);
     $("watchRec").classList.toggle("on",on);
-    $("rideBtn").disabled=on; $("endBtn").disabled=!on;
+    $("rideBtn").textContent=on?T("結束行程"):T("開始記錄");
     if(on){if(!timer)timer=setInterval(tick,140);}
     else{
       if(timer){clearInterval(timer);timer=null;}
-      $("recStatus").textContent=T("目前沒有記錄中的行程");
-      $("ampVal").textContent="0.0 A";
       render(0,boards[cur].batt,0);
     }
   }
-  $("rideBtn").addEventListener("click",function(){setRiding(true);});
-  $("endBtn").addEventListener("click",function(){setRiding(false);});
+  $("rideBtn").addEventListener("click",function(){setRiding(!riding);});
+  $("fsOpen").addEventListener("click",function(){
+    $("fsOverlay").classList.add("on");
+    if(!riding)setRiding(true);
+    render(lastSpeed,boards[cur].batt,lastDuty);
+  });
+  $("fsExit").addEventListener("click",function(){
+    $("fsOverlay").classList.remove("on");
+  });
   $("autoSwitch").addEventListener("click",function(){
     this.setAttribute("aria-checked",this.getAttribute("aria-checked")==="true"?"false":"true");
+  });
+  $("lightSwitch").addEventListener("click",function(){
+    this.setAttribute("aria-checked",this.getAttribute("aria-checked")==="true"?"false":"true");
+  });
+  document.querySelectorAll(".theme-switch button").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      document.querySelectorAll(".theme-switch button").forEach(function(x){
+        x.setAttribute("aria-pressed",x===btn?"true":"false");
+      });
+      document.querySelector(".demo-wrap").classList.toggle("gold",btn.getAttribute("data-theme")==="gold");
+    });
   });
   document.querySelectorAll(".board-switch button").forEach(function(btn){
     btn.addEventListener("click",function(){
@@ -1897,11 +2095,11 @@
   });
   document.addEventListener("onefloat-lang",function(){
     title(); clock(); renderRanks();
+    $("rideBtn").textContent=riding?T("結束行程"):T("開始記錄");
     document.querySelectorAll(".seg button").forEach(function(x){
       var on=x.getAttribute("aria-selected")==="true";
       x.textContent=(on?"✓ ":"")+T(x.getAttribute("data-period")==="week"?"本週":x.getAttribute("data-period")==="month"?"本月":"總里程");
     });
-    if(!riding)$("recStatus").textContent=T("目前沒有記錄中的行程");
     if(!boards[cur].fm)$("watchCell").textContent=(lastVolt/boards[cur].cells).toFixed(2)+"V"+T("/芯");
     render(lastSpeed,boards[cur].batt,lastDuty);
   });
